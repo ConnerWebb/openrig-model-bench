@@ -1,0 +1,75 @@
+{
+  "note": "Each UUID identifies original request.json, raw response.jsonl and metrics.json within one immutable bundle. Revised transports also preserve upstream-request.json, delivered-response.jsonl and upstream-error.txt when applicable.",
+  "raw_bundles": "artifacts/transport/",
+  "streams": [
+    {
+      "at": 1796049411.5417137,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 2.5444581259507686,
+      "first_content_seconds": 2.5444581259507686,
+      "first_delivered_seconds": 2.5444635960739106,
+      "id": "04d6e7e358e546c7a5b71ab8a6911c52",
+      "model": "campaign-nextq8-s42-c32768",
+      "normalized_tool_call": false,
+      "prefix": "qualification-nextq8-cpp-buffer/developer",
+      "seconds": 3.769387471023947,
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 5291,
+        "prompt_tokens_details": {
+          "cached_tokens": 3996
+        },
+        "total_tokens": 5361
+      }
+    },
+    {
+      "at": 1796049402.6743307,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 4.419282438931987,
+      "first_content_seconds": 4.419282438931987,
+      "first_delivered_seconds": 4.419292247155681,
+      "id": "93598a67c4d34fa8832821a3e9e92c61",
+      "model": "campaign-nextq8-s42-c32768",
+      "normalized_tool_call": false,
+      "prefix": "qualification-nextq8-cpp-buffer/developer",
+      "seconds": 4.73192194593139,
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 2597,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 2636
+      }
+    },
+    {
+      "at": 1796049407.7695923,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 2.3738774349913,
+      "first_content_seconds": 2.3738774349913,
+      "first_delivered_seconds": 2.373886070912704,
+      "id": "ef03f371c817471683fa0cb56829b323",
+      "model": "campaign-nextq8-s42-c32768",
+      "normalized_tool_call": false,
+      "prefix": "qualification-nextq8-cpp-buffer/developer",
+      "seconds": 3.3984225660096854,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 4000,
+        "prompt_tokens_details": {
+          "cached_tokens": 2593
+        },
+        "total_tokens": 4054
+      }
+    }
+  ]
+}

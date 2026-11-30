@@ -1,0 +1,36 @@
+{
+  "created": 1796049261.200895,
+  "parent_cohort": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922",
+  "models": [
+    "nextq8"
+  ],
+  "tasks": [
+    "cpp-buffer",
+    "cpp-csv",
+    "py-queue"
+  ],
+  "cells": [
+    {
+      "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+      "task": "cpp-buffer",
+      "seed": 42,
+      "parent_result_sha256": "bbd4ee6c42ede4ee2c0c82c31be186b02341bb203d832184012726787f7d7c72"
+    },
+    {
+      "id": "matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1",
+      "task": "cpp-csv",
+      "seed": 42,
+      "parent_result_sha256": "8db3daec6ff8ecfc6ff49a8df32eb36b724fcddd958ca945aaa818ffbe7b18cb"
+    },
+    {
+      "id": "matched-nextq8-py-queue-s43-h5.5-cache2g-v1",
+      "task": "py-queue",
+      "seed": 43,
+      "parent_result_sha256": "638551888c7eec30123f99a5c1c0124aa1cea302a53e705729fd95ba3fcc501c"
+    }
+  ],
+  "scope": "Fresh attempts for the3 failed Coder-Next Q8 cells only. No old model answers seeded. No best-of or pooled24-cell ranking.",
+  "semantic_harness_revision": "h5.5-cache2g-v1",
+  "harness_changes": "None found necessary; relocation only in grading runtime. Dispatcher and unscored diagnostic regressions are new.",
+  "production_changes": false
+}

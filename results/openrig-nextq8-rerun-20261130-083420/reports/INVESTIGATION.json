@@ -1,0 +1,279 @@
+{
+  "parent": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922",
+  "conclusion": "No reproduced harness/transport/closure rejection in the3 original failed cells. Tests/next actions were delivered. Queue has a genuine expired-final-attempt defect. Buffer continued manual debug rather than obtaining fresh closure; saved stdin-driven C++ debug test has uninitialized inputs when run standalone. CSV retains failing debug tests; final assistant response hit output length while explaining instead of editing. Never reinterpret late standalone test success as valid historic stage closure.",
+  "harness_fix_required": false,
+  "changes": "No model-facing harness change; fresh attempts under same semantic revision and settings. New audit/regression evidence only.",
+  "trials": [
+    {
+      "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+      "original_result_sha256": "bbd4ee6c42ede4ee2c0c82c31be186b02341bb203d832184012726787f7d7c72",
+      "tool_operations": {
+        "status": 4,
+        "get_task": 3,
+        "claim_task": 3,
+        "read": 15,
+        "ls": 2,
+        "write": 3,
+        "run": 295,
+        "run_tests": 3,
+        "halt": 3
+      },
+      "rejected_tools": [],
+      "delivered_run_tests_feedback": [
+        {
+          "passed": true,
+          "fixed_passed": true,
+          "saved_failed": false,
+          "next_action_present": true,
+          "chars": 428
+        },
+        {
+          "passed": false,
+          "fixed_passed": true,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 383
+        },
+        {
+          "passed": false,
+          "fixed_passed": true,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 383
+        }
+      ],
+      "assistant_end_reasons": {
+        "error": 2,
+        "toolUse": 317,
+        "aborted": 1
+      },
+      "failure": "Fifteen-minute agent-turn deadline reached",
+      "parent_terminal_code_diagnostic": {
+        "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+        "model": "nextq8",
+        "language": "cpp",
+        "end_to_end_accepted": false,
+        "original_result_sha256": "bbd4ee6c42ede4ee2c0c82c31be186b02341bb203d832184012726787f7d7c72",
+        "counts_toward_end_to_end_score": false,
+        "operator_answer_edits": 0,
+        "artifact_hash": "c4abb01fd427569bd9af663a4d5c861a5b64076e52b13b2ba11567d45e7b3703",
+        "private_code_passed": true,
+        "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+        "source_unchanged": true,
+        "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/analysis/terminal-code-diagnostics/matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1/private-suite.json",
+        "terminal_authored_tests_passed": true,
+        "authored_test_evidence": "Post-run read-only check after late edits; does not alter task result"
+      }
+    },
+    {
+      "id": "matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1",
+      "original_result_sha256": "8db3daec6ff8ecfc6ff49a8df32eb36b724fcddd958ca945aaa818ffbe7b18cb",
+      "tool_operations": {
+        "status": 4,
+        "get_task": 2,
+        "claim_task": 2,
+        "read": 35,
+        "ls": 2,
+        "write": 7,
+        "run": 34,
+        "edit": 7,
+        "run_tests": 8,
+        "halt": 2,
+        "turn_settled": 1
+      },
+      "rejected_tools": [],
+      "delivered_run_tests_feedback": [
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": false,
+          "next_action_present": true,
+          "chars": 668
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 5246
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 3068
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 5553
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 3720
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 7967
+        },
+        {
+          "passed": false,
+          "fixed_passed": true,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 7001
+        },
+        {
+          "passed": false,
+          "fixed_passed": true,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 6967
+        }
+      ],
+      "assistant_end_reasons": {
+        "error": 1,
+        "toolUse": 86,
+        "aborted": 2,
+        "length": 1
+      },
+      "failure": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
+      "parent_terminal_code_diagnostic": {
+        "id": "matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1",
+        "model": "nextq8",
+        "language": "cpp",
+        "end_to_end_accepted": false,
+        "original_result_sha256": "8db3daec6ff8ecfc6ff49a8df32eb36b724fcddd958ca945aaa818ffbe7b18cb",
+        "counts_toward_end_to_end_score": false,
+        "operator_answer_edits": 0,
+        "artifact_hash": "c279c8ff2d8e4acc04aad4133f0fe458b13bd24ba2dc9dc8f1012814b5dcb57b",
+        "private_code_passed": true,
+        "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+        "source_unchanged": true,
+        "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/analysis/terminal-code-diagnostics/matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1/private-suite.json",
+        "terminal_authored_tests_passed": false,
+        "authored_test_evidence": "Existing exact-hash saved-test receipt; not rerun"
+      }
+    },
+    {
+      "id": "matched-nextq8-py-queue-s43-h5.5-cache2g-v1",
+      "original_result_sha256": "638551888c7eec30123f99a5c1c0124aa1cea302a53e705729fd95ba3fcc501c",
+      "tool_operations": {
+        "status": 4,
+        "get_task": 3,
+        "claim_task": 3,
+        "read": 49,
+        "ls": 2,
+        "write": 11,
+        "run_tests": 10,
+        "edit": 1,
+        "run": 20,
+        "halt": 3
+      },
+      "rejected_tools": [],
+      "delivered_run_tests_feedback": [
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 19021
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 17287
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 17287
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 17287
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 17287
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": true,
+          "next_action_present": true,
+          "chars": 17287
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": false,
+          "next_action_present": true,
+          "chars": 4384
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": false,
+          "next_action_present": true,
+          "chars": 4372
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": false,
+          "next_action_present": true,
+          "chars": 4385
+        },
+        {
+          "passed": false,
+          "fixed_passed": false,
+          "saved_failed": false,
+          "next_action_present": true,
+          "chars": 4372
+        }
+      ],
+      "assistant_end_reasons": {
+        "error": 3,
+        "toolUse": 90,
+        "aborted": 1
+      },
+      "failure": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress",
+      "parent_terminal_code_diagnostic": {
+        "id": "matched-nextq8-py-queue-s43-h5.5-cache2g-v1",
+        "model": "nextq8",
+        "language": "python",
+        "end_to_end_accepted": false,
+        "original_result_sha256": "638551888c7eec30123f99a5c1c0124aa1cea302a53e705729fd95ba3fcc501c",
+        "counts_toward_end_to_end_score": false,
+        "operator_answer_edits": 0,
+        "artifact_hash": "91c83f3a7f32111a9b411f909d5a54bc628992fa9db8de1cdb52d84b73947abe",
+        "private_code_passed": false,
+        "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+        "source_unchanged": true,
+        "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/analysis/terminal-code-diagnostics/matched-nextq8-py-queue-s43-h5.5-cache2g-v1/private-suite.json",
+        "terminal_authored_tests_passed": true,
+        "authored_test_evidence": "Post-run read-only check after late edits; does not alter task result"
+      }
+    }
+  ]
+}
