@@ -1,5 +1,5 @@
 {
-  "at": 1796074327.5104172,
+  "at": 1796075034.8240387,
   "scores": {
     "q122": {
       "python": {
@@ -20,8 +20,8 @@
         "planned": 4
       },
       "cpp": {
-        "accepted": 0,
-        "finalized": 0,
+        "accepted": 1,
+        "finalized": 1,
         "planned": 4
       }
     }
@@ -216,6 +216,42 @@
       "review_approved": null,
       "finished": 1796074327.2575574,
       "seconds": 421.4432442188263,
+      "resource_limited": false,
+      "inference_context": 16384,
+      "response_limit": 4096
+    },
+    {
+      "id": "matched-q235-cpp-buffer-s42-h5.5-large16k-v1",
+      "task": "cpp-buffer",
+      "language": "cpp",
+      "models": {
+        "developer": "q235"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-large16k-v1",
+      "started": 1796074327.5292451,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261130130905-ef4abd8207aa",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796074328.4102275,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "ce1e3b53fa193cbc2eeac5b3efd1afce4350324aaf5714779a1f5b66ead38a76",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-cpp-buffer-s42-h5.5-large16k-v1/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796075034.5626357,
+      "seconds": 707.0333905220032,
       "resource_limited": false,
       "inference_context": 16384,
       "response_limit": 4096
