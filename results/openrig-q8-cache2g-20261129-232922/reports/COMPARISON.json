@@ -1,5 +1,5 @@
 {
-  "at": 1796018780.7578824,
+  "at": 1796022242.481437,
   "complete": false,
   "summary": [
     {
@@ -33,13 +33,13 @@
     {
       "model": "q27q8",
       "language": "python",
-      "accepted": 1,
-      "finalized": 1,
-      "scoreable": 1,
+      "accepted": 2,
+      "finalized": 2,
+      "scoreable": 2,
       "planned": 4,
       "accepted_percent": 100.0,
-      "seconds": 247.00382781028748,
-      "accepted_tasks_per_hour": 14.574672918692572,
+      "seconds": 985.9752061367035,
+      "accepted_tasks_per_hour": 7.3024148631600925,
       "tool_errors": 0,
       "transport_errors": 0,
       "resource_limited": 0
@@ -48,14 +48,14 @@
       "model": "q27q8",
       "language": "cpp",
       "accepted": 1,
-      "finalized": 1,
-      "scoreable": 1,
+      "finalized": 2,
+      "scoreable": 2,
       "planned": 4,
-      "accepted_percent": 100.0,
-      "seconds": 376.8387689590454,
-      "accepted_tasks_per_hour": 9.553157202865307,
-      "tool_errors": 0,
-      "transport_errors": 0,
+      "accepted_percent": 50.0,
+      "seconds": 3085.0389709472656,
+      "accepted_tasks_per_hour": 1.166922049900269,
+      "tool_errors": 1,
+      "transport_errors": 2,
       "resource_limited": 0
     },
     {
@@ -221,6 +221,37 @@
       "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-cpp-buffer-s42-h5.5-cache2g-v1/result.json"
     },
     {
+      "id": "matched-q27q8-cpp-csv-s42-h5.5-cache2g-v1",
+      "model": "q27q8",
+      "language": "cpp",
+      "task": "cpp-csv",
+      "seed": 42,
+      "accepted": false,
+      "interrupted": false,
+      "resource_limited": false,
+      "seconds": 2708.20020198822,
+      "attempts": 3,
+      "completion_tokens": 12703,
+      "tokens_per_wall_second": 4.690569032036153,
+      "median_request_ttft_seconds": 31.548873210093006,
+      "requests": 40,
+      "tool_errors": 1,
+      "transport_errors": 2,
+      "peak_system_used_gib": 56.32895278930664,
+      "peak_gpu_gtt_used_gib": 32.92408752441406,
+      "swap_in_pages": 487,
+      "swap_out_pages": 0,
+      "categories": [
+        "workflow/closure",
+        "tool-errors-observed",
+        "transport-errors-observed",
+        "workflow-timeout"
+      ],
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-cpp-csv-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
       "id": "matched-q27q8-py-csv-s42-h5.5-cache2g-v1",
       "model": "q27q8",
       "language": "python",
@@ -245,6 +276,32 @@
       "failure": null,
       "last_stage_feedback": null,
       "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-py-csv-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-q27q8-py-queue-s42-h5.5-cache2g-v1",
+      "model": "q27q8",
+      "language": "python",
+      "task": "py-queue",
+      "seed": 42,
+      "accepted": true,
+      "interrupted": false,
+      "resource_limited": false,
+      "seconds": 738.971378326416,
+      "attempts": 1,
+      "completion_tokens": 4648,
+      "tokens_per_wall_second": 6.289824120829347,
+      "median_request_ttft_seconds": 5.614213585155085,
+      "requests": 19,
+      "tool_errors": 0,
+      "transport_errors": 0,
+      "peak_system_used_gib": 56.38368606567383,
+      "peak_gpu_gtt_used_gib": 32.883522033691406,
+      "swap_in_pages": 39,
+      "swap_out_pages": 0,
+      "categories": [],
+      "failure": null,
+      "last_stage_feedback": null,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-py-queue-s42-h5.5-cache2g-v1/result.json"
     }
   ],
   "notes": [

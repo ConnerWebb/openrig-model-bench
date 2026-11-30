@@ -4,12 +4,13 @@ Status: In progress; do not interpret missing cells as failures
 Model | Language | Accepted/finalized (planned4) | Scoreable accepted% | Total minutes | Accepted tasks/hour | Tool errors | Transport errors
 Qwen3.5 122B Q4_K_M (current baseline) | python | 2/2 | 100.0 | 14.9 | 8.071383195124268 | 0 | 0
 Qwen3.5 122B Q4_K_M (current baseline) | cpp | 2/2 | 100.0 | 9.7 | 12.410856592486148 | 1 | 0
-Qwen3.8 27B Q8_0 | python | 1/1 | 100.0 | 4.1 | 14.574672918692572 | 0 | 0
-Qwen3.8 27B Q8_0 | cpp | 1/1 | 100.0 | 6.3 | 9.553157202865307 | 0 | 0
+Qwen3.8 27B Q8_0 | python | 2/2 | 100.0 | 16.4 | 7.3024148631600925 | 0 | 0
+Qwen3.8 27B Q8_0 | cpp | 1/2 | 50.0 | 51.4 | 1.166922049900269 | 1 | 2
 Coder-Next 80B Q8_0 | python | 0/0 | None | 0.0 | None | 0 | 0
 Coder-Next 80B Q8_0 | cpp | 0/0 | None | 0.0 | None | 0 | 0
 
 Failures and limitations:
+matched-q27q8-cpp-csv-s42-h5.5-cache2g-v1: ['workflow/closure', 'tool-errors-observed', 'transport-errors-observed', 'workflow-timeout']; Repair budget exhausted; STAGE_FAILED: Fifteen-minute agent-turn deadline reached; evidence /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-cpp-csv-s42-h5.5-cache2g-v1/result.json
 
 Python and C++ scored separately. No historical score pooling.
 Same tasks, seeds, prompts, hidden acceptance, single-agent topology and sampling for each model.
