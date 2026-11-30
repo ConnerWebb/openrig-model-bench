@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-11-30T09:06:36.399236+00:00",
+  "as_of_utc": "2026-11-30T09:21:39.897683+00:00",
   "campaign": "openrig-q8-cache2g-20261129-232922",
-  "completed_case_records": 14,
+  "completed_case_records": 15,
   "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
   "counts": [
     {
@@ -27,6 +27,14 @@
       "passed": true,
       "phase": "matched-screen",
       "revision": "h5.5-cache2g-v1"
+    },
+    {
+      "count": 1,
+      "interrupted": false,
+      "language": "python",
+      "passed": false,
+      "phase": "matched-screen",
+      "revision": "h5.5-cache2g-v1"
     }
   ],
   "do_not_pool_other_cohorts": true,
@@ -38,15 +46,15 @@
     "external compiler caches"
   ],
   "export_errors": [],
-  "finished_transport_streams": 754,
+  "finished_transport_streams": 817,
   "in_progress_not_scored": [
-    "matched-nextq8-py-queue-s43-h5.5-cache2g-v1"
+    "matched-nextq8-cpp-csv-s43-h5.5-cache2g-v1"
   ],
   "raw_record_counts_are_not_quality_scores": true,
   "resource_limited_records": 0,
   "status": {
-    "at": 1796028944.9912875,
-    "current": "matched-nextq8-py-queue-s43-h5.5-cache2g-v1",
+    "at": 1796030158.9274085,
+    "current": "matched-nextq8-cpp-csv-s43-h5.5-cache2g-v1",
     "phase": "coding-trial",
     "pid": 3274486
   }

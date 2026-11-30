@@ -1,5 +1,5 @@
 {
-  "at": 1796028949.4360168,
+  "at": 1796030171.2546313,
   "complete": false,
   "summary": [
     {
@@ -62,14 +62,14 @@
       "model": "nextq8",
       "language": "python",
       "accepted": 3,
-      "finalized": 3,
-      "scoreable": 3,
+      "finalized": 4,
+      "scoreable": 4,
       "planned": 4,
-      "accepted_percent": 100.0,
-      "seconds": 1971.9354810714722,
-      "accepted_tasks_per_hour": 5.47685261696884,
+      "accepted_percent": 75.0,
+      "seconds": 3185.5799584388733,
+      "accepted_tasks_per_hour": 3.390277481935394,
       "tool_errors": 3,
-      "transport_errors": 0,
+      "transport_errors": 1,
       "resource_limited": 0
     },
     {
@@ -252,6 +252,35 @@
       "failure": null,
       "last_stage_feedback": null,
       "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-py-queue-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-nextq8-py-queue-s43-h5.5-cache2g-v1",
+      "model": "nextq8",
+      "language": "python",
+      "task": "py-queue",
+      "seed": 43,
+      "accepted": false,
+      "interrupted": false,
+      "resource_limited": false,
+      "seconds": 1213.6444773674011,
+      "attempts": 3,
+      "completion_tokens": 18429,
+      "tokens_per_wall_second": 15.184842302397815,
+      "median_request_ttft_seconds": 14.990150165045634,
+      "requests": 91,
+      "tool_errors": 0,
+      "transport_errors": 1,
+      "peak_system_used_gib": 103.84888076782227,
+      "peak_gpu_gtt_used_gib": 81.92956161499023,
+      "swap_in_pages": 163,
+      "swap_out_pages": 0,
+      "categories": [
+        "workflow/closure",
+        "transport-errors-observed"
+      ],
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress",
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-py-queue-s43-h5.5-cache2g-v1/result.json"
     },
     {
       "id": "matched-q122-cpp-buffer-s42-h5.5-cache2g-v1",
