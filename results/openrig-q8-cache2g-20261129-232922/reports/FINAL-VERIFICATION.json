@@ -1,0 +1,32 @@
+{
+  "at": 1796038293.6902812,
+  "changed_protected_files": [],
+  "production_services": {
+    "framework-ollama": {
+      "unchanged": true
+    },
+    "framework-comfyui": {
+      "unchanged": true
+    },
+    "framework-openrig-connector": {
+      "unchanged": true
+    }
+  },
+  "projects": {
+    "/home/cow/Documents/Programming/dnd-combat-engine": {
+      "changed_preexisting_files": [],
+      "git_status_unchanged": true
+    },
+    "/home/cow/Documents/Programming/Gremlin-Garden": {
+      "changed_preexisting_files": [],
+      "git_status_unchanged": true
+    }
+  },
+  "owned_controller_and_inference": {
+    "openrig-q8-cache2g-20261129-232922": "inactive",
+    "openrig-q8-cache2g-20261129-232922-inference": "inactive"
+  },
+  "private_daemon_status": "{\n  \"daemon\": {\n    \"state\": \"stopped\",\n    \"reachable\": false,\n    \"message\": \"Daemon not running.\",\n    \"lifecycle\": {\n      \"kind\": \"clean-shutdown\",\n      \"lastSeen\": \"2026-11-30T11:30:57.750Z\",\n      \"stoppedAt\": \"2026-11-30T11:30:57.750Z\"\n    }\n  },\n  \"kernel\": null,\n  \"workspaceRoot\": null,\n  \"rigs\": null,\n  \"cmux\": null\n}\n",
+  "private_daemon_status_stderr": "",
+  "passed": true
+}

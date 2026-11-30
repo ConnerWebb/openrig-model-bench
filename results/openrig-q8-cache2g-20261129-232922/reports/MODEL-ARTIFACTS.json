@@ -1,0 +1,555 @@
+{
+  "at": 1796038293.1905575,
+  "models": [
+    {
+      "key": "q122",
+      "role": "vendor",
+      "source_tag": "qwen3.5:122b",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/qwen3.5/122b",
+        "manifest_sha256": "8b9d11d807c57feb1e2ecb0d6cbf40334c37dcc3523bed5540af4f927f112a37",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+            "size": 81370024480
+          }
+        ],
+        "parameters": {
+          "temperature": 1,
+          "top_k": 20,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/qwen3.5/122b",
+          "manifest_sha256": "8b9d11d807c57feb1e2ecb0d6cbf40334c37dcc3523bed5540af4f927f112a37",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+              "size": 81370024480
+            }
+          ],
+          "parameters": {
+            "temperature": 1,
+            "top_k": 20,
+            "top_p": 0.95
+          }
+        },
+        {
+          "manifest": "manifests/registry.ollama.ai/library/qwen3.5/122b",
+          "manifest_sha256": "8929fb98c4ba162853ec3e2d25e983d2d7633502e0362c363ddcf56fbd561761",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+              "size": 81370024480
+            }
+          ],
+          "parameters": {
+            "temperature": 1,
+            "top_k": 20,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "q122",
+      "role": "seed42",
+      "source_tag": "qwen3.5:122b",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/campaign-q122-s42-c32768/latest",
+        "manifest_sha256": "316c565a0f591ff6e2b41bc05919abd70e1f58e4f086262412bbb5e05b827af7",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+            "size": 81370024480,
+            "from": "qwen3.5:122b"
+          }
+        ],
+        "parameters": {
+          "frequency_penalty": 0,
+          "num_ctx": 32768,
+          "num_predict": 4096,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 42,
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/campaign-q122-s42-c32768/latest",
+          "manifest_sha256": "316c565a0f591ff6e2b41bc05919abd70e1f58e4f086262412bbb5e05b827af7",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+              "size": 81370024480,
+              "from": "qwen3.5:122b"
+            }
+          ],
+          "parameters": {
+            "frequency_penalty": 0,
+            "num_ctx": 32768,
+            "num_predict": 4096,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 42,
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "q122",
+      "role": "seed43",
+      "source_tag": "qwen3.5:122b",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/campaign-q122-s43-c32768/latest",
+        "manifest_sha256": "7a93cb2a44e7960fd655265039fa79e6a815aaa27ba0f277be6aa3dbba5942f1",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+            "size": 81370024480,
+            "from": "qwen3.5:122b"
+          }
+        ],
+        "parameters": {
+          "frequency_penalty": 0,
+          "num_ctx": 32768,
+          "num_predict": 4096,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 43,
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/campaign-q122-s43-c32768/latest",
+          "manifest_sha256": "7a93cb2a44e7960fd655265039fa79e6a815aaa27ba0f277be6aa3dbba5942f1",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+              "size": 81370024480,
+              "from": "qwen3.5:122b"
+            }
+          ],
+          "parameters": {
+            "frequency_penalty": 0,
+            "num_ctx": 32768,
+            "num_predict": 4096,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 43,
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "q27q8",
+      "role": "vendor",
+      "source_tag": "qwen3.8:27b-q8_0",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/qwen3.8/27b-q8_0",
+        "manifest_sha256": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.projector",
+            "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+            "size": 931146016,
+            "from": "mmproj-qwen3.8-27b-bf16.gguf"
+          },
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf",
+            "size": 29047084384
+          }
+        ],
+        "parameters": {
+          "min_p": 0,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "temperature": 1,
+          "top_k": 20,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/qwen3.8/27b-q8_0",
+          "manifest_sha256": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.projector",
+              "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+              "size": 931146016,
+              "from": "mmproj-qwen3.8-27b-bf16.gguf"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf",
+              "size": 29047084384
+            }
+          ],
+          "parameters": {
+            "min_p": 0,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "temperature": 1,
+            "top_k": 20,
+            "top_p": 0.95
+          }
+        },
+        {
+          "manifest": "manifests/registry.ollama.ai/library/qwen3.8/27b-q8_0",
+          "manifest_sha256": "acc8b7498f8abb9327d433eeb77411e0b2ae54cb2e713daed4fb9427d4ede116",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.projector",
+              "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+              "size": 931146016,
+              "from": "mmproj-qwen3.8-27b-bf16.gguf"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf",
+              "size": 29047084384
+            }
+          ],
+          "parameters": {
+            "min_p": 0,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "temperature": 1,
+            "top_k": 20,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "q27q8",
+      "role": "seed42",
+      "source_tag": "qwen3.8:27b-q8_0",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/campaign-q27q8-s42-c32768/latest",
+        "manifest_sha256": "afd8adfee8176b6324edeab3a66b1e897bda2de55cae68c2541436a4fe6ba32d",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.projector",
+            "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+            "size": 931146016,
+            "from": "qwen3.8:27b-q8_0"
+          },
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf",
+            "size": 29047084384,
+            "from": "qwen3.8:27b-q8_0"
+          }
+        ],
+        "parameters": {
+          "frequency_penalty": 0,
+          "min_p": 0,
+          "num_ctx": 32768,
+          "num_predict": 4096,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 42,
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/campaign-q27q8-s42-c32768/latest",
+          "manifest_sha256": "afd8adfee8176b6324edeab3a66b1e897bda2de55cae68c2541436a4fe6ba32d",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.projector",
+              "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+              "size": 931146016,
+              "from": "qwen3.8:27b-q8_0"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf",
+              "size": 29047084384,
+              "from": "qwen3.8:27b-q8_0"
+            }
+          ],
+          "parameters": {
+            "frequency_penalty": 0,
+            "min_p": 0,
+            "num_ctx": 32768,
+            "num_predict": 4096,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 42,
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "q27q8",
+      "role": "seed43",
+      "source_tag": "qwen3.8:27b-q8_0",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/campaign-q27q8-s43-c32768/latest",
+        "manifest_sha256": "dc55fb04bf4ddeb96cfa9fd7f43a803cc29d94c2dad73219101594fdaba619b2",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.projector",
+            "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+            "size": 931146016,
+            "from": "qwen3.8:27b-q8_0"
+          },
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf",
+            "size": 29047084384,
+            "from": "qwen3.8:27b-q8_0"
+          }
+        ],
+        "parameters": {
+          "frequency_penalty": 0,
+          "min_p": 0,
+          "num_ctx": 32768,
+          "num_predict": 4096,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 43,
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/campaign-q27q8-s43-c32768/latest",
+          "manifest_sha256": "dc55fb04bf4ddeb96cfa9fd7f43a803cc29d94c2dad73219101594fdaba619b2",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.projector",
+              "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+              "size": 931146016,
+              "from": "qwen3.8:27b-q8_0"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf",
+              "size": 29047084384,
+              "from": "qwen3.8:27b-q8_0"
+            }
+          ],
+          "parameters": {
+            "frequency_penalty": 0,
+            "min_p": 0,
+            "num_ctx": 32768,
+            "num_predict": 4096,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 43,
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "nextq8",
+      "role": "vendor",
+      "source_tag": "qwen3-coder-next:q8_0",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/qwen3-coder-next/q8_0",
+        "manifest_sha256": "3f68e12b44eea7c1f464501436bbbe67a8234bf2694efc1d7407ab3df73251b6",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:ab44d15ca172bc6204adb8fecb962811c9b801dccb8fadec3ccd451b557f6891",
+            "size": 84812664640
+          }
+        ],
+        "parameters": {
+          "temperature": 1,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/qwen3-coder-next/q8_0",
+          "manifest_sha256": "3f68e12b44eea7c1f464501436bbbe67a8234bf2694efc1d7407ab3df73251b6",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:ab44d15ca172bc6204adb8fecb962811c9b801dccb8fadec3ccd451b557f6891",
+              "size": 84812664640
+            }
+          ],
+          "parameters": {
+            "temperature": 1,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        },
+        {
+          "manifest": "manifests/registry.ollama.ai/library/qwen3-coder-next/q8_0",
+          "manifest_sha256": "d687c685f5bd0d59377ff3f2b9f940ecba1099afefd0156e15f01fd4a0bea8ed",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:ab44d15ca172bc6204adb8fecb962811c9b801dccb8fadec3ccd451b557f6891",
+              "size": 84812664640
+            }
+          ],
+          "parameters": {
+            "temperature": 1,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "nextq8",
+      "role": "seed42",
+      "source_tag": "qwen3-coder-next:q8_0",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/campaign-nextq8-s42-c32768/latest",
+        "manifest_sha256": "fbf5da186746618b49838053635012a5481c9b0e408cc2b7c74313014a38a62c",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:ab44d15ca172bc6204adb8fecb962811c9b801dccb8fadec3ccd451b557f6891",
+            "size": 84812664640,
+            "from": "qwen3-coder-next:q8_0"
+          }
+        ],
+        "parameters": {
+          "frequency_penalty": 0,
+          "num_ctx": 32768,
+          "num_predict": 4096,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 42,
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/campaign-nextq8-s42-c32768/latest",
+          "manifest_sha256": "fbf5da186746618b49838053635012a5481c9b0e408cc2b7c74313014a38a62c",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:ab44d15ca172bc6204adb8fecb962811c9b801dccb8fadec3ccd451b557f6891",
+              "size": 84812664640,
+              "from": "qwen3-coder-next:q8_0"
+            }
+          ],
+          "parameters": {
+            "frequency_penalty": 0,
+            "num_ctx": 32768,
+            "num_predict": 4096,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 42,
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    },
+    {
+      "key": "nextq8",
+      "role": "seed43",
+      "source_tag": "qwen3-coder-next:q8_0",
+      "selected": {
+        "manifest": "manifests-v2/ollama.com/library/campaign-nextq8-s43-c32768/latest",
+        "manifest_sha256": "42bbb888c30d13cf9c651923b1e0b62986ae162ae0265f2907499e53b544cae4",
+        "weight_layers": [
+          {
+            "mediaType": "application/vnd.ollama.image.model",
+            "digest": "sha256:ab44d15ca172bc6204adb8fecb962811c9b801dccb8fadec3ccd451b557f6891",
+            "size": 84812664640,
+            "from": "qwen3-coder-next:q8_0"
+          }
+        ],
+        "parameters": {
+          "frequency_penalty": 0,
+          "num_ctx": 32768,
+          "num_predict": 4096,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 43,
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_manifest_candidates": [
+        {
+          "manifest": "manifests-v2/ollama.com/library/campaign-nextq8-s43-c32768/latest",
+          "manifest_sha256": "42bbb888c30d13cf9c651923b1e0b62986ae162ae0265f2907499e53b544cae4",
+          "weight_layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:ab44d15ca172bc6204adb8fecb962811c9b801dccb8fadec3ccd451b557f6891",
+              "size": 84812664640,
+              "from": "qwen3-coder-next:q8_0"
+            }
+          ],
+          "parameters": {
+            "frequency_penalty": 0,
+            "num_ctx": 32768,
+            "num_predict": 4096,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 43,
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ],
+      "parameter_mismatches": []
+    }
+  ],
+  "all_alias_parameters_verified": true,
+  "model_blobs_read_or_modified": false,
+  "note": "Model layer digests/sizes from immutable registry manifests; expected weights were already verified by Ollama during download. API qualification records independently confirm model family, weight quantization, GPU residency and32K allocation."
+}

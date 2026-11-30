@@ -1,0 +1,44 @@
+{
+  "id": "matched-q122-py-queue-s43-h5.5-cache2g-v1",
+  "task": "py-queue",
+  "language": "python",
+  "models": {
+    "developer": "q122"
+  },
+  "seed": 43,
+  "variant": 0,
+  "topology": 1,
+  "phase": "matched-screen",
+  "harness_revision": "h5.5-cache2g-v1",
+  "started": 1796036041.1183105,
+  "complete": true,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261129232922-525062025419",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796036041.9929018,
+      "incoming_feedback": "None. "
+    },
+    {
+      "attempt": 2,
+      "started": 1796036902.2827587,
+      "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+    },
+    {
+      "attempt": 3,
+      "started": 1796037090.428069,
+      "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+    }
+  ],
+  "attempts": 3,
+  "completed_hash": "94c5dacf4c5c5ca50ee61721eae273e672336dbb5ee99a5ddfe1de8f40f7f4c7",
+  "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q122-py-queue-s43-h5.5-cache2g-v1/seats/developer/project",
+  "review_required": false,
+  "review_approved": null,
+  "finished": 1796037652.7193725,
+  "seconds": 1611.6010620594025,
+  "resource_limited": false
+}
