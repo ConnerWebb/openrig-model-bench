@@ -1,0 +1,41 @@
+{
+  "id": "matched-q122-py-queue-s42-h5.5-large16k-v1",
+  "task": "py-queue",
+  "language": "python",
+  "models": {
+    "developer": "q122"
+  },
+  "seed": 42,
+  "variant": 0,
+  "topology": 1,
+  "phase": "matched-screen",
+  "harness_revision": "h5.5-large16k-v1",
+  "started": 1796071011.8701394,
+  "complete": true,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261130130905-cc0ac2d321e7",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796071012.7442834,
+      "incoming_feedback": "None. "
+    },
+    {
+      "attempt": 2,
+      "started": 1796071404.9115622,
+      "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+    }
+  ],
+  "attempts": 2,
+  "completed_hash": "dfd778e7876c494cc28c45576b85a11be0b09283e3cb67d438640b0a354d7ea1",
+  "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q122-py-queue-s42-h5.5-large16k-v1/seats/developer/project",
+  "review_required": false,
+  "review_approved": null,
+  "finished": 1796071619.0419703,
+  "seconds": 607.1718308925629,
+  "resource_limited": false,
+  "inference_context": 16384,
+  "response_limit": 4096
+}
