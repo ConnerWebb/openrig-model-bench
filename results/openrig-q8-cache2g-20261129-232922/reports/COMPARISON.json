@@ -1,5 +1,5 @@
 {
-  "at": 1796032918.0837905,
+  "at": 1796033520.204104,
   "complete": false,
   "summary": [
     {
@@ -33,13 +33,13 @@
     {
       "model": "q27q8",
       "language": "python",
-      "accepted": 3,
-      "finalized": 3,
-      "scoreable": 3,
+      "accepted": 4,
+      "finalized": 4,
+      "scoreable": 4,
       "planned": 4,
       "accepted_percent": 100.0,
-      "seconds": 1367.683973312378,
-      "accepted_tasks_per_hour": 7.89656105558041,
+      "seconds": 1976.7875316143036,
+      "accepted_tasks_per_hour": 7.284546148589136,
       "tool_errors": 0,
       "transport_errors": 0,
       "resource_limited": 0
@@ -576,6 +576,32 @@
       "failure": null,
       "last_stage_feedback": null,
       "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-py-queue-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-q27q8-py-queue-s43-h5.5-cache2g-v1",
+      "model": "q27q8",
+      "language": "python",
+      "task": "py-queue",
+      "seed": 43,
+      "accepted": true,
+      "interrupted": false,
+      "resource_limited": false,
+      "seconds": 609.1035583019257,
+      "attempts": 1,
+      "completion_tokens": 4163,
+      "tokens_per_wall_second": 6.83463418208509,
+      "median_request_ttft_seconds": 5.583168784156442,
+      "requests": 17,
+      "tool_errors": 0,
+      "transport_errors": 0,
+      "peak_system_used_gib": 58.002410888671875,
+      "peak_gpu_gtt_used_gib": 32.32255172729492,
+      "swap_in_pages": 43,
+      "swap_out_pages": 0,
+      "categories": [],
+      "failure": null,
+      "last_stage_feedback": null,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-py-queue-s43-h5.5-cache2g-v1/result.json"
     }
   ],
   "notes": [
