@@ -1,0 +1,990 @@
+{
+  "_id": "66f90e30ee826b5daad0079f",
+  "id": "mradermacher/Meta-Llama-3.1-405B-Instruct-i1-GGUF",
+  "private": false,
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "facebook",
+    "meta",
+    "pytorch",
+    "llama",
+    "llama-3",
+    "en",
+    "de",
+    "fr",
+    "it",
+    "pt",
+    "hi",
+    "es",
+    "th",
+    "base_model:meta-llama/Llama-3.1-405B-Instruct",
+    "base_model:finetune:meta-llama/Llama-3.1-405B-Instruct",
+    "license:llama3.1",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 2,
+  "modelId": "mradermacher/Meta-Llama-3.1-405B-Instruct-i1-GGUF",
+  "author": "mradermacher",
+  "sha": "c5f30013aa07017d0927012fbfb8d0a8c78823ae",
+  "lastModified": "2024-12-16T04:59:45.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "base_model": "meta-llama/Llama-3.1-405B-Instruct",
+    "extra_gated_button_content": "Submit",
+    "extra_gated_fields": {
+      "Affiliation": "text",
+      "By clicking Submit below I accept the terms of the license and acknowledge that the information I provide will be collected stored processed and shared in accordance with the Meta Privacy Policy": "checkbox",
+      "Country": "country",
+      "Date of birth": "date_picker",
+      "First Name": "text",
+      "Job title": {
+        "options": [
+          "Student",
+          "Research Graduate",
+          "AI researcher",
+          "AI developer/engineer",
+          "Reporter",
+          "Other"
+        ],
+        "type": "select"
+      },
+      "Last Name": "text",
+      "geo": "ip_location"
+    },
+    "extra_gated_prompt": "### LLAMA 3.1 COMMUNITY LICENSE AGREEMENT\nLlama 3.1 Version Release Date: July 23, 2024\n\"Agreement\" means the terms and conditions for use, reproduction, distribution and modification of the  Llama Materials set forth herein.\n\"Documentation\" means the specifications, manuals and documentation accompanying Llama 3.1 distributed by Meta at https://llama.meta.com/doc/overview.\n\"Licensee\" or \"you\" means you, or your employer or any other person or entity (if you are entering into this Agreement on such person or entity\u2019s behalf), of the age required under applicable laws, rules or regulations to provide legal consent and that has legal authority to bind your employer or such other person or entity if you are entering in this Agreement on their behalf.\n\"Llama 3.1\" means the foundational large language models and software and algorithms, including machine-learning model code, trained model weights, inference-enabling code, training-enabling code, fine-tuning enabling code and other elements of the foregoing distributed by Meta at https://llama.meta.com/llama-downloads.\n\"Llama Materials\" means, collectively, Meta\u2019s proprietary Llama 3.1 and Documentation (and any portion thereof) made available under this Agreement.\n\"Meta\" or \"we\" means Meta Platforms Ireland Limited (if you are located in or, if you are an entity, your principal place of business is in the EEA or Switzerland) and Meta Platforms, Inc. (if you are located outside of the EEA or Switzerland).\n   \n1. License Rights and Redistribution.\na. Grant of Rights. You are granted a non-exclusive, worldwide, non-transferable and royalty-free limited license under Meta\u2019s intellectual property or other rights owned by Meta embodied in the Llama Materials to use, reproduce, distribute, copy, create derivative works of, and make modifications to the Llama Materials.\nb. Redistribution and Use.\ni. If you distribute or make available the Llama Materials (or any derivative works thereof), or a product or service (including another AI model) that contains any of them, you shall (A) provide a copy of this Agreement with any such Llama Materials; and (B) prominently display \u201cBuilt with Llama\u201d on a related website, user interface, blogpost, about page, or product documentation. If you use the Llama Materials or any outputs or results of the Llama Materials to create, train, fine tune, or otherwise improve an AI model, which is distributed or made available, you shall also include \u201cLlama\u201d at the beginning of any such AI model name.\nii. If you receive Llama Materials, or any derivative works thereof, from a Licensee as part  of an integrated end user product, then Section 2 of this Agreement will not apply to you.\niii. You must retain in all copies of the Llama Materials that you distribute the following attribution notice within a \u201cNotice\u201d text file distributed as a part of such copies: \u201cLlama 3.1 is licensed under the Llama 3.1 Community License, Copyright \u00a9 Meta Platforms, Inc. All Rights Reserved.\u201d\niv. Your use of the Llama Materials must comply with applicable laws and regulations (including trade compliance laws and regulations) and adhere to the Acceptable Use Policy for the Llama Materials (available at https://llama.meta.com/llama3_1/use-policy), which is hereby incorporated by reference into this Agreement.\n2. Additional Commercial Terms. If, on the Llama 3.1 version release date, the monthly active users of the products or services made available by or for Licensee, or Licensee\u2019s affiliates, is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta, which Meta may grant to you in its sole discretion, and you are not authorized to exercise any of the rights under this Agreement unless or until Meta otherwise expressly grants you such rights.\n3. Disclaimer of Warranty. UNLESS REQUIRED BY APPLICABLE LAW, THE LLAMA MATERIALS AND ANY OUTPUT AND RESULTS THEREFROM ARE PROVIDED ON AN \u201cAS IS\u201d BASIS, WITHOUT WARRANTIES OF ANY KIND, AND META DISCLAIMS ALL WARRANTIES OF ANY KIND, BOTH EXPRESS AND IMPLIED, INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING OR REDISTRIBUTING THE LLAMA MATERIALS AND ASSUME ANY RISKS ASSOCIATED WITH YOUR USE OF THE LLAMA MATERIALS AND ANY OUTPUT AND RESULTS.\n4. Limitation of Liability. IN NO EVENT WILL META OR ITS AFFILIATES BE LIABLE UNDER ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, TORT, NEGLIGENCE, PRODUCTS LIABILITY, OR OTHERWISE, ARISING OUT OF THIS AGREEMENT, FOR ANY LOST PROFITS OR ANY INDIRECT, SPECIAL, CONSEQUENTIAL, INCIDENTAL, EXEMPLARY OR PUNITIVE DAMAGES, EVEN IF META OR ITS AFFILIATES HAVE BEEN ADVISED OF THE POSSIBILITY OF ANY OF THE FOREGOING.\n5. Intellectual Property.\na. No trademark licenses are granted under this Agreement, and in connection with the Llama Materials, neither Meta nor Licensee may use any name or mark owned by or associated with the other or any of its affiliates, except as required for reasonable and customary use in describing and redistributing the Llama Materials or as set forth in this Section 5(a). Meta hereby grants you a license to use \u201cLlama\u201d (the \u201cMark\u201d) solely as required to comply with the last sentence of Section 1.b.i. You will comply with Meta\u2019s brand guidelines (currently accessible at https://about.meta.com/brand/resources/meta/company-brand/ ). All goodwill arising out of your use of the Mark will inure to the benefit of Meta.\nb. Subject to Meta\u2019s ownership of Llama Materials and derivatives made by or for Meta, with respect to any derivative works and modifications of the Llama Materials that are made by you, as between you and Meta, you are and will be the owner of such derivative works and modifications.\nc. If you institute litigation or other proceedings against Meta or any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Llama Materials or Llama 3.1 outputs or results, or any portion of any of the foregoing, constitutes infringement of intellectual property or other rights owned or licensable by you, then any licenses granted to you under this Agreement shall terminate as of the date such litigation or claim is filed or instituted. You will indemnify and hold harmless Meta from and against any claim by any third party arising out of or related to your use or distribution of the Llama Materials.\n6. Term and Termination. The term of this Agreement will commence upon your acceptance of this Agreement or access to the Llama Materials and will continue in full force and effect until terminated in accordance with the terms and conditions herein. Meta may terminate this Agreement if you are in breach of any term or condition of this Agreement. Upon termination of this Agreement, you shall delete and cease use of the Llama Materials. Sections 3, 4 and 7 shall survive the termination of this Agreement.\n7. Governing Law and Jurisdiction. This Agreement will be governed and construed under the laws of the State of California without regard to choice of law principles, and the UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement. The courts of California shall have exclusive jurisdiction of any dispute arising out of this Agreement.\n### Llama 3.1 Acceptable Use Policy\nMeta is committed to promoting safe and fair use of its tools and features, including Llama 3.1. If you access or use Llama 3.1, you agree to this Acceptable Use Policy (\u201cPolicy\u201d). The most recent copy of this policy can be found at [https://llama.meta.com/llama3_1/use-policy](https://llama.meta.com/llama3_1/use-policy)\n#### Prohibited Uses\nWe want everyone to use Llama 3.1 safely and responsibly. You agree you will not use, or allow others to use, Llama 3.1 to:\n 1. Violate the law or others\u2019 rights, including to:\n    1. Engage in, promote, generate, contribute to, encourage, plan, incite, or further illegal or unlawful activity or content, such as:\n        1. Violence or terrorism\n        2. Exploitation or harm to children, including the solicitation, creation, acquisition, or dissemination of child exploitative content or failure to report Child Sexual Abuse Material\n        3. Human trafficking, exploitation, and sexual violence\n        4. The illegal distribution of information or materials to minors, including obscene materials, or failure to employ legally required age-gating in connection with such information or materials.\n        5. Sexual solicitation\n        6. Any other criminal activity\n    3. Engage in, promote, incite, or facilitate the harassment, abuse, threatening, or bullying of individuals or groups of individuals\n    4. Engage in, promote, incite, or facilitate discrimination or other unlawful or harmful conduct in the provision of employment, employment benefits, credit, housing, other economic benefits, or other essential goods and services\n    5. Engage in the unauthorized or unlicensed practice of any profession including, but not limited to, financial, legal, medical/health, or related professional practices\n    6. Collect, process, disclose, generate, or infer health, demographic, or other sensitive personal or private information about individuals without rights and consents required by applicable laws\n    7. Engage in or facilitate any action or generate any content that infringes, misappropriates, or otherwise violates any third-party rights, including the outputs or results of any products or services using the Llama Materials\n    8. Create, generate, or facilitate the creation of malicious code, malware, computer viruses or do anything else that could disable, overburden, interfere with or impair the proper working, integrity, operation or appearance of a website or computer system\n2. Engage in, promote, incite, facilitate, or assist in the planning or development of activities that present a risk of death or bodily harm to individuals, including use of Llama 3.1 related to the following:\n    1. Military, warfare, nuclear industries or applications, espionage, use for materials or activities that are subject to the International Traffic Arms Regulations (ITAR) maintained by the United States Department of State\n    2. Guns and illegal weapons (including weapon development)\n    3. Illegal drugs and regulated/controlled substances\n    4. Operation of critical infrastructure, transportation technologies, or heavy machinery\n    5. Self-harm or harm to others, including suicide, cutting, and eating disorders\n    6. Any content intended to incite or promote violence, abuse, or any infliction of bodily harm to an individual\n3. Intentionally deceive or mislead others, including use of Llama 3.1 related to the following:\n    1. Generating, promoting, or furthering fraud or the creation or promotion of disinformation\n    2. Generating, promoting, or furthering defamatory content, including the creation of defamatory statements, images, or other content\n    3. Generating, promoting, or further distributing spam\n    4. Impersonating another individual without consent, authorization, or legal right\n    5. Representing that the use of Llama 3.1 or outputs are human-generated\n    6. Generating or facilitating false online engagement, including fake reviews and other means of fake online engagement\n4. Fail to appropriately disclose to end users any known dangers of your AI system\nPlease report any violation of this Policy, software \u201cbug,\u201d or other problems that could lead to a violation of this Policy through one of the following means:\n    * Reporting issues with the model: [https://github.com/meta-llama/llama-models/issues](https://github.com/meta-llama/llama-models/issues)\n    * Reporting risky content generated by the model:\n    developers.facebook.com/llama_output_feedback\n    * Reporting bugs and security concerns: facebook.com/whitehat/info\n    * Reporting violations of the Acceptable Use Policy or unlicensed uses of Meta Llama 3: LlamaUseReport@meta.com",
+    "language": [
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pt",
+      "hi",
+      "es",
+      "th"
+    ],
+    "library_name": "transformers",
+    "license": "llama3.1",
+    "quantized_by": "mradermacher",
+    "tags": [
+      "facebook",
+      "meta",
+      "pytorch",
+      "llama",
+      "llama-3"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModel"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "dc0a22e07d0ce1892a1cff718ba45572eccf3cfc",
+      "size": 9356
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_M.gguf.part1of2",
+      "blobId": "bb37246931b2677128e25c9da510ac1fe7a045ee",
+      "size": 47244640256,
+      "lfs": {
+        "sha256": "459c949ac635becf50b0138e84da8f6da07ffac43e51dd3ca868d1552c554318",
+        "size": 47244640256,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_M.gguf.part2of2",
+      "blobId": "06a0f67eaba91d334bf6764a0911ab6b59c16fb9",
+      "size": 46253371072,
+      "lfs": {
+        "sha256": "ed5348e9ec0c2a96fde91a62f00bf3bcbb9923b8f0912f88d9a71dea89ff0b56",
+        "size": 46253371072,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part1of2",
+      "blobId": "0a49d06aece4b699a9006961d8db4a3428d27f99",
+      "size": 42949672960,
+      "lfs": {
+        "sha256": "7e760167accd177a871dda003b06122701aa11ff452ed5d31b1a1b44acf5f7e3",
+        "size": 42949672960,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part2of2",
+      "blobId": "060dba282eb27415e05da7473f03e5842da2b878",
+      "size": 42283724480,
+      "lfs": {
+        "sha256": "2fbf1cbc16bce5952b32f1f70a75134f9c5d8374bfb81b90581fbedc08fe6d7a",
+        "size": 42283724480,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_M.gguf.part1of3",
+      "blobId": "8c626ffa6bec2a695d3aaca43ebe07ba30ac827a",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "791a24e5ad83402682f42500021b7ff94e6fe5f1e913fc70ac1083c188ec914d",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_M.gguf.part2of3",
+      "blobId": "031895d12616392795409775462bb7dbb510ca43",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "452f4634ffba80400e23c3e872ebcc69fc2614c07acf9fe9eb9509d195982707",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_M.gguf.part3of3",
+      "blobId": "a1dbae54fb901b4e9cd786b3821d6411343263a8",
+      "size": 44325334720,
+      "lfs": {
+        "sha256": "089c8abe58080ac8a0569782632f1c219e1000f9d096322b808c6607cbda0faf",
+        "size": 44325334720,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_S.gguf.part1of3",
+      "blobId": "30320394e74ff0d424b00b4264e5267f0796a279",
+      "size": 42949672960,
+      "lfs": {
+        "sha256": "779b06f1be19fcd0980c445560b26136d5064832ec95438eba1c8e7be90befac",
+        "size": 42949672960,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_S.gguf.part2of3",
+      "blobId": "6428e74fb3ee5f381b6d496bb34660f40e655329",
+      "size": 42949672960,
+      "lfs": {
+        "sha256": "582485801b977e9a2d3f88884f9176fd3ef01fd705ca21453b5bc8c873b41563",
+        "size": 42949672960,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_S.gguf.part3of3",
+      "blobId": "cbdcca5839895a18220008427d18232239e90c46",
+      "size": 39748300480,
+      "lfs": {
+        "sha256": "e071445a83d5d43f3f0c64fec84315b80fa2d6c3552293f57ab867221d1bbb41",
+        "size": 39748300480,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_XS.gguf.part1of3",
+      "blobId": "39398794af1ceb02520a73e990debb63df92adb3",
+      "size": 40802189312,
+      "lfs": {
+        "sha256": "6962b18d890fe16c23cf12ac7893b811873ee0b91796d03e38eda3c860bb8230",
+        "size": 40802189312,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_XS.gguf.part2of3",
+      "blobId": "84e4cd111f02c6fb6c658b487107c8897932dd54",
+      "size": 40802189312,
+      "lfs": {
+        "sha256": "1a99039d77a78c63776a2785c6683d40819d5de5d1d16920d1da64eb1110709b",
+        "size": 40802189312,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_XS.gguf.part3of3",
+      "blobId": "c84648b053c9d0fdcf6e80a027f1ad3410a0b494",
+      "size": 37744438976,
+      "lfs": {
+        "sha256": "a653798129d0bef2cf74fd73675f42361238ecba314cfd287b10f689be6ce783",
+        "size": 37744438976,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_XXS.gguf.part1of3",
+      "blobId": "2ff55b2d6af1250267bca73975142e5daa76002a",
+      "size": 36507222016,
+      "lfs": {
+        "sha256": "17d8ac55c7293952404a3b29abaccc12dd15d0905d299bbb4481a63f58ff4db8",
+        "size": 36507222016,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_XXS.gguf.part2of3",
+      "blobId": "f08ee1ee49f7bf9387167c1c0a9ab9f0d6d31f30",
+      "size": 36507222016,
+      "lfs": {
+        "sha256": "9e25a9b88e38108e6edb52f2e7f6efee0a814a0bd21b8adffe8d597acee8238f",
+        "size": 36507222016,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ2_XXS.gguf.part3of3",
+      "blobId": "2ef89e87dabc3e216457506693a92a79f04d58c2",
+      "size": 34257923776,
+      "lfs": {
+        "sha256": "118bfa37b4ef318c6d3ef8cd487f3335386b2fc209f8b0f33d5cda5c5d22bcdc",
+        "size": 34257923776,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_M.gguf.part1of4",
+      "blobId": "91fd4772e79881ad301daf766d3e56bd62e05ad0",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "7d58c5b99e3d2d2a1fd4d6a06c9db202bd4f238e558635827cf1d74311d9435a",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_M.gguf.part2of4",
+      "blobId": "2e18f288065998b1906867f644d57c5d8c7acb9b",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "efd7b6898c15658b72942059f77ed4b2410cae4a8558e7bc6abb4ee438d96c8b",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_M.gguf.part3of4",
+      "blobId": "cc855487b32a8b4efd4bfd81acb287a54b2d9c88",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "0f0d24563e3261fbf6a3ca2d1597cf32c4c2cb25179a4f1cf19b504552a0fe4f",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_M.gguf.part4of4",
+      "blobId": "1a2da14d5cc60118e4116aa4343b9d2bf8114ff3",
+      "size": 43231833792,
+      "lfs": {
+        "sha256": "76d325922ee0a45fd5dc4d44d7ef25ed7a8a890f8c937c0a178591192cc69dc1",
+        "size": 43231833792,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_S.gguf.part1of4",
+      "blobId": "4ff0c4877ba686d51c0a5659abb73ad813d0a59a",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "f9ed9f40f31ac00407eeb7f5ae302fd2ba4f87cf2173ea364559cb79fd287779",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_S.gguf.part2of4",
+      "blobId": "6120927f018ca6665de8255b4a6710b3d3257e6d",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "ea9388d22aec33e83f55074b7d87136bb1b7d7dd8a5a06e371a9a53b07c3ebcd",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_S.gguf.part3of4",
+      "blobId": "48141856216b50a2ddbe0f1983362add5cbd1059",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "02855c40850d66f5fffaa8512933fb82d3eff3b06c96d1488c27912dcd60b5f9",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_S.gguf.part4of4",
+      "blobId": "4c99634e0935fddd51b2aa08be04c204984d4c30",
+      "size": 43444170432,
+      "lfs": {
+        "sha256": "28febba7f49753a3f9b19c0671b2d86386aff543665b4cee69ed08619f34d22c",
+        "size": 43444170432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XS.gguf.part1of4",
+      "blobId": "814601d54bc9386b7a30da1e58c994a9edcb3d77",
+      "size": 41875931136,
+      "lfs": {
+        "sha256": "ec53cd06884a1810dbda6356bf8de5f02c38db727972735fabfc129f6228e5da",
+        "size": 41875931136,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XS.gguf.part2of4",
+      "blobId": "0563599bcab258cbc577eb36eef127fce14a2408",
+      "size": 41875931136,
+      "lfs": {
+        "sha256": "412704d030a0b8e523cfbae92d3897756156b4816409aa527b8e68a249cb50ad",
+        "size": 41875931136,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XS.gguf.part3of4",
+      "blobId": "da9743687791ab44d89880cc3df397debcd804d6",
+      "size": 41875931136,
+      "lfs": {
+        "sha256": "673b6d6f691bc485d683929c90ae623ed0655b4308a1156c80d5f2a45cc34039",
+        "size": 41875931136,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XS.gguf.part4of4",
+      "blobId": "6a28b117703e0372cae24b710f8c044ee8052e8d",
+      "size": 40432135872,
+      "lfs": {
+        "sha256": "b12786c822a88f2af27bbe6d52c1afdf761aa586057573ec3fb13acc8ceece5a",
+        "size": 40432135872,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XXS.gguf.part1of4",
+      "blobId": "f0f5b75d87b1057ab12ce5d9f26b4f3317bf0031",
+      "size": 39728447488,
+      "lfs": {
+        "sha256": "dc87f90de3a07ab90da3d4f6d30d81022bd85899db7b242325b250147d168e6e",
+        "size": 39728447488,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XXS.gguf.part2of4",
+      "blobId": "6fd25378242c249be4ac76cd4dafe9627c341228",
+      "size": 39728447488,
+      "lfs": {
+        "sha256": "23232b5e1877f9f248962872f47dddb7f542862d4502cef5413ebf2bbe977c89",
+        "size": 39728447488,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XXS.gguf.part3of4",
+      "blobId": "db917413b78a5032f6b7d53e4f9259e1aa0d3c18",
+      "size": 39728447488,
+      "lfs": {
+        "sha256": "5ce1c78e8213086e632b92a346465eef0ba7c3433ec48efceea058ac4427180c",
+        "size": 39728447488,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ3_XXS.gguf.part4of4",
+      "blobId": "861fe226423f3ea14f8a3075d15c9df1e33d72ef",
+      "size": 36661292736,
+      "lfs": {
+        "sha256": "f8f38e7316cc511da080e674e6be43e7e44bbed0e4293bf32175f0d850c8f884",
+        "size": 36661292736,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ4_XS.gguf.part1of5",
+      "blobId": "e894190fc672be5e4b19831a6e9c9ba4ba968311",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "ef78fa5281e78b548baa7d63c5517ecb8b5263b1e6e9a0ca8b29a7a53a5fedd5",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ4_XS.gguf.part2of5",
+      "blobId": "78c0387fb7d3aebf6183bd60597e9900892c4a31",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "8f2039f24d2926ca52d6f164fbca17b149fa28436007dfdf88983c1b32cf38ff",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ4_XS.gguf.part3of5",
+      "blobId": "3b54c8e24ae18c9938aee7c5374adbc570ecc87d",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "4573e62d781758bdbf8e8fe46d38e3ac162ada7b1bc34101145a2a42c0ad51c3",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ4_XS.gguf.part4of5",
+      "blobId": "9913aecde2f58feedf0f27b2e167c2b36d99f5ca",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "f5b517c2e5b3e86dbddd0963a5e43fa8d75a54d6adf610de11626b8eb6ededa7",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ4_XS.gguf.part5of5",
+      "blobId": "36a6a347cc81c69f6b53e6ecd7fdc8569c761967",
+      "size": 40475946688,
+      "lfs": {
+        "sha256": "607cd496127c518616e5c551afe1deb4954f9ab6a07b1b8ce7439383ba765027",
+        "size": 40475946688,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q2_K.gguf.part1of4",
+      "blobId": "4962cbb8b5906eca7d2e819b58cb9bbc00c6a03e",
+      "size": 37580963840,
+      "lfs": {
+        "sha256": "1915f685719c89a4f9bcfd49ba0ef8d58bc814ebd195451762001b7663b9c72a",
+        "size": 37580963840,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q2_K.gguf.part2of4",
+      "blobId": "9d6be4e542c280d335bada628d564181544fe213",
+      "size": 37580963840,
+      "lfs": {
+        "sha256": "049dd30d9931359370343c97c72451403d4cc594ed0bc960d898f9c113c5fd58",
+        "size": 37580963840,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q2_K.gguf.part3of4",
+      "blobId": "af5c4d94776bda993616d4fbf519b2c45bc0a0de",
+      "size": 37580963840,
+      "lfs": {
+        "sha256": "710b18c292650f462a9064333479f4dcfd4b3a71192b153be63b9f68653d5614",
+        "size": 37580963840,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q2_K.gguf.part4of4",
+      "blobId": "2fd4ab0aa2bd1b8f1ee7884faba993f7d40d5cbc",
+      "size": 36579897024,
+      "lfs": {
+        "sha256": "f3ed5c4b1d39c53a3184b27c7381369c0b068f99900efa30030e188913fa9314",
+        "size": 36579897024,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_L.gguf.part1of5",
+      "blobId": "3a76a96852c2970bb4d82de11a84a7644064c966",
+      "size": 42949672960,
+      "lfs": {
+        "sha256": "1a9d96656fba1f169b2b4c286427591b243e5d8b5cdb4ca6e94ba17e886f643a",
+        "size": 42949672960,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_L.gguf.part2of5",
+      "blobId": "60ad70ba6bb84cbe069fc5e4470d2573454d850b",
+      "size": 42949672960,
+      "lfs": {
+        "sha256": "29cafd71649991daf1444f1de83d70382e84ab56cf4f42b053ada107488e892c",
+        "size": 42949672960,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_L.gguf.part3of5",
+      "blobId": "cffd741efcde322d236f4df87d8e6e3aed25d877",
+      "size": 42949672960,
+      "lfs": {
+        "sha256": "2fb8d05cba6f512b37fed06c225830444e6500a56f25b0defdcd9ef3de29a82f",
+        "size": 42949672960,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_L.gguf.part4of5",
+      "blobId": "6db728eaca1fc6efc698ba54e1993c42ccb49f83",
+      "size": 42949672960,
+      "lfs": {
+        "sha256": "7bc03ca533a979d26b7a9715253d02ff310bb9855b4ee6d59ec6b694ba6b055b",
+        "size": 42949672960,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_L.gguf.part5of5",
+      "blobId": "645c6cd391baf0efc81ec25ce83685a809f27869",
+      "size": 41039785664,
+      "lfs": {
+        "sha256": "63ec6d923e878ed7c83d5a89bd65497ea524299545cbafefb978c80d63e8d37f",
+        "size": 41039785664,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_M.gguf.part1of4",
+      "blobId": "e4fa844b6a978e83bdb14095427c332dcb65172d",
+      "size": 49392123904,
+      "lfs": {
+        "sha256": "4c3ecb4b5f8b1aa593a331fe2b6bf13ce5b4202e456fc0b1c9fd933d046d111c",
+        "size": 49392123904,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_M.gguf.part2of4",
+      "blobId": "daa5e3bb5be6bcdee94069ac9764171d8b3c0946",
+      "size": 49392123904,
+      "lfs": {
+        "sha256": "2b17b98f13b82a356abe21ce34019b9ee964f58308fab3368eee2bd76a8acae7",
+        "size": 49392123904,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_M.gguf.part3of4",
+      "blobId": "f58e618abb403fc63c2b23e3c37f36d4fb031ea1",
+      "size": 49392123904,
+      "lfs": {
+        "sha256": "c2d329285d7358ea7740206b68f585492f6b077995e35c65afd2084ddbdb8abc",
+        "size": 49392123904,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_M.gguf.part4of4",
+      "blobId": "814eb5e3c27919c61912bbd782e313e69f159e36",
+      "size": 47197023936,
+      "lfs": {
+        "sha256": "453d6f48e6aad14648bcd2e64aba4902f45acf3a465e5524946469448acb7be2",
+        "size": 47197023936,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_S.gguf.part1of4",
+      "blobId": "5927e68ac1f9d2395e0c773b3a3d123eb6747940",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "3c87c75c129679b2b94e83c590a8076141c326bdfda11d2dfe05d6c54760e425",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_S.gguf.part2of4",
+      "blobId": "75058f5a82174f81549810e8a423005b9d09b646",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "420d4ab56315f33b8b964b504ffa7916334ff0d351c5136c9c6e906bccccdd1c",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_S.gguf.part3of4",
+      "blobId": "ac27df9ec5602c676ce5bc8af9763bce2b6f9fad",
+      "size": 44023414784,
+      "lfs": {
+        "sha256": "2ec22f68129726cc349db5f9046215538df39de6c63a442d0039b30a67204f74",
+        "size": 44023414784,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q3_K_S.gguf.part4of4",
+      "blobId": "1488d710735c6ad2b475fa2cdc10c2a4562fd793",
+      "size": 43163414208,
+      "lfs": {
+        "sha256": "4c176000d934b7a25ee90742dc6a5301d854033fcdac4cfd010e0d4544d7e0ac",
+        "size": 43163414208,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_0.gguf.part1of5",
+      "blobId": "43f67b9068ab4f8630c4b66e6553cee4b723c70a",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "f6b6280c1253d4e0b4be62aaa9eca5b5d1a0f70f383e33a2ca1a404680ab9212",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_0.gguf.part2of5",
+      "blobId": "d2630fde13aafe426d23d79c3979b573fa2b4144",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "95b6a9e2fbd21d128a0aab496072e3837b3de651be1b2ac6b97bbd91b169cb62",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_0.gguf.part3of5",
+      "blobId": "f708c6b3788eb60c9424dd0427f587551956f9e1",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "366bcf586cb863efb195d583c11af51112c3a75f2620094ed735ea64cef0c51d",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_0.gguf.part4of5",
+      "blobId": "a5433e00713f5f90b98fde70dc41b79340908a8c",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "e03323aa6764a8c74374c384962695c4dccd22b6fdf6118df2800fd4b3d12851",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_0.gguf.part5of5",
+      "blobId": "97f15a0a5a4b7d5644cafcb156ec0181d66fa7f7",
+      "size": 44990721728,
+      "lfs": {
+        "sha256": "44354b439d56614da5c42449d76b229a3c97e3b19bf3e536b8a203f5d5f3800f",
+        "size": 44990721728,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_M.gguf.part1of5",
+      "blobId": "4e4e4ce063b0e3001ec186c546988b0ac44266a0",
+      "size": 49392123904,
+      "lfs": {
+        "sha256": "84c1ac6fb4b85e43baa4b5b3edf58ec9d52043b577c981d67f5cd174ef1302d8",
+        "size": 49392123904,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_M.gguf.part2of5",
+      "blobId": "e646f184d117575f74e079f85f902e81115fa68e",
+      "size": 49392123904,
+      "lfs": {
+        "sha256": "4ce2fd582246d419f057f23d9f54957507dc714afed967f9856b0f3ab2c70e48",
+        "size": 49392123904,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_M.gguf.part3of5",
+      "blobId": "fba40754a49ba1e3b87d90bad99cb3a1384699df",
+      "size": 49392123904,
+      "lfs": {
+        "sha256": "6cabd5d94fa5f8163894e0f675679831503fec9f12ec3d89db934aa1c0a4d33a",
+        "size": 49392123904,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_M.gguf.part4of5",
+      "blobId": "b4fb1245436caa70fb99df934676f171d1f69c01",
+      "size": 49392123904,
+      "lfs": {
+        "sha256": "1d3219958373caef43a619c839883be38f78083b68ea39217ab13430e20b92f0",
+        "size": 49392123904,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_M.gguf.part5of5",
+      "blobId": "2d809ab6eb5c9feb7ab221d368fd5461d0637b7e",
+      "size": 45501116096,
+      "lfs": {
+        "sha256": "9e623ecffc147544df3cd08824683e6455115f2e745da97b4fccdcea5b0a1dbf",
+        "size": 45501116096,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_S.gguf.part1of5",
+      "blobId": "63db04f2550e9bff7b7d68770a00b54527a9b23a",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "4fef09b007d520825d05a9381f1bbf2ca30b57d54d4846630c7788d55f502364",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_S.gguf.part2of5",
+      "blobId": "ecb0f16e80b5e376cefba5d7d6f0bf673b197169",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "7f7eccb9a25761e11ad5e4f575ba14855a2bd7068c33f73b62b5e278f923c132",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_S.gguf.part3of5",
+      "blobId": "9d7b3d8c4479d22343e771a3bae3f072f1f3d671",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "1834d24a2d52653ef808628271effc961587c2e13964d875a6deeb7f66c7ff14",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_S.gguf.part4of5",
+      "blobId": "1b2b1060a793fc97dfab8ad1da72860fc8868821",
+      "size": 46170898432,
+      "lfs": {
+        "sha256": "2db91a2fdc02cded62510fdf623c3667b7196185608ccce17a930e6541657241",
+        "size": 46170898432,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q4_K_S.gguf.part5of5",
+      "blobId": "84ca0cd9dd5b41b09d7a53f34cbb76e51b059f05",
+      "size": 45816999616,
+      "lfs": {
+        "sha256": "91ad37b44a8e3a07a7538e691b916caabb10eddd1052327267628eccab860990",
+        "size": 45816999616,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_M.gguf.part1of6",
+      "blobId": "c3acf1805aec2499cbe0444d56d7671fda048163",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "5788e7441bb16b0985f59d6ac77adb0d8086b860f1d3f1463ff44d44db88ab2c",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_M.gguf.part2of6",
+      "blobId": "6b5dd2549d8e3537760c3cd37b63437a10678c9a",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "ac3a92b00e80681cee847bc431178f1b017ae2537769a228437a5789627dd0cb",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_M.gguf.part3of6",
+      "blobId": "5e5ccb576c2be2eae16117cea740e2bcbe16695d",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "ff23cf3a1d450c3f7178a495a4c156d04c1c7cfb611e84f5a720e9d4acb8f889",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_M.gguf.part4of6",
+      "blobId": "6baca19c021979aa8c5d53478ac181479bc5f552",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "e5ed71b435dc8c5fc5a385914c4a01019e1b0452d9d8443254d2113c92c57d35",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_M.gguf.part5of6",
+      "blobId": "8968f3cce707d65de133cdaed5f3bb1ea2a31caf",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "236119346379d0dbb18452a27bcb3a2349b9423c3854f0658f3b7b968e11eecd",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_M.gguf.part6of6",
+      "blobId": "450d862b509e2506f2fae2b23805cbd5920b41ec",
+      "size": 45054947008,
+      "lfs": {
+        "sha256": "337af8ba9e53643de55b563e1c4061f5c886357160f2e06e7e18b600cf7f9e17",
+        "size": 45054947008,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_S.gguf.part1of6",
+      "blobId": "a2c152057d497c5d8cdb7b8196a2547eb2cbde3f",
+      "size": 47244640256,
+      "lfs": {
+        "sha256": "ddf4f92f4703902f2a4df9a009e5040ef81def433da3f74f07a56cca6ac6f1f0",
+        "size": 47244640256,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_S.gguf.part2of6",
+      "blobId": "d820440eee4b4e631c527b623b3e4184decaa997",
+      "size": 47244640256,
+      "lfs": {
+        "sha256": "d84ee8431539a7fa7c2cfe06ed41ebd60fd0866031ae77308841b7bf442501df",
+        "size": 47244640256,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_S.gguf.part3of6",
+      "blobId": "96cda1e7643007816e83fa9fe7dd304b0f851051",
+      "size": 47244640256,
+      "lfs": {
+        "sha256": "e5708e94c17583a2bd21cf1e626919af1391f95505b8f46c680b00b1c27561da",
+        "size": 47244640256,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_S.gguf.part4of6",
+      "blobId": "3da72d7ba8b5324aa976fab7be3e136a70198d1b",
+      "size": 47244640256,
+      "lfs": {
+        "sha256": "2aaadbdbcd4536cd4d18577a27e94be877771cb2cb4d399f991de0368c07a507",
+        "size": 47244640256,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_S.gguf.part5of6",
+      "blobId": "b74d4fa9afd9504b6b59dbd67186a66d2d50bf9d",
+      "size": 47244640256,
+      "lfs": {
+        "sha256": "456bb2e7c65ddff00e2629250aa1a0a9d654ca838ac362728b6dbf2a5b7614fa",
+        "size": 47244640256,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q5_K_S.gguf.part6of6",
+      "blobId": "3eb9ae6c7a9b45c133690a1d11a590dedcd086b7",
+      "size": 43101712064,
+      "lfs": {
+        "sha256": "5c3b56189d59d5ee6f1ac1a2987cd3f3fe5e1fb313ff4f2288af5d5db175b856",
+        "size": 43101712064,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q6_K.gguf.part1of7",
+      "blobId": "2a47168b340f7e39c1410e350c92a3891630be92",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "a5cd37ae6bac560ac8d4ba06fb17c71257f8719bff6db531107cf70bbfd3bfcf",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q6_K.gguf.part2of7",
+      "blobId": "350959a27f5889fb311bbf55888e2c25b43f53ef",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "6bba5eb37c33c1161550c7cd5961dcc52d9dff5d72f17c65fc8c81e2eaf6caa9",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q6_K.gguf.part3of7",
+      "blobId": "be2a5f54e7dcce4da94dadb56036eabd79974ec8",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "510285aec83da2aaa77a87afe3d45536ee541849b595cad98a91b6ee60dc4a3c",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q6_K.gguf.part4of7",
+      "blobId": "7aa398a972027a5fbfea053abc8257326c8c81bf",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "6b7a579b8793c66614829e252a312fdc8ce2a47e88434b3e56c2d77c1df7db2d",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q6_K.gguf.part5of7",
+      "blobId": "04daadb8a732657e9b0abc5372082c741ae00d74",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "ceadd6491952206f9a74aefb6b5545570583ff4a015bc42a99770e0aa550062f",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q6_K.gguf.part6of7",
+      "blobId": "594980e5154ddf9a593a3622c4cf4440caacd1ec",
+      "size": 48318382080,
+      "lfs": {
+        "sha256": "2a271912e47a1a4f2cfd54ca6a0d52b92815d5a5f34e6bf18bb9842e18336a14",
+        "size": 48318382080,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-Q6_K.gguf.part7of7",
+      "blobId": "a326034663a0da4bd7e4e50b77a94cc231519e27",
+      "size": 43037388480,
+      "lfs": {
+        "sha256": "639433d845d85036bd84146d646ca895ec4b464549d14ef59bbd560fa57578d5",
+        "size": 43037388480,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "ca9f6befdecb8ceae436633207803076b300b54f",
+      "size": 28920
+    },
+    {
+      "rfilename": "imatrix.dat",
+      "blobId": "99988e74780d1bfd85530f1b69bdb2c6d22b97eb",
+      "size": 76411713,
+      "lfs": {
+        "sha256": "6632aa9e7b761d5353da10b9b919d45df159fa5c55eb30b29d74cc5673613df8",
+        "size": 76411713,
+        "pointerSize": 133
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2024-09-29T08:22:08.000Z",
+  "usedStorage": 3898411190529
+}

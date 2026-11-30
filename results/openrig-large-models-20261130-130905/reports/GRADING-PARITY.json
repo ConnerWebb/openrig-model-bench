@@ -1,0 +1,14 @@
+{
+  "parent": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922",
+  "normalized_changed_files": {
+    "catalog.py": false,
+    "cases.py": false,
+    "worker.py": false,
+    "extension.ts": false,
+    "proxy.py": false,
+    "orchestrator.py": true,
+    "common.py": true,
+    "transport_policy.py": true
+  },
+  "allowed_changes": "New model IDs;16K model/window aliases and32KB context-view cap applied to BOTH models; revision label. Task contracts,private acceptance,guards,tool execution,closure and sampling unchanged. A separately labelled8K/1024-output profile is used ONLY for optional405B known-reference qualification, never primary coding scores."
+}

@@ -1,0 +1,52 @@
+{
+  "created": 1796066127.2077186,
+  "models": {
+    "q122": "qwen3.5:122b",
+    "q235": "private-qwen235-q2"
+  },
+  "tasks": [
+    "py-csv",
+    "cpp-buffer",
+    "py-queue",
+    "cpp-csv"
+  ],
+  "seeds": [
+    42,
+    43
+  ],
+  "context": 16384,
+  "context_bytes": 32000,
+  "harness_revision": "h5.5-large16k-v1",
+  "primary_trial_count": 16,
+  "baseline_fresh": true,
+  "historical_scores_pooled": false,
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "top_k": 40,
+    "repeat_penalty": 1,
+    "num_predict": 4096,
+    "think": false
+  },
+  "guards": {
+    "min_available_gib": 16,
+    "low_memory_seconds": 20,
+    "max_turn_minutes": 15,
+    "max_controller_attempts": 3,
+    "max_tools_per_turn": 120,
+    "slots": 1,
+    "saved_prompt_cache_mib": 2048,
+    "kv_cache": "f16"
+  },
+  "capacity_only_candidate": {
+    "model": "private-llama405-iq1s",
+    "quant": "IQ1_S",
+    "contexts": [
+      4096,
+      8192
+    ],
+    "purpose": "Bounded memory/GPU/tool feasibility. No ranking or coding-quality score unless a separately labelled guarded workflow can fit safely. Does not enter16K comparison.",
+    "max_output": 256
+  },
+  "scope": "Matched Python/C++ comparison at16K for baseline and Qwen235Q2. Llama405 extreme-quant capacity experiment separately. No production changes; all primary tasks,public/private acceptance and tool/closure authority checks unchanged. Downloads finish before scored timing. No firmware/driver/network/default changes."
+}
