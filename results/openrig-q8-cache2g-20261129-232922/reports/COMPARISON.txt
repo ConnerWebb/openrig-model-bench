@@ -7,7 +7,7 @@ Qwen3.5 122B Q4_K_M (current baseline) | cpp | 2/2 | 100.0 | 9.7 | 12.4108565924
 Qwen3.8 27B Q8_0 | python | 2/2 | 100.0 | 16.4 | 7.3024148631600925 | 0 | 0
 Qwen3.8 27B Q8_0 | cpp | 1/2 | 50.0 | 51.4 | 1.166922049900269 | 1 | 3
 Coder-Next 80B Q8_0 | python | 3/4 | 75.0 | 53.1 | 3.390277481935394 | 3 | 1
-Coder-Next 80B Q8_0 | cpp | 1/3 | 33.333333333333336 | 79.1 | 0.7589672479299675 | 0 | 4
+Coder-Next 80B Q8_0 | cpp | 2/4 | 50.0 | 110.5 | 1.0858700802407257 | 0 | 6
 
 Failures and limitations:
 matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1: ['workflow/closure', 'transport-errors-observed', 'workflow-timeout']; Repair budget exhausted; Fifteen-minute agent-turn deadline reached; evidence /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1/result.json

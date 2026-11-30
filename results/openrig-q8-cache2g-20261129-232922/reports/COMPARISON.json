@@ -1,5 +1,5 @@
 {
-  "at": 1796030171.2546313,
+  "at": 1796032053.391623,
   "complete": false,
   "summary": [
     {
@@ -75,15 +75,15 @@
     {
       "model": "nextq8",
       "language": "cpp",
-      "accepted": 1,
-      "finalized": 3,
-      "scoreable": 3,
+      "accepted": 2,
+      "finalized": 4,
+      "scoreable": 4,
       "planned": 4,
-      "accepted_percent": 33.333333333333336,
-      "seconds": 4743.287684440613,
-      "accepted_tasks_per_hour": 0.7589672479299675,
+      "accepted_percent": 50.0,
+      "seconds": 6630.627485752106,
+      "accepted_tasks_per_hour": 1.0858700802407257,
       "tool_errors": 0,
-      "transport_errors": 4,
+      "transport_errors": 6,
       "resource_limited": 0
     }
   ],
@@ -172,6 +172,34 @@
       "failure": "Repair budget exhausted",
       "last_stage_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
       "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-nextq8-cpp-csv-s43-h5.5-cache2g-v1",
+      "model": "nextq8",
+      "language": "cpp",
+      "task": "cpp-csv",
+      "seed": 43,
+      "accepted": true,
+      "interrupted": false,
+      "resource_limited": false,
+      "seconds": 1887.339801311493,
+      "attempts": 3,
+      "completion_tokens": 41820,
+      "tokens_per_wall_second": 22.158172031840643,
+      "median_request_ttft_seconds": 13.282431986997835,
+      "requests": 82,
+      "tool_errors": 0,
+      "transport_errors": 2,
+      "peak_system_used_gib": 104.39578247070312,
+      "peak_gpu_gtt_used_gib": 81.92171096801758,
+      "swap_in_pages": 145,
+      "swap_out_pages": 0,
+      "categories": [
+        "transport-errors-observed"
+      ],
+      "failure": null,
+      "last_stage_feedback": null,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-cpp-csv-s43-h5.5-cache2g-v1/result.json"
     },
     {
       "id": "matched-nextq8-py-csv-s42-h5.5-cache2g-v1",
