@@ -1,0 +1,13 @@
+RECOMMENDATION AFTER THE MATCHED Q8 SCREEN
+
+Keep the existing Qwen3.5 122B Q4_K_M single-developer default for Python and C++. It completed all8 trials (Python4/4, C++4/4). This is a small screen of two task types per language at two seeds, not a general capability ranking.
+
+Qwen3.8 27B Q8_0 is a promising lower-memory Python option:4/4,32.9 active task minutes versus46.9 for the baseline. The difference includes one long baseline queue repair; median accepted task time was8.3 versus7.4 minutes, so this is not proof of uniformly faster Python work. It failed both C++ CSV trials (C++2/4) and its final code still failed independent checks. Consider it an optional Python candidate, not a replacement for the general default.
+
+Coder-Next80B Q8_0 completed Python3/4 and C++2/4. Post-run read-only private checks passed all4 final C++ implementations: one failed task never achieved native verified closure; the other retained failing generated tests. Its failed Python queue still violated the contract. These diagnostics do not convert failures into completions. It can be quick on successful simple jobs but repair and workflow failures made total work time163.6 minutes for8 trials, versus69.3 for the baseline and126.6 for Qwen3.8.
+
+All three used32K context,4096 response cap,one inference slot/developer,the same sampling,task contracts and private checks. All were fully GPU resident. The primary cohort uniformly limited the optional saved-prompt host-RAM cache to2GiB. No weight precision or FP16 KV precision was reduced. The earlier default8GiB-cache screen hit the16GiB host-memory reserve with Next; that incomplete cohort is preserved separately and not pooled into these scores. Primary cohort had no global resource interruption; Next still had the smallest reserve (18.3GiB minimum available,106.7GiB peak whole-system usage).
+
+No production switch is needed or performed. Production model/fleet defaults, services, D&D engine and Unity remained unchanged. The private benchmark controller, inference service and native daemon shut down cleanly. No new parallel settings were tested or recommended by this single-agent screen.
+
+See FINAL-RESULTS.txt, FINAL-RESULTS.json, FINAL-TRIALS.csv, TERMINAL-CODE-DIAGNOSTICS.json, FINAL-VERIFICATION.json and ROLLBACK.txt. Historical answers, histories, raw streams, compiler/sanitizer logs, resource telemetry, immutable harness and the initial memory-guard screen remain preserved. Public backup excludes model weights, production state, credentials and private database checkpoints.
