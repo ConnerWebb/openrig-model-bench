@@ -1,5 +1,5 @@
 {
-  "at": 1796026645.7251656,
+  "at": 1796028647.3410792,
   "complete": false,
   "summary": [
     {
@@ -76,14 +76,14 @@
       "model": "nextq8",
       "language": "cpp",
       "accepted": 0,
-      "finalized": 1,
-      "scoreable": 1,
+      "finalized": 2,
+      "scoreable": 2,
       "planned": 4,
       "accepted_percent": 0.0,
-      "seconds": 2570.1016087532043,
+      "seconds": 4578.098297119141,
       "accepted_tasks_per_hour": 0.0,
       "tool_errors": 0,
-      "transport_errors": 2,
+      "transport_errors": 4,
       "resource_limited": 0
     }
   ],
@@ -117,6 +117,35 @@
       "failure": "Repair budget exhausted",
       "last_stage_feedback": "Fifteen-minute agent-turn deadline reached",
       "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1",
+      "model": "nextq8",
+      "language": "cpp",
+      "task": "cpp-csv",
+      "seed": 42,
+      "accepted": false,
+      "interrupted": false,
+      "resource_limited": false,
+      "seconds": 2007.9966883659363,
+      "attempts": 3,
+      "completion_tokens": 41010,
+      "tokens_per_wall_second": 20.423340455493,
+      "median_request_ttft_seconds": 14.498136576032266,
+      "requests": 91,
+      "tool_errors": 0,
+      "transport_errors": 2,
+      "peak_system_used_gib": 105.68069839477539,
+      "peak_gpu_gtt_used_gib": 81.91942977905273,
+      "swap_in_pages": 171,
+      "swap_out_pages": 0,
+      "categories": [
+        "workflow/closure",
+        "transport-errors-observed"
+      ],
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1/result.json"
     },
     {
       "id": "matched-nextq8-py-csv-s42-h5.5-cache2g-v1",

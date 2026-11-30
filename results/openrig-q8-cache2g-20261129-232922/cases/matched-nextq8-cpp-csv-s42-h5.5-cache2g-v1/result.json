@@ -1,0 +1,42 @@
+{
+  "id": "matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1",
+  "task": "cpp-csv",
+  "language": "cpp",
+  "models": {
+    "developer": "nextq8"
+  },
+  "seed": 42,
+  "variant": 0,
+  "topology": 1,
+  "phase": "matched-screen",
+  "harness_revision": "h5.5-cache2g-v1",
+  "started": 1796026635.3402197,
+  "complete": false,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261129232922-a47f024b041d",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796026636.2242963,
+      "incoming_feedback": "None. "
+    },
+    {
+      "attempt": 2,
+      "started": 1796027538.647646,
+      "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+    },
+    {
+      "attempt": 3,
+      "started": 1796028441.1110942,
+      "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+    }
+  ],
+  "attempts": 3,
+  "failure": "Repair budget exhausted",
+  "last_stage_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
+  "finished": 1796028643.336908,
+  "seconds": 2007.9966883659363,
+  "resource_limited": false
+}
