@@ -1,0 +1,34 @@
+{
+  "native_openrig_exercised": true,
+  "production_launcher_modified_or_invoked": false,
+  "comparison_harness": "frozen h5.5, isolated ports/paths, private100GiB cap and daemon-start status check",
+  "baseline_model_template_and_system_match_current_alias": true,
+  "turn_deadline_seconds": 900,
+  "stage_wait_seconds": 1200,
+  "case_deadline_seconds": 3600,
+  "stage_attempt_budget": 3,
+  "output_limit_per_response": 4096,
+  "context": 32768,
+  "slots": 1,
+  "loaded_models": 1,
+  "thinking": "disabled by OpenAI reasoning_effort none on all three",
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "top_k": 40,
+    "repeat_penalty": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0
+  },
+  "resource_guard": {
+    "private_MemoryMax_GiB": 100,
+    "private_MemorySwapMax": 0,
+    "minimum_system_MemAvailable_GiB": 16,
+    "low_memory_grace_seconds": 20
+  },
+  "interpretation": "Matched model comparison inside the same guarded benchmark, using current baseline weights/template/system/sampling. It is not a production-default switch or a claim that the production launcher has identical deadline/context-management policy. Historical scores are not pooled.",
+  "saved_prompt_cache_MiB": 2048,
+  "kv_cache_type": "f16",
+  "harness_revision": "h5.5-cache2g-v1",
+  "historical_scores_pooled": false
+}

@@ -1,0 +1,25 @@
+OPENRIG Q8 MATCHED COMPARISON
+Status: In progress; do not interpret missing cells as failures
+
+Model | Language | Accepted/finalized (planned4) | Scoreable accepted% | Total minutes | Accepted tasks/hour | Tool errors | Transport errors
+Qwen3.5 122B Q4_K_M (current baseline) | python | 1/2 | 50.0 | 24.7 | 2.427944269498261 | 0 | 0
+Qwen3.5 122B Q4_K_M (current baseline) | cpp | 2/2 | 100.0 | 26.2 | 4.578073090243925 | 0 | 1
+Qwen3.8 27B Q8_0 | python | 2/2 | 100.0 | 14.9 | 8.071454855794881 | 0 | 0
+Qwen3.8 27B Q8_0 | cpp | 2/2 | 100.0 | 18.7 | 6.412132432570547 | 0 | 0
+Coder-Next 80B Q8_0 | python | 1/2 | 100.0 | 9.3 | 6.448162003020327 | 0 | 1
+Coder-Next 80B Q8_0 | cpp | 1/1 | 100.0 | 2.0 | 30.26694505304144 | 1 | 0
+
+Failures and limitations:
+matched-nextq8-py-queue-s42-h5.5: ['resource-limited', 'transport-errors-observed']; Campaign resource guard stopped admission; None; evidence /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-nextq8-py-queue-s42-h5.5/result.json
+matched-q122-py-queue-s42-h5.5: ['workflow/closure']; Repair budget exhausted; Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.; evidence /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-py-queue-s42-h5.5/result.json
+
+Python and C++ scored separately. No historical score pooling.
+Same tasks, seeds, prompts, hidden acceptance, single-agent topology and sampling for each model.
+A successful native stage closure and independent acceptance are required for acceptance; operator edits to model answers are forbidden.
+Resource-limited and interrupted work are distinguished from coding-quality failures. Tool errors may occur in accepted trials.
+GPU GTT memory shares physical system RAM; do not add them. Swapping metrics are per-trial activity, not old swap occupancy.
+Two tasks and two seeds per language is a small matched screen, not a general capability ranking.
+Primary time includes model loading and permitted repair attempts; download and qualification are unscored.
+
+Production verification: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/PRODUCTION-CHECK.json
+Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/ROLLBACK.txt

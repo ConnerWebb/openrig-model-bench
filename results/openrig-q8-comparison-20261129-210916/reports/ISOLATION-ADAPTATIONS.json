@@ -1,0 +1,32 @@
+{
+  "changes": {
+    "extension-pre-h4.ts": {
+      "before": "5ba8dfa0d82ed915722607c91804f38fde420e78183b92d90459071c006ab305",
+      "after": "5fbd31082c0e2844819ddded3f1fa9b7dbff0cb4dec111d6de82dbafff13ba7b"
+    },
+    "extension.ts": {
+      "before": "9cf0554209e8c303ddea053721fe6679ca617dc9485674026221350f0e0e3689",
+      "after": "7f4c3d50732b09f71af9fad69b39a0b757b7ecc5a363ec5c59cc07f073c6751b"
+    },
+    "replay-profile/worker.py": {
+      "before": "5111e4b1d082aa11157924344989575ec86b65634fbee44c1fe76bbad359c14b",
+      "after": "a5daa20824049e0f64e4fd0e501e92655d721d04b6d9bc6fff1eaa382877a1b6"
+    },
+    "replay-profile/controller.py": {
+      "before": "d3e51604ca6a6ac1959c6358a88411dd46fafa6b23707e3e983606b992b153fa",
+      "after": "6f12000fe0a26ddfdcbae9effdad4bfade21eafdf060c4fd7c2888f2f981f024"
+    },
+    "replay-profile/extension.ts": {
+      "before": "d63fa3d0f5009c49784b21aee3a0f9213308388e8a5986a5abf3c22017c9d8bf",
+      "after": "518decf906b9a4c535a0bed2c806a60831150d8f3f24831dbec50b30c8d7863c"
+    }
+  },
+  "notes": [
+    "Loopback ports 11457/11458/18997",
+    "Private MemoryMax100GiB, MemAvailable16GiB guard unchanged",
+    "Worker and extension file paths relocated to the new isolated source",
+    "Pi retains seat-specific models.json; private fallback only",
+    "Task contracts, acceptance, sampling and repair budget unchanged",
+    "Native status can return stopped with exit0: explicitly check reachable and start the new private daemon. Before trials, manual private daemon startup is preserved in daemon-preflight-start.txt."
+  ]
+}

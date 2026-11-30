@@ -1,0 +1,23 @@
+{
+  "campaign-q122-s42-c32768": {
+    "source": "qwen3.5:122b",
+    "key": "q122",
+    "seed": 42,
+    "context": 32768,
+    "replay": false
+  },
+  "campaign-q27q8-s42-c32768": {
+    "source": "qwen3.8:27b-q8_0",
+    "key": "q27q8",
+    "seed": 42,
+    "context": 32768,
+    "replay": false
+  },
+  "campaign-nextq8-s42-c32768": {
+    "source": "qwen3-coder-next:q8_0",
+    "key": "nextq8",
+    "seed": 42,
+    "context": 32768,
+    "replay": false
+  }
+}

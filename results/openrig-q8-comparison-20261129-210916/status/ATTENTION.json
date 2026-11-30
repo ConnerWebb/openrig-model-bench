@@ -1,0 +1,5 @@
+{
+  "at": 1796016207.0445237,
+  "error": "Resource guard triggered; evidence preserved, no automatic coding failure attribution",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/source/campaign.py\", line 60, in <module>\n    if STOP.is_set():raise RuntimeError('Resource guard triggered; evidence preserved, no automatic coding failure attribution')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Resource guard triggered; evidence preserved, no automatic coding failure attribution\n"
+}

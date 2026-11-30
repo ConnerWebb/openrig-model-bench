@@ -1,0 +1,466 @@
+{
+  "at": 1796016207.031518,
+  "scores": {
+    "q122": {
+      "python": {
+        "accepted": 1,
+        "finalized": 2,
+        "planned": 4,
+        "seconds": 1482.7358458042145,
+        "failures": [
+          {
+            "id": "matched-q122-py-queue-s42-h5.5",
+            "failure": "Repair budget exhausted",
+            "feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
+            "resource_limited": false
+          }
+        ]
+      },
+      "cpp": {
+        "accepted": 2,
+        "finalized": 2,
+        "planned": 4,
+        "seconds": 1572.7140781879425,
+        "failures": []
+      }
+    },
+    "q27q8": {
+      "python": {
+        "accepted": 2,
+        "finalized": 2,
+        "planned": 4,
+        "seconds": 892.03249335289,
+        "failures": []
+      },
+      "cpp": {
+        "accepted": 2,
+        "finalized": 2,
+        "planned": 4,
+        "seconds": 1122.8713810443878,
+        "failures": []
+      }
+    },
+    "nextq8": {
+      "python": {
+        "accepted": 1,
+        "finalized": 2,
+        "planned": 4,
+        "seconds": 558.2986280918121,
+        "failures": [
+          {
+            "id": "matched-nextq8-py-queue-s42-h5.5",
+            "failure": "Campaign resource guard stopped admission",
+            "feedback": null,
+            "resource_limited": true
+          }
+        ]
+      },
+      "cpp": {
+        "accepted": 1,
+        "finalized": 1,
+        "planned": 4,
+        "seconds": 118.94163727760315,
+        "failures": []
+      }
+    }
+  },
+  "trials": [
+    {
+      "id": "matched-q122-py-csv-s42-h5.5",
+      "task": "py-csv",
+      "language": "python",
+      "models": {
+        "developer": "q122"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796010396.0408556,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-34ce1174aa8e",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796010397.076139,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "35acb92f06d7bff338909d17c5887474a6f4bc35af0e6cfd237da01dc627f428",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-py-csv-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796010779.2161825,
+      "seconds": 383.17532682418823,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-py-csv-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-q122-cpp-buffer-s42-h5.5",
+      "task": "cpp-buffer",
+      "language": "cpp",
+      "models": {
+        "developer": "q122"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796010779.498301,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-a77bf162eae2",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796010780.3961759,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "bf4d7ba967fbd2b8d7b0c3d75166ef51484afe3ac8cdda05f459a0ea001be5a2",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-cpp-buffer-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796010962.0986354,
+      "seconds": 182.60033440589905,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-cpp-buffer-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-q122-py-queue-s42-h5.5",
+      "task": "py-queue",
+      "language": "python",
+      "models": {
+        "developer": "q122"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796010977.3652465,
+      "complete": false,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-1dd8a6ea032e",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796010978.4744246,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796011582.6736162,
+          "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        },
+        {
+          "attempt": 3,
+          "started": 1796011896.8191993,
+          "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        }
+      ],
+      "attempts": 3,
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
+      "finished": 1796012076.9257655,
+      "seconds": 1099.5605189800262,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-py-queue-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-q122-cpp-csv-s42-h5.5",
+      "task": "cpp-csv",
+      "language": "cpp",
+      "models": {
+        "developer": "q122"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796012092.2104635,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-7487fc452067",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796012093.0881674,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796012995.5062854,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "attempts": 2,
+      "completed_hash": "414a6ba7dc91d98f447e5b666f7191bee45b0c5af6b0c5524af2e7b92481946f",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-cpp-csv-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796013482.3242073,
+      "seconds": 1390.1137437820435,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q122-cpp-csv-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-q27q8-py-csv-s42-h5.5",
+      "task": "py-csv",
+      "language": "python",
+      "models": {
+        "developer": "q27q8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796013498.0281785,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-d7c12c2e8cf2",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796013499.0319526,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "c7273f70577b5c7e593608a7cf5d489d83550626e5a3e1f3251d701dcac7f8a6",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-py-csv-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796013827.2114651,
+      "seconds": 329.1832866668701,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-py-csv-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-q27q8-cpp-buffer-s42-h5.5",
+      "task": "cpp-buffer",
+      "language": "cpp",
+      "models": {
+        "developer": "q27q8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796013827.4802122,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-d0bdac8eea6f",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796013828.3394685,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "6d93c53ef96e086d7132799cf0956a5d3fbfa4a185f3d8e389bb008267fdf26a",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-cpp-buffer-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796014184.7505283,
+      "seconds": 357.2703161239624,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-cpp-buffer-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-q27q8-py-queue-s42-h5.5",
+      "task": "py-queue",
+      "language": "python",
+      "models": {
+        "developer": "q27q8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796014185.0177598,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-f097a86c3571",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796014185.87214,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "c5afaa3b784fc7e68f21e0c2543fa4e78e8fe0e0b6045298556d06009d2ac02c",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-py-queue-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796014747.8669665,
+      "seconds": 562.8492066860199,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-py-queue-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-q27q8-cpp-csv-s42-h5.5",
+      "task": "cpp-csv",
+      "language": "cpp",
+      "models": {
+        "developer": "q27q8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796014748.1326337,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-fb3db8c22d81",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796014749.0079603,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "e486a4908f27869e57d7513ac7dd31288b53fa4b09d8d118bd9ef35dc13a74d7",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-cpp-csv-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796015513.7336986,
+      "seconds": 765.6010649204254,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-q27q8-cpp-csv-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-nextq8-py-csv-s42-h5.5",
+      "task": "py-csv",
+      "language": "python",
+      "models": {
+        "developer": "nextq8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796015513.9986622,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-adbc35ee6d97",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796015514.866073,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "ae78f156ae3eea92fa7c75d162dbe63fbbb268724bb7ce384ade5a3d3caef4e4",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-nextq8-py-csv-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796015629.0126758,
+      "seconds": 115.01401352882385,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-nextq8-py-csv-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-nextq8-cpp-buffer-s42-h5.5",
+      "task": "cpp-buffer",
+      "language": "cpp",
+      "models": {
+        "developer": "nextq8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796015629.2792532,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-f736dda663e2",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796015630.138524,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "c44f122973ec46cab6970080435f26420c4fef6c424461c41a04cdf68c71a305",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-nextq8-cpp-buffer-s42-h5.5/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796015748.2208905,
+      "seconds": 118.94163727760315,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-nextq8-cpp-buffer-s42-h5.5/result.json"
+    },
+    {
+      "id": "matched-nextq8-py-queue-s42-h5.5",
+      "task": "py-queue",
+      "language": "python",
+      "models": {
+        "developer": "nextq8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5",
+      "started": 1796015763.4892755,
+      "complete": false,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129210916-bdd02bf02d76",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796015764.605512,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "failure": "Campaign resource guard stopped admission",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/source/orchestrator.py\", line 196, in run\n    root=merged\n           ^^^^\n  File \"/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/source/orchestrator.py\", line 150, in ordinary_develop\n    self.last_failure=''\n    \n  File \"/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/source/orchestrator.py\", line 125, in wait\n    self.last_failure=reason;atomic(self.seats[role]['control']/('failed-stage-'+str(j.get('assignment'))+'.json'),{'job':j,'reason':reason,'at':time.time()});j=dict(j);j['_stage_failure']=reason;return j\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Campaign resource guard stopped admission\n",
+      "finished": 1796016206.77389,
+      "seconds": 443.2846145629883,
+      "resource_limited": true,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/runs/matched-nextq8-py-queue-s42-h5.5/result.json"
+    }
+  ],
+  "historical_scores_pooled": false
+}
