@@ -1,0 +1,48 @@
+{
+  "model": "private-llama405-iq1s",
+  "quant": "IQ1_S",
+  "primary_coding_eligible": false,
+  "purpose": "Extreme capacity/GPU/tool qualification only; not16K quality comparison",
+  "preflight": {
+    "available_gib": 104.26015853881836,
+    "estimated_weights_kv_workspace_cache_gib": 87.34853714704514,
+    "workspace_and_saved_cache_allowance_gib": 6,
+    "reserve_gib": 16
+  },
+  "probes": [
+    {
+      "context": 4096,
+      "started": 1796070255.1170068,
+      "valid_tool_call": true,
+      "tool_roundtrip_passed": false,
+      "loaded": {
+        "models": [
+          {
+            "name": "campaign-llama405-s42-c4096:latest",
+            "model": "campaign-llama405-s42-c4096:latest",
+            "size": 87115505335,
+            "digest": "59be6ac3f39697fc26429ba7dc5e7dd5d8bb3046eaccb09c6f22fb44e5706d87",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "llama",
+              "families": [
+                "llama"
+              ],
+              "parameter_size": "405.9B",
+              "quantization_level": "IQ1_S"
+            },
+            "expires_at": "2026-11-30T14:55:18.731465173-06:00",
+            "size_vram": 87115505335,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "finished": 1796070318.7328699,
+      "resource_limited": false,
+      "minimum_available_gib": 22.03768539428711
+    }
+  ],
+  "reason": "4K measured reserve/tool reliability does not admit8K with conservative extra KV/workspace reserve"
+}

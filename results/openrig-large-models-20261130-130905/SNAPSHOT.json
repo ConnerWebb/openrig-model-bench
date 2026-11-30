@@ -1,9 +1,34 @@
 {
-  "as_of_utc": "2026-11-30T20:22:30.168985+00:00",
+  "as_of_utc": "2026-11-30T20:37:33.122632+00:00",
   "campaign": "openrig-large-models-20261130-130905",
-  "completed_case_records": 0,
+  "completed_case_records": 4,
   "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
-  "counts": [],
+  "counts": [
+    {
+      "count": 1,
+      "interrupted": false,
+      "language": "cpp",
+      "passed": true,
+      "phase": "matched-screen",
+      "revision": "h5.5-large16k-v1"
+    },
+    {
+      "count": 1,
+      "interrupted": false,
+      "language": "python",
+      "passed": true,
+      "phase": "matched-screen",
+      "revision": "h5.5-large16k-v1"
+    },
+    {
+      "count": 2,
+      "interrupted": false,
+      "language": "cpp",
+      "passed": true,
+      "phase": "qualification",
+      "revision": "h5.5-large16k-v1"
+    }
+  ],
   "do_not_pool_other_cohorts": true,
   "exclusions": [
     "model weights",
@@ -13,13 +38,16 @@
     "external compiler caches"
   ],
   "export_errors": [],
-  "finished_transport_streams": 0,
-  "in_progress_not_scored": [],
+  "finished_transport_streams": 57,
+  "in_progress_not_scored": [
+    "matched-q122-py-queue-s42-h5.5-large16k-v1"
+  ],
   "raw_record_counts_are_not_quality_scores": true,
   "resource_limited_records": 0,
   "status": {
-    "at": 1796066425.0022936,
-    "phase": "waiting-for-downloads",
+    "at": 1796071011.869916,
+    "current": "matched-q122-py-queue-s42-h5.5-large16k-v1",
+    "phase": "coding-trial",
     "pid": 4100874
   }
 }

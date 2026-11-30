@@ -1,0 +1,23 @@
+{
+  "campaign-llama405-s42-c4096": {
+    "source": "private-llama405-iq1s",
+    "key": "llama405",
+    "seed": 42,
+    "context": 4096,
+    "replay": false
+  },
+  "campaign-q122-s42-c16384": {
+    "source": "qwen3.5:122b",
+    "key": "q122",
+    "seed": 42,
+    "context": 16384,
+    "replay": false
+  },
+  "campaign-q235-s42-c16384": {
+    "source": "private-qwen235-q2",
+    "key": "q235",
+    "seed": 42,
+    "context": 16384,
+    "replay": false
+  }
+}

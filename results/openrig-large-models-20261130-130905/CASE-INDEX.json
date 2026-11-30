@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "artifact": "artifacts/cases/matched-q122-cpp-buffer-s42-h5.5-large16k-v1-82986967c8196fd8d618.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-q122-cpp-buffer-s42-h5.5-large16k-v1",
+    "id": "matched-q122-cpp-buffer-s42-h5.5-large16k-v1",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large16k-v1",
+    "score_cohort": "openrig-large-models-20261130-130905",
+    "source_result_sha256": "82986967c8196fd8d618589c1c6c93cf57e4c7c7d4c4707d0025753a1bec01e2",
+    "stored_result_sha256": "82986967c8196fd8d618589c1c6c93cf57e4c7c7d4c4707d0025753a1bec01e2"
+  },
+  {
+    "artifact": "artifacts/cases/matched-q122-py-csv-s42-h5.5-large16k-v1-acb87c03b50d8e5d1aa7.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-q122-py-csv-s42-h5.5-large16k-v1",
+    "id": "matched-q122-py-csv-s42-h5.5-large16k-v1",
+    "interrupted": false,
+    "language": "python",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large16k-v1",
+    "score_cohort": "openrig-large-models-20261130-130905",
+    "source_result_sha256": "acb87c03b50d8e5d1aa7ebfc5e2b0a838f191ba5531b55dd86e8ac8cfaa6c5d9",
+    "stored_result_sha256": "acb87c03b50d8e5d1aa7ebfc5e2b0a838f191ba5531b55dd86e8ac8cfaa6c5d9"
+  },
+  {
+    "artifact": "artifacts/cases/qualification-q122-16k-cpp-buffer-a1a2191147ae2b935a96.tar.gz",
+    "coding_scoreable": false,
+    "complete": true,
+    "directory": "qualification-q122-16k-cpp-buffer",
+    "id": "qualification-q122-16k-cpp-buffer",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-large16k-v1",
+    "score_cohort": "openrig-large-models-20261130-130905",
+    "source_result_sha256": "a1a2191147ae2b935a9650b4034b5bc1ca9c2a4ca85f7cf2a0c9ab1223afdb84",
+    "stored_result_sha256": "a1a2191147ae2b935a9650b4034b5bc1ca9c2a4ca85f7cf2a0c9ab1223afdb84"
+  },
+  {
+    "artifact": "artifacts/cases/qualification-q235-16k-cpp-buffer-a5d47a799124c79aa2f6.tar.gz",
+    "coding_scoreable": false,
+    "complete": true,
+    "directory": "qualification-q235-16k-cpp-buffer",
+    "id": "qualification-q235-16k-cpp-buffer",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "q235"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-large16k-v1",
+    "score_cohort": "openrig-large-models-20261130-130905",
+    "source_result_sha256": "a5d47a799124c79aa2f6d4a3782608bd215ae7f45075022d95269bab9af8cd75",
+    "stored_result_sha256": "a5d47a799124c79aa2f6d4a3782608bd215ae7f45075022d95269bab9af8cd75"
+  }
+]
