@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "artifact": "artifacts/cases/matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1-198cf27ba8226883bcaa.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+    "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "nextq8"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-cache2g-v1",
+    "score_cohort": "openrig-nextq8-rerun-20261130-083420",
+    "source_result_sha256": "198cf27ba8226883bcaa6ae0948b32262eb5ede79ec404d0a20300cc4623c7b7",
+    "stored_result_sha256": "198cf27ba8226883bcaa6ae0948b32262eb5ede79ec404d0a20300cc4623c7b7"
+  },
+  {
+    "artifact": "artifacts/cases/qualification-nextq8-cpp-buffer-d496a7e90fa070558cf0.tar.gz",
+    "coding_scoreable": false,
+    "complete": true,
+    "directory": "qualification-nextq8-cpp-buffer",
+    "id": "qualification-nextq8-cpp-buffer",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "nextq8"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-cache2g-v1",
+    "score_cohort": "openrig-nextq8-rerun-20261130-083420",
+    "source_result_sha256": "d496a7e90fa070558cf030c9d3218ec18de98babaab7b0eaa25aa40310a2911d",
+    "stored_result_sha256": "d496a7e90fa070558cf030c9d3218ec18de98babaab7b0eaa25aa40310a2911d"
+  }
+]
