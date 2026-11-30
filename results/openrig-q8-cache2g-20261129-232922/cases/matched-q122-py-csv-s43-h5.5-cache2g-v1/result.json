@@ -1,0 +1,34 @@
+{
+  "id": "matched-q122-py-csv-s43-h5.5-cache2g-v1",
+  "task": "py-csv",
+  "language": "python",
+  "models": {
+    "developer": "q122"
+  },
+  "seed": 43,
+  "variant": 0,
+  "topology": 1,
+  "phase": "matched-screen",
+  "harness_revision": "h5.5-cache2g-v1",
+  "started": 1796035569.9889123,
+  "complete": true,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261129232922-b47e47748372",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796035570.9990354,
+      "incoming_feedback": "None. "
+    }
+  ],
+  "attempts": 1,
+  "completed_hash": "b476d6335f193593794bc4672a5e891ccfb8b38c7bc988e1cfef2a599b94ac92",
+  "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q122-py-csv-s43-h5.5-cache2g-v1/seats/developer/project",
+  "review_required": false,
+  "review_approved": null,
+  "finished": 1796035877.3734832,
+  "seconds": 307.3845708370209,
+  "resource_limited": false
+}
