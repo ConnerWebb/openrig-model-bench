@@ -1,0 +1,42 @@
+{
+  "id": "matched-q27q8-cpp-csv-s43-h5.5-cache2g-v1",
+  "task": "cpp-csv",
+  "language": "cpp",
+  "models": {
+    "developer": "q27q8"
+  },
+  "seed": 43,
+  "variant": 0,
+  "topology": 1,
+  "phase": "matched-screen",
+  "harness_revision": "h5.5-cache2g-v1",
+  "started": 1796033517.7678008,
+  "complete": false,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261129232922-23cf75ee1bed",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796033518.642401,
+      "incoming_feedback": "None. "
+    },
+    {
+      "attempt": 2,
+      "started": 1796034421.0477278,
+      "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+    },
+    {
+      "attempt": 3,
+      "started": 1796035231.4864075,
+      "incoming_feedback": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress"
+    }
+  ],
+  "attempts": 3,
+  "failure": "Repair budget exhausted",
+  "last_stage_feedback": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress",
+  "finished": 1796035569.700469,
+  "seconds": 2051.932668209076,
+  "resource_limited": false
+}
