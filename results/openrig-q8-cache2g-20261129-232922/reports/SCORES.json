@@ -1,5 +1,5 @@
 {
-  "at": 1796022227.9568346,
+  "at": 1796026635.3210661,
   "scores": {
     "q122": {
       "python": {
@@ -42,18 +42,25 @@
     },
     "nextq8": {
       "python": {
-        "accepted": 0,
-        "finalized": 0,
+        "accepted": 2,
+        "finalized": 2,
         "planned": 4,
-        "seconds": 0,
+        "seconds": 1836.3264999389648,
         "failures": []
       },
       "cpp": {
         "accepted": 0,
-        "finalized": 0,
+        "finalized": 1,
         "planned": 4,
-        "seconds": 0,
-        "failures": []
+        "seconds": 2570.1016087532043,
+        "failures": [
+          {
+            "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+            "failure": "Repair budget exhausted",
+            "feedback": "Fifteen-minute agent-turn deadline reached",
+            "resource_limited": false
+          }
+        ]
       }
     }
   },
@@ -345,6 +352,129 @@
       "seconds": 2708.20020198822,
       "resource_limited": false,
       "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-q27q8-cpp-csv-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-nextq8-py-csv-s42-h5.5-cache2g-v1",
+      "task": "py-csv",
+      "language": "python",
+      "models": {
+        "developer": "nextq8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-cache2g-v1",
+      "started": 1796022227.9901369,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129232922-2fee6204ef2d",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796022229.4595003,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "b28708751520dc6f1d253b850330aaa5f9b2d30833e5882f1c58c40320be232b",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-py-csv-s42-h5.5-cache2g-v1/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796022378.1383016,
+      "seconds": 150.1481647491455,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-py-csv-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+      "task": "cpp-buffer",
+      "language": "cpp",
+      "models": {
+        "developer": "nextq8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-cache2g-v1",
+      "started": 1796022378.4268126,
+      "complete": false,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129232922-26d14b61e0cb",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796022379.2994666,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796023281.6536715,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "attempt": 3,
+          "started": 1796024047.989756,
+          "incoming_feedback": "STAGE_FAILED: 120 tool-call limit reached"
+        }
+      ],
+      "attempts": 3,
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "Fifteen-minute agent-turn deadline reached",
+      "finished": 1796024948.5284214,
+      "seconds": 2570.1016087532043,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1/result.json"
+    },
+    {
+      "id": "matched-nextq8-py-queue-s42-h5.5-cache2g-v1",
+      "task": "py-queue",
+      "language": "python",
+      "models": {
+        "developer": "nextq8"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-cache2g-v1",
+      "started": 1796024948.8766189,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261129232922-f318e5335761",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796024949.7635,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796025794.0353348,
+          "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        },
+        {
+          "attempt": 3,
+          "started": 1796026470.2801588,
+          "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        }
+      ],
+      "attempts": 3,
+      "completed_hash": "9de99edac205af333b8015d1419d20665b91fc5900157bd66534fecaaab14d9c",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-py-queue-s42-h5.5-cache2g-v1/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796026635.054954,
+      "seconds": 1686.1783351898193,
+      "resource_limited": false,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-cache2g-20261129-232922/runs/matched-nextq8-py-queue-s42-h5.5-cache2g-v1/result.json"
     }
   ],
   "historical_scores_pooled": false

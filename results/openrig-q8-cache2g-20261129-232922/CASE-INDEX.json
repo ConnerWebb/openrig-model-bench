@@ -1,5 +1,59 @@
 [
   {
+    "artifact": "artifacts/cases/matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1-bbd4ee6c42ede4ee2c0c.tar.gz",
+    "coding_scoreable": true,
+    "complete": false,
+    "directory": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+    "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "nextq8"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-cache2g-v1",
+    "score_cohort": "openrig-q8-cache2g-20261129-232922",
+    "source_result_sha256": "bbd4ee6c42ede4ee2c0c82c31be186b02341bb203d832184012726787f7d7c72",
+    "stored_result_sha256": "bbd4ee6c42ede4ee2c0c82c31be186b02341bb203d832184012726787f7d7c72"
+  },
+  {
+    "artifact": "artifacts/cases/matched-nextq8-py-csv-s42-h5.5-cache2g-v1-4ce02540a873a4db3c0d.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-nextq8-py-csv-s42-h5.5-cache2g-v1",
+    "id": "matched-nextq8-py-csv-s42-h5.5-cache2g-v1",
+    "interrupted": false,
+    "language": "python",
+    "models": {
+      "developer": "nextq8"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-cache2g-v1",
+    "score_cohort": "openrig-q8-cache2g-20261129-232922",
+    "source_result_sha256": "4ce02540a873a4db3c0dd3bc9464c3e94e52026615d5b83222b6abf6d31da761",
+    "stored_result_sha256": "4ce02540a873a4db3c0dd3bc9464c3e94e52026615d5b83222b6abf6d31da761"
+  },
+  {
+    "artifact": "artifacts/cases/matched-nextq8-py-queue-s42-h5.5-cache2g-v1-6e562454483d36541e64.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-nextq8-py-queue-s42-h5.5-cache2g-v1",
+    "id": "matched-nextq8-py-queue-s42-h5.5-cache2g-v1",
+    "interrupted": false,
+    "language": "python",
+    "models": {
+      "developer": "nextq8"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-cache2g-v1",
+    "score_cohort": "openrig-q8-cache2g-20261129-232922",
+    "source_result_sha256": "6e562454483d36541e645b0f2301488b0718224d3e57d9ba6781a37c945e91c4",
+    "stored_result_sha256": "6e562454483d36541e645b0f2301488b0718224d3e57d9ba6781a37c945e91c4"
+  },
+  {
     "artifact": "artifacts/cases/matched-q122-cpp-buffer-s42-h5.5-cache2g-v1-aefdd23de7ed1a8698fa.tar.gz",
     "coding_scoreable": true,
     "complete": true,
