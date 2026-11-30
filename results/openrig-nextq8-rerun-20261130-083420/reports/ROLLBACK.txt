@@ -1,1 +1,3 @@
 Production is not changed. Only private units openrig-nextq8-rerun-20261130-083420 and its -inference and optional reporting/backup workers may be stopped. Native daemon is private at localhost18997. Model registry is an independent reflink. Original comparison, answers, histories, archives and defaults remain preserved. Do not restart completed/partial campaign.py in place; preserve interrupted work and use a fresh labelled output. No forced restoration over user edits.
+
+Final verification: production and project snapshots match; private controller,inference,report and native daemon are stopped. The finite independent backup worker exits after final export. No production restoration is required.

@@ -1,0 +1,13 @@
+CODER-NEXT Q8 RERUN RECOMMENDATION
+
+No model-facing harness defect was reproduced. No runtime/check/prompt repair was necessary: the existing guards correctly reported failures, required fresh exact-source verification, and accepted real closures. Offline transport, sequential-tool and completion controls passed,21 original saved test receipts retained verdicts/per-file errors/next actions,6 reference suites passed, and an actual native known-good closure passed.
+
+Affected retries only: Python queue seed43 accepted in8.0minutes. C++ buffer seed42 accepted in1.6minutes. C++ CSV seed42 failed after45.0minutes and3attempts. The CSV agent made no run_tests or finish_stage call in its session; post-run read-only private checks rejected valid CSV inputs, and its own saved tests also failed. ASan was not reached for that failed artifact because the normal required mode failed first; no passing sanitizer result is implied.
+
+The original failed tasks received test feedback and made no finish_stage call. The original buffer run kept manual-debugging after earlier passing checks and introduced a standalone test with stdin-driven/uninitialized inputs. The original CSV run left failing debug tests and ended in a length-limited explanation rather than finishing the repair; its original final core implementation happened to pass separate code diagnostics. The original queue retained an expired-last-attempt defect and repeated the same diagnostic until the stall guard stopped it.
+
+These retries demonstrate variability, not a new balanced model ranking. Do not combine the2 recovered successes with the original8-task score or turn original failures into completions. Original Next Q8 scores remain Python3/4,C++2/4. Keep Qwen3.5 122B as the production default; no production switch was performed. Future work can test a separately labelled concise-test/prompt strategy if desired, rather than weakening verification or extending only this model's budgets.
+
+The public export explicitly marks the native known-good qualification as unscored. This report-labeling clarification does not change scientific scoring or the model-facing harness.
+
+All original/cohort results, histories, answers, saved tests, raw streams, compiler/test evidence, memory telemetry and rollback remain preserved. Production files,service PIDs/start timestamps/environment,D&D and Unity match their before snapshots; private services and daemon stopped cleanly.
