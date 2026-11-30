@@ -105,6 +105,34 @@
       }
     },
     {
+      "at": 1796076716.0516167,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 23171,
+        "applied": true,
+        "before_bytes": 103451,
+        "dropped_messages": 45,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 43.477186415111646,
+      "first_content_seconds": 43.477186415111646,
+      "first_delivered_seconds": 43.47719041304663,
+      "id": "0410d322e7e843448d4e37eadd7be9c8",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 43.4773946760688,
+      "usage": {
+        "completion_tokens": 243,
+        "prompt_tokens": 5068,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 5311
+      }
+    },
+    {
       "at": 1796075305.1927588,
       "complete": true,
       "context_policy": {
@@ -734,6 +762,23 @@
       }
     },
     {
+      "at": 1796076759.6615658,
+      "complete": false,
+      "context_policy": {
+        "applied": false
+      },
+      "error": "[Errno 32] Broken pipe",
+      "first_any_seconds": 14.326989107998088,
+      "first_content_seconds": 14.326989107998088,
+      "first_delivered_seconds": 14.327002383070067,
+      "id": "1c4521bc96e843f09552db6e26c5cf3a",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 79.34737978107296,
+      "usage": null
+    },
+    {
       "at": 1796070379.910748,
       "complete": true,
       "context_policy": {
@@ -754,6 +799,29 @@
           "cached_tokens": 6821
         },
         "total_tokens": 7271
+      }
+    },
+    {
+      "at": 1796077177.722029,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 5.538945225998759,
+      "first_content_seconds": 5.538945225998759,
+      "first_delivered_seconds": 5.538955986034125,
+      "id": "1e6d8761d0004db89977d8321891b6ce",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 19.82801049691625,
+      "usage": {
+        "completion_tokens": 269,
+        "prompt_tokens": 1005,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "total_tokens": 1274
       }
     },
     {
@@ -851,6 +919,34 @@
           "cached_tokens": 4532
         },
         "total_tokens": 4794
+      }
+    },
+    {
+      "at": 1796076913.2581565,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 25029,
+        "applied": true,
+        "before_bytes": 102921,
+        "dropped_messages": 42,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 33.6616220518481,
+      "first_content_seconds": 33.6616220518481,
+      "first_delivered_seconds": 33.66162769286893,
+      "id": "2584dcd0c33e4450b5ec08aef8f922ee",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 33.661920201964676,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 5511,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 5527
       }
     },
     {
@@ -1313,6 +1409,34 @@
       }
     },
     {
+      "at": 1796077516.7133079,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 23202,
+        "applied": true,
+        "before_bytes": 99393,
+        "dropped_messages": 32,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 43.660593908047304,
+      "first_content_seconds": 43.660593908047304,
+      "first_delivered_seconds": 43.66059791506268,
+      "id": "3da19d9341e14b3dae68c260cd0fd826",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 43.66075729508884,
+      "usage": {
+        "completion_tokens": 243,
+        "prompt_tokens": 5069,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 5312
+      }
+    },
+    {
       "at": 1796071443.4399612,
       "complete": true,
       "context_policy": {
@@ -1596,6 +1720,57 @@
       }
     },
     {
+      "at": 1796076949.1634147,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 16.896319641033188,
+      "first_content_seconds": 16.896319641033188,
+      "first_delivered_seconds": 16.896330490941182,
+      "id": "51eb986522a24c48b02f0771523559d4",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 93.73669272195548,
+      "usage": {
+        "completion_tokens": 1382,
+        "prompt_tokens": 2984,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 4366
+      }
+    },
+    {
+      "at": 1796077387.9950643,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 30616,
+        "applied": true,
+        "before_bytes": 105581,
+        "dropped_messages": 33,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 7.522527841152623,
+      "first_content_seconds": 7.522527841152623,
+      "first_delivered_seconds": 7.522534042131156,
+      "id": "54a7373c28cb4c8caf5e4a22ea55ee60",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 7.522849756060168,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 7268,
+        "prompt_tokens_details": {
+          "cached_tokens": 6456
+        },
+        "total_tokens": 7288
+      }
+    },
+    {
       "at": 1796074379.6690905,
       "complete": true,
       "context_policy": {
@@ -1690,6 +1865,34 @@
           "cached_tokens": 5232
         },
         "total_tokens": 5913
+      }
+    },
+    {
+      "at": 1796077255.2138526,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 27320,
+        "applied": true,
+        "before_bytes": 103782,
+        "dropped_messages": 35,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 31.069119681837037,
+      "first_content_seconds": 31.069119681837037,
+      "first_delivered_seconds": 31.069123709807172,
+      "id": "593c318f3fea499895a5e8e75f737e3f",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 31.069302004994825,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 6441,
+        "prompt_tokens_details": {
+          "cached_tokens": 1641
+        },
+        "total_tokens": 6457
       }
     },
     {
@@ -2486,6 +2689,29 @@
       }
     },
     {
+      "at": 1796076630.242451,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 16.10164228407666,
+      "first_content_seconds": 16.10164228407666,
+      "first_delivered_seconds": 16.101654947036877,
+      "id": "7a66b2cf146e4559a3e1ab987693abdb",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 85.80422360706143,
+      "usage": {
+        "completion_tokens": 1259,
+        "prompt_tokens": 2803,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 4062
+      }
+    },
+    {
       "at": 1796076216.9232183,
       "complete": true,
       "context_policy": {
@@ -2578,6 +2804,29 @@
       }
     },
     {
+      "at": 1796077079.4665728,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 16.45134242088534,
+      "first_content_seconds": 16.45134242088534,
+      "first_delivered_seconds": 16.451353451935574,
+      "id": "7e81d44a872a4c09b76d470e03954245",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 98.25200254982337,
+      "usage": {
+        "completion_tokens": 1473,
+        "prompt_tokens": 2856,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 4329
+      }
+    },
+    {
       "at": 1796075068.6791074,
       "complete": true,
       "context_policy": {
@@ -2598,6 +2847,34 @@
           "cached_tokens": 4764
         },
         "total_tokens": 5073
+      }
+    },
+    {
+      "at": 1796077560.513643,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 24579,
+        "applied": true,
+        "before_bytes": 100770,
+        "dropped_messages": 32,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 1.5589700972195715,
+      "first_content_seconds": 1.5589700972195715,
+      "first_delivered_seconds": 1.5589748860802501,
+      "id": "7f3041907e464ac3a5bdd253349aacc4",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 1.559196462156251,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 5334,
+        "prompt_tokens_details": {
+          "cached_tokens": 5311
+        },
+        "total_tokens": 5350
       }
     },
     {
@@ -2968,6 +3245,34 @@
           "cached_tokens": 3873
         },
         "total_tokens": 4780
+      }
+    },
+    {
+      "at": 1796077197.5548208,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 31072,
+        "applied": true,
+        "before_bytes": 102405,
+        "dropped_messages": 33,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 57.526195941027254,
+      "first_content_seconds": 57.526195941027254,
+      "first_delivered_seconds": 57.52619948796928,
+      "id": "8d755de5de494175b6c22581a5c80abf",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 57.526364708086476,
+      "usage": {
+        "completion_tokens": 243,
+        "prompt_tokens": 7158,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 7401
       }
     },
     {
@@ -3851,6 +4156,34 @@
       }
     },
     {
+      "at": 1796077042.9048793,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 30585,
+        "applied": true,
+        "before_bytes": 104663,
+        "dropped_messages": 38,
+        "maximum_bytes": 32000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 36.5265536820516,
+      "first_content_seconds": 36.5265536820516,
+      "first_delivered_seconds": 36.52656016405672,
+      "id": "b292703d795541dd86c73dc8635c6385",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 36.526849969057366,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 7261,
+        "prompt_tokens_details": {
+          "cached_tokens": 1641
+        },
+        "total_tokens": 7281
+      }
+    },
+    {
       "at": 1796074755.9949718,
       "complete": true,
       "context_policy": {
@@ -4141,6 +4474,29 @@
           "cached_tokens": 0
         },
         "total_tokens": 10269
+      }
+    },
+    {
+      "at": 1796076840.9558663,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 0.07645044405944645,
+      "first_content_seconds": 0.07645044405944645,
+      "first_delivered_seconds": 0.07645679614506662,
+      "id": "c04c1b58990c49608ad017a7448adf04",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 72.26438040705398,
+      "usage": {
+        "completion_tokens": 1309,
+        "prompt_tokens": 2559,
+        "prompt_tokens_details": {
+          "cached_tokens": 2558
+        },
+        "total_tokens": 3868
       }
     },
     {
@@ -5288,6 +5644,29 @@
       }
     },
     {
+      "at": 1796077395.5531192,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 22.444917645072564,
+      "first_content_seconds": 22.444917645072564,
+      "first_delivered_seconds": 22.444930389057845,
+      "id": "e808e9e975e742569ca8e5e251aee6b7",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 121.15576921915635,
+      "usage": {
+        "completion_tokens": 1741,
+        "prompt_tokens": 3828,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 5569
+      }
+    },
+    {
       "at": 1796072426.12352,
       "complete": true,
       "context_policy": {
@@ -5761,6 +6140,29 @@
           "cached_tokens": 0
         },
         "total_tokens": 9231
+      }
+    },
+    {
+      "at": 1796077288.4761963,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 13.009821714833379,
+      "first_content_seconds": 13.009821714833379,
+      "first_delivered_seconds": 13.009837163845077,
+      "id": "fc64402c723c4697810fc41a333fbab4",
+      "model": "campaign-q235-s42-c16384",
+      "normalized_tool_call": false,
+      "prefix": "matched-q235-py-queue-s42-h5.5-large16k-v1/developer",
+      "seconds": 99.51316325482912,
+      "usage": {
+        "completion_tokens": 1570,
+        "prompt_tokens": 2290,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        },
+        "total_tokens": 3860
       }
     },
     {
