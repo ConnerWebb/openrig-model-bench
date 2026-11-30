@@ -1,0 +1,49 @@
+{
+  "at": 1796052748.074116,
+  "cohort": "openrig-nextq8-rerun-20261130-083420",
+  "notes": "These diagnostics never change original model answers, task results, end-to-end scores, contracts or sampling. Accepted artifacts use existing evidence; failed final artifacts get new read-only private checks only to distinguish code from test/workflow failure. Resource interruptions are excluded from code-quality verdicts.",
+  "trials": [
+    {
+      "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+      "model": "nextq8",
+      "language": "cpp",
+      "end_to_end_accepted": true,
+      "original_result_sha256": "198cf27ba8226883bcaa6ae0948b32262eb5ede79ec404d0a20300cc4623c7b7",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "8ba635e7006515f7ce9acaa4cc69a6fe6829c95dfca5986db2efe3d7895a5f70",
+      "saved_accepted_hash_matches": true,
+      "private_code_passed": true,
+      "diagnosis": "Read existing private evidence; no tests rerun"
+    },
+    {
+      "id": "matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1",
+      "model": "nextq8",
+      "language": "cpp",
+      "end_to_end_accepted": false,
+      "original_result_sha256": "653307b80175a7e6b28ff36ac4ed1844f7109083198f50dde4f54e75ab085abb",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "4aed86737d04f631034999b31e8d0926f218cb00789964e5c965559680382d02",
+      "private_code_passed": false,
+      "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+      "source_unchanged": true,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-nextq8-rerun-20261130-083420/analysis/terminal-code-diagnostics/matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1/private-suite.json",
+      "terminal_authored_tests_passed": false,
+      "authored_test_evidence": "Post-run read-only check after late edits; does not alter task result"
+    },
+    {
+      "id": "matched-nextq8-py-queue-s43-h5.5-cache2g-v1",
+      "model": "nextq8",
+      "language": "python",
+      "end_to_end_accepted": true,
+      "original_result_sha256": "7781a7ff74ba705a8a2dabd3228339d104cdd2f0a9a8016a2d76ee3b6722cb2d",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "690f983a40ee3cf84cd4f40160582d105a3b8b27c21491876f636a99486be897",
+      "saved_accepted_hash_matches": true,
+      "private_code_passed": true,
+      "diagnosis": "Read existing private evidence; no tests rerun"
+    }
+  ]
+}

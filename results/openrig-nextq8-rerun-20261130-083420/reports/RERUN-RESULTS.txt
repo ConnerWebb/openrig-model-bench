@@ -1,0 +1,21 @@
+CODER-NEXT Q8: INVESTIGATION AND AFFECTED-CELL RERUNS
+
+No reproduced harness/transport/closure rejection in the3 original failed cells. Tests/next actions were delivered. Queue has a genuine expired-final-attempt defect. Buffer continued manual debug rather than obtaining fresh closure; saved stdin-driven C++ debug test has uninitialized inputs when run standalone. CSV retains failing debug tests; final assistant response hit output length while explaining instead of editing. Never reinterpret late standalone test success as valid historic stage closure.
+
+None required by reproduced evidence. Runtime/task contracts, parameters, weights, private checks and guards unchanged; relocated only into a new isolated cohort.
+
+AFFECTED CELLS ONLY
+Task | Seed | Original | Rerun | Rerun minutes | Final code diagnostic
+cpp-buffer | 42 | failed | accepted | 1.6 | True
+cpp-csv | 42 | failed | code/contract failure | 45.0 | False
+py-queue | 43 | failed | accepted | 8.0 | True
+
+SEPARATE LANGUAGE SCORES FOR THESE RETRIES ONLY
+python: 1/1 accepted; 8.0 task minutes; 0 resource interruptions
+cpp: 1/2 accepted; 46.6 task minutes; 0 resource interruptions
+
+Only the3 previously failed cells were rerun. These are selected retries, not a new balanced8-task comparison. Do not merge successes into the old score or claim a new model ranking. Qualification and post-run diagnostics are unscored.
+
+Original full comparison remains: Python3/4, C++2/4 for Next Q8. Original Qwen3.5 baseline4/4 each; Qwen3.8 Q8 Python4/4,C++2/4. Original results were not edited.
+Production/defaults/model settings/D&D/Unity verification: True
+Raw results, model source, saved tests, native transcripts, CPU/sanitizer logs and stream data remain in this cohort. Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-nextq8-rerun-20261130-083420/ROLLBACK.txt

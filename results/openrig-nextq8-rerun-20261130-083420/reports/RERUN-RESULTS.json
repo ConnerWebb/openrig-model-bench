@@ -1,0 +1,157 @@
+{
+  "at": 1796052757.2529275,
+  "cohort": "openrig-nextq8-rerun-20261130-083420",
+  "harness_revision": "h5.5-cache2g-v1",
+  "source_manifest_verified": true,
+  "original_results_unchanged": true,
+  "scores_not_pooled": true,
+  "affected_cell_scores": {
+    "python": {
+      "accepted": 1,
+      "attempted": 1,
+      "minutes": 8.000398381551106,
+      "resource_interrupted": 0
+    },
+    "cpp": {
+      "accepted": 1,
+      "attempted": 2,
+      "minutes": 46.58871603012085,
+      "resource_interrupted": 0
+    }
+  },
+  "trials": [
+    {
+      "id": "matched-nextq8-cpp-buffer-s42-h5.5-cache2g-v1",
+      "task": "cpp-buffer",
+      "language": "cpp",
+      "seed": 42,
+      "original_accepted": false,
+      "rerun_accepted": true,
+      "category": "accepted",
+      "private_final_code_passed": true,
+      "terminal_authored_tests_passed": null,
+      "original_minutes": 42.83502681255341,
+      "rerun_minutes": 1.5561216433842977,
+      "attempts": 1,
+      "resource_limited": false,
+      "failure": null,
+      "invalid_tools": [],
+      "transport_review": [],
+      "minimum_available_gib": 21.18682098388672,
+      "peak_system_used_gib": 103.88898849487305,
+      "peak_gpu_gtt_gib": 81.84247970581055,
+      "source_result_sha256": "198cf27ba8226883bcaa6ae0948b32262eb5ede79ec404d0a20300cc4623c7b7"
+    },
+    {
+      "id": "matched-nextq8-cpp-csv-s42-h5.5-cache2g-v1",
+      "task": "cpp-csv",
+      "language": "cpp",
+      "seed": 42,
+      "original_accepted": false,
+      "rerun_accepted": false,
+      "category": "code/contract failure",
+      "private_final_code_passed": false,
+      "terminal_authored_tests_passed": false,
+      "original_minutes": 33.46661147276561,
+      "rerun_minutes": 45.032594386736555,
+      "attempts": 3,
+      "resource_limited": false,
+      "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+      "invalid_tools": [
+        {
+          "at": 1796049781.4415185,
+          "role": "developer",
+          "op": "edit",
+          "ok": false,
+          "error": "Exact edit anchor must occur once"
+        }
+      ],
+      "transport_review": [
+        {
+          "stream": "c4d44a314a6c410db3b08b7372462d29",
+          "error": "[Errno 32] Broken pipe",
+          "classification": "guard/teardown client cancellation",
+          "matching_boundaries": [
+            "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+          ]
+        },
+        {
+          "stream": "87d3c675eb9d4819aa2d4a240311f296",
+          "error": "[Errno 32] Broken pipe",
+          "classification": "guard/teardown client cancellation",
+          "matching_boundaries": [
+            "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+            "trial teardown"
+          ]
+        }
+      ],
+      "minimum_available_gib": 20.76865005493164,
+      "peak_system_used_gib": 104.30715942382812,
+      "peak_gpu_gtt_gib": 81.87126922607422,
+      "source_result_sha256": "653307b80175a7e6b28ff36ac4ed1844f7109083198f50dde4f54e75ab085abb"
+    },
+    {
+      "id": "matched-nextq8-py-queue-s43-h5.5-cache2g-v1",
+      "task": "py-queue",
+      "language": "python",
+      "seed": 43,
+      "original_accepted": false,
+      "rerun_accepted": true,
+      "category": "accepted",
+      "private_final_code_passed": true,
+      "terminal_authored_tests_passed": null,
+      "original_minutes": 20.22740795612335,
+      "rerun_minutes": 8.000398381551106,
+      "attempts": 1,
+      "resource_limited": false,
+      "failure": null,
+      "invalid_tools": [],
+      "transport_review": [],
+      "minimum_available_gib": 20.980968475341797,
+      "peak_system_used_gib": 104.09484100341797,
+      "peak_gpu_gtt_gib": 81.87126922607422,
+      "source_result_sha256": "7781a7ff74ba705a8a2dabd3228339d104cdd2f0a9a8016a2d76ee3b6722cb2d"
+    }
+  ],
+  "transport_review_issues": [],
+  "investigation": "No reproduced harness/transport/closure rejection in the3 original failed cells. Tests/next actions were delivered. Queue has a genuine expired-final-attempt defect. Buffer continued manual debug rather than obtaining fresh closure; saved stdin-driven C++ debug test has uninitialized inputs when run standalone. CSV retains failing debug tests; final assistant response hit output length while explaining instead of editing. Never reinterpret late standalone test success as valid historic stage closure.",
+  "harness_fixes": "None required by reproduced evidence. Runtime/task contracts, parameters, weights, private checks and guards unchanged; relocated only into a new isolated cohort.",
+  "offline_validation": {
+    "passed": true,
+    "offline_commands": 5,
+    "private_positive_reference_suites": 6
+  },
+  "production_verification": {
+    "at": 1796052747.971483,
+    "changed_protected_files": [],
+    "production_services": {
+      "framework-ollama": {
+        "unchanged": true
+      },
+      "framework-comfyui": {
+        "unchanged": true
+      },
+      "framework-openrig-connector": {
+        "unchanged": true
+      }
+    },
+    "projects": {
+      "/home/cow/Documents/Programming/dnd-combat-engine": {
+        "changed_preexisting_files": [],
+        "git_status_unchanged": true
+      },
+      "/home/cow/Documents/Programming/Gremlin-Garden": {
+        "changed_preexisting_files": [],
+        "git_status_unchanged": true
+      }
+    },
+    "owned_controller_and_inference": {
+      "openrig-nextq8-rerun-20261130-083420": "inactive",
+      "openrig-nextq8-rerun-20261130-083420-inference": "inactive"
+    },
+    "private_daemon_status": "{\n  \"daemon\": {\n    \"state\": \"stopped\",\n    \"reachable\": false,\n    \"message\": \"Daemon not running.\",\n    \"lifecycle\": {\n      \"kind\": \"clean-shutdown\",\n      \"lastSeen\": \"2026-11-30T15:31:48.194Z\",\n      \"stoppedAt\": \"2026-11-30T15:31:48.194Z\"\n    }\n  },\n  \"kernel\": null,\n  \"workspaceRoot\": null,\n  \"rigs\": null,\n  \"cmux\": null\n}\n",
+    "private_daemon_status_stderr": "",
+    "passed": true
+  },
+  "limits": "Only the3 previously failed cells were rerun. These are selected retries, not a new balanced8-task comparison. Do not merge successes into the old score or claim a new model ranking. Qualification and post-run diagnostics are unscored."
+}
