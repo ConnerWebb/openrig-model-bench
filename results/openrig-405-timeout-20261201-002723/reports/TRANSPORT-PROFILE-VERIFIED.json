@@ -1,5 +1,5 @@
 {
-  "at": 1796108105.00291,
+  "at": 1796110813.80611,
   "passed": true,
   "settings": [
     {
@@ -23,6 +23,12 @@
     {
       "case": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
       "identity": "team-developer@bench-261201002723-798cc4d67243",
+      "httpIdleTimeoutMs": 900000,
+      "settings_sha256": "28b39be819284b69c4918032c919012c3969d8f5e7437a21309fe23b95919207"
+    },
+    {
+      "case": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2",
+      "identity": "team-developer@bench-261201002723-37d4a22aa03a",
       "httpIdleTimeoutMs": 900000,
       "settings_sha256": "28b39be819284b69c4918032c919012c3969d8f5e7437a21309fe23b95919207"
     }

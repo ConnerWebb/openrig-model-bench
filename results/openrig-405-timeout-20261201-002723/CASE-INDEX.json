@@ -1,5 +1,23 @@
 [
   {
+    "artifact": "artifacts/cases/matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2-79c07b04aff4466c9b98.tar.gz",
+    "coding_scoreable": true,
+    "complete": false,
+    "directory": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2",
+    "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2",
+    "interrupted": false,
+    "language": "python",
+    "models": {
+      "developer": "l405hf"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-t900-v2",
+    "score_cohort": "openrig-405-timeout-20261201-002723",
+    "source_result_sha256": "79c07b04aff4466c9b98f2bb562574ed3032541d2ac32c50e4ee0e136bf0bf7a",
+    "stored_result_sha256": "79c07b04aff4466c9b98f2bb562574ed3032541d2ac32c50e4ee0e136bf0bf7a"
+  },
+  {
     "artifact": "artifacts/cases/matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2-20debecb3b7ada6258a3.tar.gz",
     "coding_scoreable": true,
     "complete": true,

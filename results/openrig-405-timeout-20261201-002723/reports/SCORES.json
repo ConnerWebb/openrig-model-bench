@@ -1,5 +1,5 @@
 {
-  "at": 1796108105.0024958,
+  "at": 1796110813.8048964,
   "context": 8192,
   "max_output": 1024,
   "http_idle_timeout_ms": 900000,
@@ -86,6 +86,52 @@
       "inference_context": 8192,
       "response_limit": 1024,
       "template_variant": "baseline",
+      "http_idle_timeout_ms": 900000
+    },
+    {
+      "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2",
+      "task": "py-csv",
+      "language": "python",
+      "models": {
+        "developer": "l405hf"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-large8k1024-t900-v2",
+      "started": 1796108105.0200331,
+      "complete": false,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261201002723-37d4a22aa03a",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796108105.8901896,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796109008.2442813,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "attempt": 3,
+          "started": 1796109910.6967354,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "attempts": 3,
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+      "finished": 1796110813.2241313,
+      "seconds": 2708.20409822464,
+      "resource_limited": false,
+      "inference_context": 8192,
+      "response_limit": 1024,
+      "template_variant": "l405hf",
       "http_idle_timeout_ms": 900000
     }
   ],
