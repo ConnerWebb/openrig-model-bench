@@ -1,0 +1,410 @@
+{
+  "at": 1796105830.1519206,
+  "trials": [
+    {
+      "id": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "model": "l405hf",
+      "language": "cpp",
+      "resource_limited": true,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 5,
+        "claim_task": 2,
+        "read": 3,
+        "edit": 1,
+        "get_task": 2,
+        "write": 7,
+        "run_tests": 2,
+        "halt": 2,
+        "turn_settled": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796104919.3617475,
+          "role": "developer",
+          "op": "write",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796105126.0785916,
+          "role": "developer",
+          "op": "run_tests",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796105136.8201613,
+          "role": "developer",
+          "op": "get_task",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796105147.5604172,
+          "role": "developer",
+          "op": "claim_task",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796105224.0037344,
+          "role": "developer",
+          "op": "write",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796105295.2191136,
+          "role": "developer",
+          "op": "write",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796105342.413542,
+          "role": "developer",
+          "op": "write",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796105342.442196,
+          "role": "developer",
+          "op": "halt",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "extension/controller"
+        }
+      ],
+      "rejected_controller_operations": [
+        {
+          "at": 1796105342.442196,
+          "role": "developer",
+          "op": "halt",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage"
+        }
+      ],
+      "guarded_stage_failures": [
+        {
+          "at": 1796103615.1138544,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796104815.5336103,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        }
+      ],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "model": "l405hf",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "get_task": 4,
+        "claim_task": 4,
+        "read": 6,
+        "rig_command": 1,
+        "halt": 2,
+        "write": 2,
+        "run_tests": 1,
+        "turn_settled": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796099832.4665105,
+          "role": "developer",
+          "op": "rig_command",
+          "ok": false,
+          "error": "Only own task inspection allowed; use structured stage tools",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796100128.058549,
+          "role": "developer",
+          "op": "claim_task",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796100414.5002868,
+          "role": "developer",
+          "op": "get_task",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796100425.481971,
+          "role": "developer",
+          "op": "claim_task",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796100425.5096955,
+          "role": "developer",
+          "op": "halt",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "extension/controller"
+        },
+        {
+          "at": 1796101369.0718977,
+          "role": "developer",
+          "op": "write",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796101391.1374893,
+          "role": "developer",
+          "op": "get_task",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796101402.0640752,
+          "role": "developer",
+          "op": "claim_task",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796101402.0898695,
+          "role": "developer",
+          "op": "halt",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "extension/controller"
+        }
+      ],
+      "rejected_controller_operations": [
+        {
+          "at": 1796100425.5096955,
+          "role": "developer",
+          "op": "halt",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage"
+        },
+        {
+          "at": 1796101402.0898695,
+          "role": "developer",
+          "op": "halt",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage"
+        }
+      ],
+      "guarded_stage_failures": [
+        {
+          "at": 1796100100.3626676,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        },
+        {
+          "at": 1796101300.8034594,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        },
+        {
+          "at": 1796102501.1013882,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        }
+      ],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/matched-l405hf-py-csv-s42-h5.5-large8k1024-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 9,
+        "ls": 2,
+        "write": 3,
+        "run": 1,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796098754.585206,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1/seats/developer/project/PUBLIC CASES.json'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
+      "model": "q122",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 3,
+        "ls": 2,
+        "write": 3,
+        "run_tests": 2,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 2,
+      "saved_native_final_files": [
+        "runs/matched-q122-py-csv-s42-h5.5-large8k1024-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "qualification-l405hf-8k-reference",
+      "model": "l405hf",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 2,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/qualification-l405hf-8k-reference/native-final.json"
+      ]
+    },
+    {
+      "id": "qualification-l405std-8k-reference",
+      "model": "l405std",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 4,
+        "rig_command": 1,
+        "turn_settled": 3,
+        "get_task": 2,
+        "claim_task": 1,
+        "read": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796097726.1939888,
+          "role": "developer",
+          "op": "turn_settled",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage",
+          "origin": "extension/controller"
+        }
+      ],
+      "rejected_controller_operations": [
+        {
+          "at": 1796097726.1939888,
+          "role": "developer",
+          "op": "turn_settled",
+          "ok": false,
+          "error": "Stale assignment: this tool call belongs to a previous stage"
+        }
+      ],
+      "guarded_stage_failures": [
+        {
+          "at": 1796096009.7263267,
+          "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        },
+        {
+          "at": 1796097210.0564716,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        },
+        {
+          "at": 1796098410.3925629,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        }
+      ],
+      "public_test_receipts": 0,
+      "saved_native_final_files": [
+        "runs/qualification-l405std-8k-reference/native-final.json"
+      ]
+    },
+    {
+      "id": "qualification-q122-8k-reference",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 10,
+        "ls": 2,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796095166.6956882,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 21] Is a directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/runs/qualification-q122-8k-reference/seats/developer/project/public-inputs'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/qualification-q122-8k-reference/native-final.json"
+      ]
+    }
+  ],
+  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+}

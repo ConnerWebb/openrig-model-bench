@@ -1,0 +1,59 @@
+{
+  "at": 1796105834.1044166,
+  "cohort": "openrig-405-template-20261130-211640",
+  "notes": "These diagnostics never change original model answers, task results, end-to-end scores, contracts or sampling. Accepted artifacts use existing evidence; failed final artifacts get new read-only private checks only to distinguish code from test/workflow failure. Resource interruptions are excluded from code-quality verdicts.",
+  "trials": [
+    {
+      "id": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "model": "l405hf",
+      "language": "cpp",
+      "end_to_end_accepted": false,
+      "original_result_sha256": "60f3c36f72731552176a36d0c30bd3a0572107792fd803653defca879d6bb02e",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "diagnosis": "Resource/interruption excluded from code-quality verdict"
+    },
+    {
+      "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "model": "l405hf",
+      "language": "python",
+      "end_to_end_accepted": false,
+      "original_result_sha256": "e777169b1db09d00ab664fc42e22ef001dd5bfe9dc8843f2f6526d677dd5b2cc",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "d5880f7cf33d4ea16ec2f1442b5cf5c7cb417b0ac8569df75c306ca3b4386413",
+      "private_code_passed": false,
+      "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+      "source_unchanged": true,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/analysis/terminal-code-diagnostics/matched-l405hf-py-csv-s42-h5.5-large8k1024-v1/private-suite.json",
+      "terminal_authored_tests_passed": false,
+      "authored_test_evidence": "Existing exact-hash saved-test receipt; not rerun"
+    },
+    {
+      "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "model": "q122",
+      "language": "cpp",
+      "end_to_end_accepted": true,
+      "original_result_sha256": "724d8d0470d29ad68442881d04cdb86997d5c8042145085ecf441e0369a26f50",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "7a21511cd46a026d6e5236b9a276a3ac265196f5386b9c787a7d3643f7cfdbd3",
+      "saved_accepted_hash_matches": true,
+      "private_code_passed": true,
+      "diagnosis": "Read existing private evidence; no tests rerun"
+    },
+    {
+      "id": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
+      "model": "q122",
+      "language": "python",
+      "end_to_end_accepted": true,
+      "original_result_sha256": "6561b8e081bfaa7c5320e29b404b20ba34a711754927677f0e2edf7407eb8cd8",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "0da3215a8dc6b0758377e9eb1fdefd2cc29896deb610ab7784831b56c62eeb23",
+      "saved_accepted_hash_matches": true,
+      "private_code_passed": true,
+      "diagnosis": "Read existing private evidence; no tests rerun"
+    }
+  ]
+}

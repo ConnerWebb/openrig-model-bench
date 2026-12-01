@@ -1,0 +1,149 @@
+{
+  "at": 1796106875.7550921,
+  "reviewed_events": [
+    {
+      "id": "3a65802283cc4c9aa3e3a9dbbe4511c1",
+      "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796099241.739885,
+      "finished": 1796099546.6000214,
+      "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+      "evidence": [
+        {
+          "at": 1796099541.741,
+          "error": "Request timed out.",
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-701187df9879/sessions/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl"
+        }
+      ],
+      "client_deadline_seconds": 300,
+      "first_upstream_content_seconds": 304.8600489869714,
+      "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+    },
+    {
+      "id": "d2beb1012cda4651a11809050cbd6298",
+      "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796101783.849836,
+      "finished": 1796102131.278737,
+      "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+      "evidence": [
+        {
+          "at": 1796102083.85,
+          "error": "Request timed out.",
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-701187df9879/sessions/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl"
+        }
+      ],
+      "client_deadline_seconds": 300,
+      "first_upstream_content_seconds": 347.42879748204723,
+      "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+    },
+    {
+      "id": "4cb6ce772c2046359e55b7ab9d0752ac",
+      "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796102370.1871276,
+      "finished": 1796102705.6468422,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796102501.1013882,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        },
+        {
+          "at": 1796102501.10186,
+          "reason": "trial teardown"
+        }
+      ]
+    },
+    {
+      "id": "1fcdbe0b00064ce698f7f96403137c37",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796103541.2936542,
+      "finished": 1796103785.793775,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796103615.1138544,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "e7a730d088f94afeb5a9f42e0aa114b2",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796103615.6215546,
+      "finished": 1796104097.203549,
+      "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+      "evidence": [
+        {
+          "at": 1796103915.619,
+          "error": "Request timed out.",
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-dbf51dec8ff1/sessions/2026-12-01T05-25-12-337Z_01a23010-6c11-7064-ba82-2cddd0be0218.jsonl"
+        }
+      ],
+      "client_deadline_seconds": 300,
+      "first_upstream_content_seconds": 481.5819170351606,
+      "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+    },
+    {
+      "id": "b1c589af10ea4e16aa842ef276bbbb14",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "HTTP Error 500: Internal Server Error",
+      "at": 1796104104.5723453,
+      "finished": 1796104540.1074655,
+      "classification": "output-limit-truncated generated tool JSON; backend rejected without execution",
+      "evidence": [
+        {
+          "path": "transport/b1c589af10ea4e16aa842ef276bbbb14/upstream-error.txt",
+          "sha256": "d0e70c3dfb321c5bda4d995bf3ed18140c523a529aa9d1d920e309873f09d90f"
+        }
+      ],
+      "output_limit_tokens": 1024,
+      "journal_evidence": "analysis/transport-review/b1c589af10ea4e16aa842ef276bbbb14-journal.txt",
+      "notes": "Same fixed output cap and chunk guidance for both models. No partialJSON repaired or sourceanswerpatched. Not a lost valid request."
+    },
+    {
+      "id": "9e939dd675664ebfa166494c0ef36bf8",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "Remote end closed connection without response",
+      "at": 1796105716.7123494,
+      "finished": 1796105738.3059402,
+      "classification": "private inference cancellation by resource guard; trial unscored",
+      "evidence": [
+        {
+          "at": 1796105738.3022022,
+          "kind": "resource_guard",
+          "reason": "MemAvailable below16GiB for20s",
+          "sample": {
+            "at": 1796105738.2943766,
+            "available": 17082331136,
+            "system_used": 117216796672,
+            "swap_used": 8582909952,
+            "pswpin": 860289,
+            "pswpout": 3212640,
+            "mem_info_preempt_used": 155533312,
+            "mem_info_vram_used": 442322944,
+            "mem_info_vis_vram_used": 442322944,
+            "mem_info_vis_vram_total": 536870912,
+            "mem_info_gtt_used": 92938588160,
+            "mem_info_vram_total": 536870912,
+            "mem_info_gtt_total": 103079215104,
+            "active_jobs": [
+              "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1"
+            ],
+            "memory_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=223521613\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=222958067\n",
+            "inference_oom_kills": 0
+          }
+        }
+      ]
+    }
+  ],
+  "remaining_unresolved": [],
+  "coding_quality_excluded_trials": [
+    "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+    "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1"
+  ],
+  "notes": "Raw Case results,answers,metrics,contracts,weights,sampling and all previous exports stay unchanged. HTTP500 output-cap rejects are distinct from infrastructure faults. Native300s client deadline is an independently reproduced privateSDK setting issue,so affected oldcohort is diagnostic only for coding quality. Resource events are unscored. Valid guarded end-to-end completions are never fabricated."
+}

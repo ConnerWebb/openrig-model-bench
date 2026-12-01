@@ -1,0 +1,125 @@
+{
+  "at": 1796105830.248836,
+  "cases": [
+    {
+      "case": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "role": "developer",
+      "identity": "team-developer@bench-261130211640-dbf51dec8ff1",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-dbf51dec8ff1/sessions/2026-12-01T05-25-12-337Z_01a23010-6c11-7064-ba82-2cddd0be0218.jsonl",
+          "bytes": 96265,
+          "sha256": "80676eaefc60f76fecf0915cdcee208169746131e683b5559e2f5e97b385cc08",
+          "analysis_files": [
+            "analysis/final-native-histories/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/developer/2026-12-01T05-25-12-337Z_01a23010-6c11-7064-ba82-2cddd0be0218.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    },
+    {
+      "case": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "role": "developer",
+      "identity": "team-developer@bench-261130211640-701187df9879",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-701187df9879/sessions/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl",
+          "bytes": 119623,
+          "sha256": "596bbc1b1e9cd03cb003c92519f093df7887f643970c681e87f26eb222191cf3",
+          "analysis_files": [
+            "analysis/final-native-histories/matched-l405hf-py-csv-s42-h5.5-large8k1024-v1/developer/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    },
+    {
+      "case": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "role": "developer",
+      "identity": "team-developer@bench-261130211640-0aa2c4722065",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-0aa2c4722065/sessions/2026-12-01T04-18-54-727Z_01a22fd3-ba86-700e-a130-c92849c5f2b8.jsonl",
+          "bytes": 76491,
+          "sha256": "73c3abc015ae52eab07de087dd8428b32f06a249a1b8a5c6581ea97f25797c63",
+          "analysis_files": [
+            "analysis/final-native-histories/matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1/developer/2026-12-01T04-18-54-727Z_01a22fd3-ba86-700e-a130-c92849c5f2b8.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    },
+    {
+      "case": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
+      "role": "developer",
+      "identity": "team-developer@bench-261130211640-bac68adadd14",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-bac68adadd14/sessions/2026-12-01T04-16-01-278Z_01a22fd1-14fd-737c-a60f-928ce4db51d5.jsonl",
+          "bytes": 86782,
+          "sha256": "103bad97ef33f45c6695cd5bc53f1466db668f5e49b30d572c97b2ccf2dc9e81",
+          "analysis_files": [
+            "analysis/final-native-histories/matched-q122-py-csv-s42-h5.5-large8k1024-v1/developer/2026-12-01T04-16-01-278Z_01a22fd1-14fd-737c-a60f-928ce4db51d5.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    },
+    {
+      "case": "qualification-l405hf-8k-reference",
+      "role": "developer",
+      "identity": "team-developer@bench-261130211640-ab1dcac4e634",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-ab1dcac4e634/sessions/2026-12-01T03-20-54-327Z_01a22f9e-9f36-7474-bebb-469bbd8c705f.jsonl",
+          "bytes": 51571,
+          "sha256": "15609cbe20bc01e05b119a0e5f8cb404f7705e3dd98388782d79e6ec0454fd8b",
+          "analysis_files": [
+            "analysis/final-native-histories/qualification-l405hf-8k-reference/developer/2026-12-01T03-20-54-327Z_01a22f9e-9f36-7474-bebb-469bbd8c705f.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    },
+    {
+      "case": "qualification-l405std-8k-reference",
+      "role": "developer",
+      "identity": "team-developer@bench-261130211640-6f81763bbf7e",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-6f81763bbf7e/sessions/2026-12-01T03-27-37-026Z_01a22fa4-c442-7140-a54e-218f2553f764.jsonl",
+          "bytes": 64386,
+          "sha256": "61864d570919217376f326ed0e44c62311ae91bd440cbe316f5837c899d7bf39",
+          "analysis_files": [
+            "analysis/final-native-histories/qualification-l405std-8k-reference/developer/2026-12-01T03-27-37-026Z_01a22fa4-c442-7140-a54e-218f2553f764.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    },
+    {
+      "case": "qualification-q122-8k-reference",
+      "role": "developer",
+      "identity": "team-developer@bench-261130211640-635273ad2351",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-635273ad2351/sessions/2026-12-01T03-18-44-657Z_01a22f9c-a4b1-7317-b8a0-bef30e798031.jsonl",
+          "bytes": 69015,
+          "sha256": "f698172de8018ad3d53f1e48d472e75054473e4ed42ff6d62b4c8e369e870836",
+          "analysis_files": [
+            "analysis/final-native-histories/qualification-q122-8k-reference/developer/2026-12-01T03-18-44-657Z_01a22f9c-a4b1-7317-b8a0-bef30e798031.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    }
+  ],
+  "note": "Final native session histories recaptured only after all native work stopped. Original earlier transcript snapshots/results remain untouched. LargeJSONL histories use newline-aligned byte-exact chunks. Public analysis bundles scrub credentials; auth/settings/modelconfiguration are not copied here. Full private state remains in the local evidence archive."
+}

@@ -1,0 +1,84 @@
+LLAMA405: TEMPLATE CONTROLS AND SEPARATE8K/1024 SMOKE
+
+4K API TOOL CONTROLS
+Variant | Valid function call | Consumed result without another call | Min availableGiB
+l405hf | True | False | 20.9
+l405std | True | True | 20.8
+
+NATIVE READ-ONLY QUALIFICATION
+{
+  "baseline_qualified": true,
+  "variants": {
+    "l405hf": {
+      "complete": true,
+      "resource_limited": false,
+      "failure": null
+    },
+    "l405std": {
+      "complete": false,
+      "resource_limited": false,
+      "failure": "Bounded stage/job deadline exceeded: developer"
+    }
+  },
+  "selected": "l405hf",
+  "note": "Natural-language answer after arithmetic tool is separate from native guarded terminal-tool closure. No coding score for unqualified variants."
+}
+
+CODING SMOKE — ONE TRIAL PER LANGUAGE PER SELECTED MODEL
+Model | Python accepted/scoreable | C++ accepted/scoreable | Task minutes
+q122 | 1/1 | 1/1 | 5.6
+l405hf | 0/1 | 0/0 | 110.5
+matched-l405hf-py-csv-s42-h5.5-large8k1024-v1: code/contract failure; code diagnostic=False; savedtests=False; Bounded stage/job deadline exceeded: developer
+matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1: resource/interrupted (not code failure); code diagnostic=None; savedtests=None; Campaign resource guard stopped admission
+
+LIMITS
+OnePythonCSV and oneC++buffer task at seed42 per selected model. Small capability smoke,not a broad ranking.
+Same frozen task contracts,private acceptance,nominal15minute extension timer/20minute controller-stage fallback/60minute case/3attempt guards,FP16KV,2GiB host prompt cache,oneinference slot; context8K/output1024/20000byte view/chunks300 apply equally to baseline and405.
+Original native-GGUF template and officialOllama Llama3.1 template use identical405B IQ1_S weights. Qualification controls never enter coding scores.
+Natural-language arithmetic completion is distinct from guarded finish_stage termination. Fresh actual native known-correct controls decide workflow readiness.
+Resource interruptions and unrun cells are not coding failures. Post-run read-only diagnostic success never becomes an agent completion.
+Original16K primary and32K historical scores remain separate. No production defaults or original engine/Unity files changed.
+
+Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/ROLLBACK.txt
+
+
+TRANSPORT REVIEW AND SCORING CLARIFICATION
+{
+  "reviewed_event_counts": {
+    "private300s SDK/HTTP client timeout before valid buffered tool response": 3,
+    "guard/teardown client cancellation": 2,
+    "output-limit-truncated generated tool JSON; backend rejected without execution": 1,
+    "private inference cancellation by resource guard; trial unscored": 1
+  },
+  "unresolved": [],
+  "coding_quality_excluded_trials": [
+    "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+    "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1"
+  ],
+  "quality_summary": [
+    {
+      "model": "q122",
+      "language": "python",
+      "accepted": 1,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "q122",
+      "language": "cpp",
+      "accepted": 1,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "l405hf",
+      "language": "python",
+      "accepted": 0,
+      "quality_scoreable": 0
+    },
+    {
+      "model": "l405hf",
+      "language": "cpp",
+      "accepted": 0,
+      "quality_scoreable": 0
+    }
+  ]
+}

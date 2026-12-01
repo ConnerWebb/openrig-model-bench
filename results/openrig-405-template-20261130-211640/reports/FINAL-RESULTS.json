@@ -1,0 +1,586 @@
+{
+  "at": 1796105835.4571705,
+  "cohort": "8K1024 separate matched smoke",
+  "context": 8192,
+  "max_output": 1024,
+  "source_manifest_verified": true,
+  "historical_scores_pooled": false,
+  "summary": [
+    {
+      "model": "q122",
+      "language": "python",
+      "accepted": 1,
+      "scoreable": 1,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 2.886829610665639
+    },
+    {
+      "model": "q122",
+      "language": "cpp",
+      "accepted": 1,
+      "scoreable": 1,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 2.7453720132509867
+    },
+    {
+      "model": "l405hf",
+      "language": "python",
+      "accepted": 0,
+      "scoreable": 1,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 60.03185081084569
+    },
+    {
+      "model": "l405hf",
+      "language": "cpp",
+      "accepted": 0,
+      "scoreable": 0,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 50.46635019381841
+    }
+  ],
+  "trials": [
+    {
+      "id": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
+      "model": "q122",
+      "language": "python",
+      "task": "py-csv",
+      "seed": 42,
+      "accepted": true,
+      "category": "accepted",
+      "resource_interrupted": false,
+      "private_final_code_passed": true,
+      "terminal_authored_tests_passed": null,
+      "seconds": 173.20977663993835,
+      "attempts": 1,
+      "failure": null,
+      "minimum_available_gib": 24.974979400634766,
+      "peak_system_gib": 100.100830078125,
+      "peak_gpu_gtt_gib": 77.85775756835938,
+      "transport_review": [],
+      "result_sha256": "6561b8e081bfaa7c5320e29b404b20ba34a711754927677f0e2edf7407eb8cd8",
+      "harness_limited": false,
+      "coding_quality_scoreable": true
+    },
+    {
+      "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "model": "q122",
+      "language": "cpp",
+      "task": "cpp-buffer",
+      "seed": 42,
+      "accepted": true,
+      "category": "accepted",
+      "resource_interrupted": false,
+      "private_final_code_passed": true,
+      "terminal_authored_tests_passed": null,
+      "seconds": 164.7223207950592,
+      "attempts": 1,
+      "failure": null,
+      "minimum_available_gib": 23.815914154052734,
+      "peak_system_gib": 101.25989532470703,
+      "peak_gpu_gtt_gib": 77.78300476074219,
+      "transport_review": [],
+      "result_sha256": "724d8d0470d29ad68442881d04cdb86997d5c8042145085ecf441e0369a26f50",
+      "harness_limited": false,
+      "coding_quality_scoreable": true
+    },
+    {
+      "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "model": "l405hf",
+      "language": "python",
+      "task": "py-csv",
+      "seed": 42,
+      "accepted": false,
+      "category": "harness/transport timeout; coding-quality unscored",
+      "resource_interrupted": false,
+      "private_final_code_passed": false,
+      "terminal_authored_tests_passed": false,
+      "seconds": 3601.9110486507416,
+      "attempts": 3,
+      "failure": "Bounded stage/job deadline exceeded: developer",
+      "minimum_available_gib": 17.70108413696289,
+      "peak_system_gib": 107.37472534179688,
+      "peak_gpu_gtt_gib": 87.20586776733398,
+      "transport_review": [
+        {
+          "id": "3a65802283cc4c9aa3e3a9dbbe4511c1",
+          "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+          "error": "[Errno 32] Broken pipe",
+          "at": 1796099241.739885,
+          "finished": 1796099546.6000214,
+          "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+          "evidence": [
+            {
+              "at": 1796099541.741,
+              "error": "Request timed out.",
+              "source": "isolation/instance/state/pi/team-developer@bench-261130211640-701187df9879/sessions/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl"
+            }
+          ],
+          "client_deadline_seconds": 300,
+          "first_upstream_content_seconds": 304.8600489869714,
+          "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+        },
+        {
+          "id": "d2beb1012cda4651a11809050cbd6298",
+          "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+          "error": "[Errno 32] Broken pipe",
+          "at": 1796101783.849836,
+          "finished": 1796102131.278737,
+          "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+          "evidence": [
+            {
+              "at": 1796102083.85,
+              "error": "Request timed out.",
+              "source": "isolation/instance/state/pi/team-developer@bench-261130211640-701187df9879/sessions/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl"
+            }
+          ],
+          "client_deadline_seconds": 300,
+          "first_upstream_content_seconds": 347.42879748204723,
+          "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+        },
+        {
+          "id": "4cb6ce772c2046359e55b7ab9d0752ac",
+          "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+          "error": "[Errno 32] Broken pipe",
+          "at": 1796102370.1871276,
+          "finished": 1796102705.6468422,
+          "classification": "guard/teardown client cancellation",
+          "evidence": [
+            {
+              "at": 1796102501.1013882,
+              "reason": "Bounded stage/job deadline exceeded: developer"
+            },
+            {
+              "at": 1796102501.10186,
+              "reason": "trial teardown"
+            }
+          ]
+        }
+      ],
+      "result_sha256": "e777169b1db09d00ab664fc42e22ef001dd5bfe9dc8843f2f6526d677dd5b2cc",
+      "harness_limited": true,
+      "coding_quality_scoreable": false
+    },
+    {
+      "id": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "model": "l405hf",
+      "language": "cpp",
+      "task": "cpp-buffer",
+      "seed": 42,
+      "accepted": false,
+      "category": "resource/interrupted (not code failure)",
+      "resource_interrupted": true,
+      "private_final_code_passed": null,
+      "terminal_authored_tests_passed": null,
+      "seconds": 3027.9810116291046,
+      "attempts": 3,
+      "failure": "Campaign resource guard stopped admission",
+      "minimum_available_gib": 15.879844665527344,
+      "peak_system_gib": 109.19596481323242,
+      "peak_gpu_gtt_gib": 86.95019149780273,
+      "transport_review": [
+        {
+          "id": "1fcdbe0b00064ce698f7f96403137c37",
+          "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+          "error": "[Errno 32] Broken pipe",
+          "at": 1796103541.2936542,
+          "finished": 1796103785.793775,
+          "classification": "guard/teardown client cancellation",
+          "evidence": [
+            {
+              "at": 1796103615.1138544,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            }
+          ]
+        },
+        {
+          "id": "e7a730d088f94afeb5a9f42e0aa114b2",
+          "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+          "error": "[Errno 32] Broken pipe",
+          "at": 1796103615.6215546,
+          "finished": 1796104097.203549,
+          "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+          "evidence": [
+            {
+              "at": 1796103915.619,
+              "error": "Request timed out.",
+              "source": "isolation/instance/state/pi/team-developer@bench-261130211640-dbf51dec8ff1/sessions/2026-12-01T05-25-12-337Z_01a23010-6c11-7064-ba82-2cddd0be0218.jsonl"
+            }
+          ],
+          "client_deadline_seconds": 300,
+          "first_upstream_content_seconds": 481.5819170351606,
+          "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+        },
+        {
+          "id": "b1c589af10ea4e16aa842ef276bbbb14",
+          "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+          "error": "HTTP Error 500: Internal Server Error",
+          "at": 1796104104.5723453,
+          "finished": 1796104540.1074655,
+          "classification": "output-limit-truncated generated tool JSON; backend rejected without execution",
+          "evidence": [
+            {
+              "path": "transport/b1c589af10ea4e16aa842ef276bbbb14/upstream-error.txt",
+              "sha256": "d0e70c3dfb321c5bda4d995bf3ed18140c523a529aa9d1d920e309873f09d90f"
+            }
+          ],
+          "output_limit_tokens": 1024,
+          "journal_evidence": "analysis/transport-review/b1c589af10ea4e16aa842ef276bbbb14-journal.txt",
+          "notes": "Same fixed output cap and chunk guidance for both models. No partialJSON repaired or sourceanswerpatched. Not a lost valid request."
+        },
+        {
+          "id": "9e939dd675664ebfa166494c0ef36bf8",
+          "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+          "error": "Remote end closed connection without response",
+          "at": 1796105716.7123494,
+          "finished": 1796105738.3059402,
+          "classification": "private inference cancellation by resource guard; trial unscored",
+          "evidence": [
+            {
+              "at": 1796105738.3022022,
+              "kind": "resource_guard",
+              "reason": "MemAvailable below16GiB for20s",
+              "sample": {
+                "at": 1796105738.2943766,
+                "available": 17082331136,
+                "system_used": 117216796672,
+                "swap_used": 8582909952,
+                "pswpin": 860289,
+                "pswpout": 3212640,
+                "mem_info_preempt_used": 155533312,
+                "mem_info_vram_used": 442322944,
+                "mem_info_vis_vram_used": 442322944,
+                "mem_info_vis_vram_total": 536870912,
+                "mem_info_gtt_used": 92938588160,
+                "mem_info_vram_total": 536870912,
+                "mem_info_gtt_total": 103079215104,
+                "active_jobs": [
+                  "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1"
+                ],
+                "memory_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=223521613\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=222958067\n",
+                "inference_oom_kills": 0
+              }
+            }
+          ]
+        }
+      ],
+      "result_sha256": "60f3c36f72731552176a36d0c30bd3a0572107792fd803653defca879d6bb02e",
+      "harness_limited": true,
+      "coding_quality_scoreable": false
+    }
+  ],
+  "template_controls": {
+    "weight_metadata_identical": true,
+    "sampling_identical": true,
+    "only_template_changed": true,
+    "probes": {
+      "l405hf": {
+        "key": "l405hf",
+        "context": 4096,
+        "started": 1796095014.4159038,
+        "valid_tool_call": true,
+        "tool_roundtrip_passed": false,
+        "loaded": {
+          "models": [
+            {
+              "name": "campaign-l405hf-s42-c4096:latest",
+              "model": "campaign-l405hf-s42-c4096:latest",
+              "size": 87115505335,
+              "digest": "280c791b51f9cff8152915f8446a237c7d7105c7d328f395665161810da33a84",
+              "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                  "llama"
+                ],
+                "parameter_size": "405.9B",
+                "quantization_level": "IQ1_S"
+              },
+              "expires_at": "2026-11-30T21:47:51.147348789-06:00",
+              "size_vram": 87115505335,
+              "context_length": 4096,
+              "runner": "llamacpp"
+            }
+          ]
+        },
+        "finished": 1796095071.148579,
+        "resource_limited": false,
+        "minimum_available_gib": 20.87533187866211,
+        "estimated_remaining_at8k_gib": 16.90658187866211
+      },
+      "l405std": {
+        "key": "l405std",
+        "context": 4096,
+        "started": 1796095071.3515313,
+        "valid_tool_call": true,
+        "tool_roundtrip_passed": true,
+        "loaded": {
+          "models": [
+            {
+              "name": "campaign-l405std-s42-c4096:latest",
+              "model": "campaign-l405std-s42-c4096:latest",
+              "size": 87115505335,
+              "digest": "0f6e537d13ff3f7bb794b690f6e4e08d9458ba6819da5a9fa69f3fb6488ef409",
+              "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                  "llama"
+                ],
+                "parameter_size": "405.9B",
+                "quantization_level": "IQ1_S"
+              },
+              "expires_at": "2026-11-30T21:48:42.690308773-06:00",
+              "size_vram": 87115505335,
+              "context_length": 4096,
+              "runner": "llamacpp"
+            }
+          ]
+        },
+        "finished": 1796095122.6916785,
+        "resource_limited": false,
+        "minimum_available_gib": 20.78466796875,
+        "estimated_remaining_at8k_gib": 16.81591796875
+      }
+    }
+  },
+  "eligibility": {
+    "baseline_qualified": true,
+    "variants": {
+      "l405hf": {
+        "complete": true,
+        "resource_limited": false,
+        "failure": null
+      },
+      "l405std": {
+        "complete": false,
+        "resource_limited": false,
+        "failure": "Bounded stage/job deadline exceeded: developer"
+      }
+    },
+    "selected": "l405hf",
+    "note": "Natural-language answer after arithmetic tool is separate from native guarded terminal-tool closure. No coding score for unqualified variants."
+  },
+  "transport_review_issues": [],
+  "production_verification": {
+    "at": 1796105835.3662891,
+    "changed_protected_files": [],
+    "production_services": {
+      "framework-ollama": {
+        "unchanged": true
+      },
+      "framework-comfyui": {
+        "unchanged": true
+      },
+      "framework-openrig-connector": {
+        "unchanged": true
+      }
+    },
+    "projects": {
+      "/home/cow/Documents/Programming/dnd-combat-engine": {
+        "changed_preexisting_files": [],
+        "git_status_unchanged": true
+      },
+      "/home/cow/Documents/Programming/Gremlin-Garden": {
+        "changed_preexisting_files": [],
+        "git_status_unchanged": true
+      }
+    },
+    "owned_controller_and_inference": {
+      "openrig-405-template-20261130-211640": "inactive",
+      "openrig-405-template-20261130-211640-inference": "inactive"
+    },
+    "private_daemon_status": "{\n  \"daemon\": {\n    \"state\": \"stopped\",\n    \"reachable\": false,\n    \"message\": \"Daemon not running.\",\n    \"lifecycle\": {\n      \"kind\": \"clean-shutdown\",\n      \"lastSeen\": \"2026-12-01T06:15:41.168Z\",\n      \"stoppedAt\": \"2026-12-01T06:15:41.168Z\"\n    }\n  },\n  \"kernel\": null,\n  \"workspaceRoot\": null,\n  \"rigs\": null,\n  \"cmux\": null\n}\n",
+    "private_daemon_status_stderr": "",
+    "passed": true
+  },
+  "limits": [
+    "OnePythonCSV and oneC++buffer task at seed42 per selected model. Small capability smoke,not a broad ranking.",
+    "Same frozen task contracts,private acceptance,nominal15minute extension timer/20minute controller-stage fallback/60minute case/3attempt guards,FP16KV,2GiB host prompt cache,oneinference slot; context8K/output1024/20000byte view/chunks300 apply equally to baseline and405.",
+    "Original native-GGUF template and officialOllama Llama3.1 template use identical405B IQ1_S weights. Qualification controls never enter coding scores.",
+    "Natural-language arithmetic completion is distinct from guarded finish_stage termination. Fresh actual native known-correct controls decide workflow readiness.",
+    "Resource interruptions and unrun cells are not coding failures. Post-run read-only diagnostic success never becomes an agent completion.",
+    "Original16K primary and32K historical scores remain separate. No production defaults or original engine/Unity files changed."
+  ],
+  "reviewed_transport_events": [
+    {
+      "id": "3a65802283cc4c9aa3e3a9dbbe4511c1",
+      "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796099241.739885,
+      "finished": 1796099546.6000214,
+      "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+      "evidence": [
+        {
+          "at": 1796099541.741,
+          "error": "Request timed out.",
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-701187df9879/sessions/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl"
+        }
+      ],
+      "client_deadline_seconds": 300,
+      "first_upstream_content_seconds": 304.8600489869714,
+      "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+    },
+    {
+      "id": "d2beb1012cda4651a11809050cbd6298",
+      "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796101783.849836,
+      "finished": 1796102131.278737,
+      "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+      "evidence": [
+        {
+          "at": 1796102083.85,
+          "error": "Request timed out.",
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-701187df9879/sessions/2026-12-01T04-21-39-714Z_01a22fd6-3f02-72f4-a22c-91e72ebd4dc1.jsonl"
+        }
+      ],
+      "client_deadline_seconds": 300,
+      "first_upstream_content_seconds": 347.42879748204723,
+      "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+    },
+    {
+      "id": "4cb6ce772c2046359e55b7ab9d0752ac",
+      "trial": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796102370.1871276,
+      "finished": 1796102705.6468422,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796102501.1013882,
+          "reason": "Bounded stage/job deadline exceeded: developer"
+        },
+        {
+          "at": 1796102501.10186,
+          "reason": "trial teardown"
+        }
+      ]
+    },
+    {
+      "id": "1fcdbe0b00064ce698f7f96403137c37",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796103541.2936542,
+      "finished": 1796103785.793775,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796103615.1138544,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "e7a730d088f94afeb5a9f42e0aa114b2",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796103615.6215546,
+      "finished": 1796104097.203549,
+      "classification": "private300s SDK/HTTP client timeout before valid buffered tool response",
+      "evidence": [
+        {
+          "at": 1796103915.619,
+          "error": "Request timed out.",
+          "source": "isolation/instance/state/pi/team-developer@bench-261130211640-dbf51dec8ff1/sessions/2026-12-01T05-25-12-337Z_01a23010-6c11-7064-ba82-2cddd0be0218.jsonl"
+        }
+      ],
+      "client_deadline_seconds": 300,
+      "first_upstream_content_seconds": 481.5819170351606,
+      "notes": "Diagnosed harness transport limit,not a coding-quality failure. Originalend-to-end attempt remains recorded; fresh900s cohort tests the repair without pooling."
+    },
+    {
+      "id": "b1c589af10ea4e16aa842ef276bbbb14",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "HTTP Error 500: Internal Server Error",
+      "at": 1796104104.5723453,
+      "finished": 1796104540.1074655,
+      "classification": "output-limit-truncated generated tool JSON; backend rejected without execution",
+      "evidence": [
+        {
+          "path": "transport/b1c589af10ea4e16aa842ef276bbbb14/upstream-error.txt",
+          "sha256": "d0e70c3dfb321c5bda4d995bf3ed18140c523a529aa9d1d920e309873f09d90f"
+        }
+      ],
+      "output_limit_tokens": 1024,
+      "journal_evidence": "analysis/transport-review/b1c589af10ea4e16aa842ef276bbbb14-journal.txt",
+      "notes": "Same fixed output cap and chunk guidance for both models. No partialJSON repaired or sourceanswerpatched. Not a lost valid request."
+    },
+    {
+      "id": "9e939dd675664ebfa166494c0ef36bf8",
+      "trial": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+      "error": "Remote end closed connection without response",
+      "at": 1796105716.7123494,
+      "finished": 1796105738.3059402,
+      "classification": "private inference cancellation by resource guard; trial unscored",
+      "evidence": [
+        {
+          "at": 1796105738.3022022,
+          "kind": "resource_guard",
+          "reason": "MemAvailable below16GiB for20s",
+          "sample": {
+            "at": 1796105738.2943766,
+            "available": 17082331136,
+            "system_used": 117216796672,
+            "swap_used": 8582909952,
+            "pswpin": 860289,
+            "pswpout": 3212640,
+            "mem_info_preempt_used": 155533312,
+            "mem_info_vram_used": 442322944,
+            "mem_info_vis_vram_used": 442322944,
+            "mem_info_vis_vram_total": 536870912,
+            "mem_info_gtt_used": 92938588160,
+            "mem_info_vram_total": 536870912,
+            "mem_info_gtt_total": 103079215104,
+            "active_jobs": [
+              "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1"
+            ],
+            "memory_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=223521613\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=222958067\n",
+            "inference_oom_kills": 0
+          }
+        }
+      ]
+    }
+  ],
+  "coding_quality_excluded_trials": [
+    "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+    "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1"
+  ],
+  "scoreable_field_is_end_to_end_profile_attempts": true,
+  "coding_quality_summary": [
+    {
+      "model": "q122",
+      "language": "python",
+      "accepted": 1,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "q122",
+      "language": "cpp",
+      "accepted": 1,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "l405hf",
+      "language": "python",
+      "accepted": 0,
+      "quality_scoreable": 0
+    },
+    {
+      "model": "l405hf",
+      "language": "cpp",
+      "accepted": 0,
+      "quality_scoreable": 0
+    }
+  ]
+}
