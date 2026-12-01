@@ -123,6 +123,28 @@
       }
     },
     {
+      "at": 1796096512.1302388,
+      "complete": false,
+      "context_policy": {
+        "after_bytes": 19964,
+        "applied": true,
+        "before_bytes": 21406,
+        "dropped_messages": 2,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "error": "[Errno 32] Broken pipe",
+      "first_any_seconds": 617.9647683708463,
+      "first_content_seconds": 617.9647683708463,
+      "first_delivered_seconds": 617.9647768270224,
+      "id": "1f91d564d1224ccebd5af757e700b016",
+      "model": "campaign-l405std-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "qualification-l405std-8k-reference/developer",
+      "seconds": 617.9648746000603,
+      "usage": null
+    },
+    {
       "at": 1796095161.3099337,
       "complete": true,
       "context_policy": {
@@ -218,6 +240,28 @@
         },
         "total_tokens": 2668
       }
+    },
+    {
+      "at": 1796097426.1680286,
+      "complete": false,
+      "context_policy": {
+        "after_bytes": 18996,
+        "applied": true,
+        "before_bytes": 22259,
+        "dropped_messages": 3,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "error": "[Errno 32] Broken pipe",
+      "first_any_seconds": 393.110310297925,
+      "first_content_seconds": 393.110310297925,
+      "first_delivered_seconds": 393.1103162688669,
+      "id": "55510653ce9b4db6ac4153639e74bb75",
+      "model": "campaign-l405std-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "qualification-l405std-8k-reference/developer",
+      "seconds": 393.1104393899441,
+      "usage": null
     },
     {
       "at": 1796095201.3219967,
@@ -429,6 +473,28 @@
       }
     },
     {
+      "at": 1796096814.1432986,
+      "complete": false,
+      "context_policy": {
+        "after_bytes": 19964,
+        "applied": true,
+        "before_bytes": 21406,
+        "dropped_messages": 2,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "error": "[Errno 32] Broken pipe",
+      "first_any_seconds": 730.1543643998448,
+      "first_content_seconds": 730.1543643998448,
+      "first_delivered_seconds": 730.1543724949006,
+      "id": "b3865320f8654617b67564d4da86e450",
+      "model": "campaign-l405std-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "qualification-l405std-8k-reference/developer",
+      "seconds": 730.1544668020215,
+      "usage": null
+    },
+    {
       "at": 1796095163.1148717,
       "complete": true,
       "context_policy": {
@@ -496,6 +562,28 @@
         },
         "total_tokens": 4585
       }
+    },
+    {
+      "at": 1796097118.1531644,
+      "complete": false,
+      "context_policy": {
+        "after_bytes": 18523,
+        "applied": true,
+        "before_bytes": 21786,
+        "dropped_messages": 3,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "error": "[Errno 32] Broken pipe",
+      "first_any_seconds": 680.6354707570281,
+      "first_content_seconds": 680.6354707570281,
+      "first_delivered_seconds": 680.6354765070137,
+      "id": "e234c3b575af4556841a42b49e40f5c7",
+      "model": "campaign-l405std-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "qualification-l405std-8k-reference/developer",
+      "seconds": 680.6355557360221,
+      "usage": null
     },
     {
       "at": 1796095446.3846452,
