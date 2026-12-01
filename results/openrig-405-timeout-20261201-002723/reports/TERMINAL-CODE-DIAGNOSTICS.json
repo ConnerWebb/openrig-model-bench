@@ -1,0 +1,68 @@
+{
+  "at": 1796113836.078524,
+  "cohort": "openrig-405-timeout-20261201-002723",
+  "notes": "These diagnostics never change original model answers, task results, end-to-end scores, contracts or sampling. Accepted artifacts use existing evidence; failed final artifacts get new read-only private checks only to distinguish code from test/workflow failure. Resource interruptions are excluded from code-quality verdicts.",
+  "trials": [
+    {
+      "id": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
+      "model": "l405hf",
+      "language": "cpp",
+      "end_to_end_accepted": false,
+      "original_result_sha256": "74d4c502a50b1c9d409f23c01fee69c12f2b1646afa25e6c039ee9bf1285c2ad",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "8c8d910184a62ed1dabf3e114fe4398c86a9d104c8a9849fa9dffcf99cc0a805",
+      "private_code_passed": false,
+      "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+      "source_unchanged": true,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/analysis/terminal-code-diagnostics/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/private-suite.json",
+      "terminal_authored_tests_passed": false,
+      "authored_test_evidence": "Existing exact-hash saved-test receipt; not rerun"
+    },
+    {
+      "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2",
+      "model": "l405hf",
+      "language": "python",
+      "end_to_end_accepted": false,
+      "original_result_sha256": "79c07b04aff4466c9b98f2bb562574ed3032541d2ac32c50e4ee0e136bf0bf7a",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "a9db4bcbe175744ec8da6fcb9d306d7c4bc6b50733a4e5c3c57db3eb2911f7b9",
+      "private_code_passed": false,
+      "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+      "source_unchanged": true,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/analysis/terminal-code-diagnostics/matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2/private-suite.json",
+      "terminal_authored_tests_passed": false,
+      "authored_test_evidence": "Existing exact-hash saved-test receipt; not rerun"
+    },
+    {
+      "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
+      "model": "q122",
+      "language": "cpp",
+      "end_to_end_accepted": true,
+      "original_result_sha256": "20debecb3b7ada6258a37b949ced75173ad8f40fb5ede986a29e19b1fa43be33",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "9ed04565d4bab5422619aaf32156649d110f1c2c992111efc57027446ffda059",
+      "saved_accepted_hash_matches": true,
+      "private_code_passed": true,
+      "diagnosis": "Read existing private evidence; no tests rerun"
+    },
+    {
+      "id": "matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2",
+      "model": "q122",
+      "language": "python",
+      "end_to_end_accepted": false,
+      "original_result_sha256": "e4608d98e97af0eeaf58b05a095498f20ad262519a90bf6f534031c410ffd2fe",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "b78c29f7d02f7febdd2cd17eee4f9201d9aba4609db648b60e403af7c3a88b2b",
+      "private_code_passed": true,
+      "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+      "source_unchanged": true,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/analysis/terminal-code-diagnostics/matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2/private-suite.json",
+      "terminal_authored_tests_passed": false,
+      "authored_test_evidence": "Post-run read-only check after late edits; does not alter task result"
+    }
+  ]
+}

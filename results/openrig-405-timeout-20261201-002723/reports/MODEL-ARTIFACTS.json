@@ -1,0 +1,287 @@
+{
+  "at": 1796113836.4642265,
+  "aliases": [
+    {
+      "alias": "campaign-q122-s42-c8192",
+      "record": {
+        "source": "qwen3.5:122b",
+        "key": "q122",
+        "seed": 42,
+        "context": 8192,
+        "replay": false
+      },
+      "selected": {
+        "path": "manifests-v2/ollama.com/library/campaign-q122-s42-c8192/latest",
+        "sha256": "f222af86f0b7449281cb471acacf2cb7ebb366df515e67f1f6706e93932285d6",
+        "manifest": {
+          "schemaVersion": 2,
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "config": {
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "digest": "sha256:ce006d4b8b52c78c29a177c47a1c9a628abf78a94828cee19416989d000daff9",
+            "size": 185
+          },
+          "layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+              "size": 81370024480,
+              "from": "qwen3.5:122b"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.license",
+              "digest": "sha256:7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+              "size": 11355,
+              "from": "qwen3.5:122b"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.params",
+              "digest": "sha256:346956224b422fb7f4ae11f67d77840a38577c5e9c8da1c1cfaaa33c96e24df7",
+              "size": 150
+            }
+          ],
+          "runner": "ggml",
+          "format": "gguf"
+        },
+        "parameters": {
+          "frequency_penalty": 0,
+          "num_ctx": 8192,
+          "num_predict": 1024,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 42,
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_candidates": [
+        {
+          "path": "manifests-v2/ollama.com/library/campaign-q122-s42-c8192/latest",
+          "sha256": "f222af86f0b7449281cb471acacf2cb7ebb366df515e67f1f6706e93932285d6",
+          "manifest": {
+            "schemaVersion": 2,
+            "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+            "config": {
+              "mediaType": "application/vnd.docker.container.image.v1+json",
+              "digest": "sha256:ce006d4b8b52c78c29a177c47a1c9a628abf78a94828cee19416989d000daff9",
+              "size": 185
+            },
+            "layers": [
+              {
+                "mediaType": "application/vnd.ollama.image.model",
+                "digest": "sha256:93c83617a40560a61cda911ee327efdb5b5fbd39caa8b777a4ec565c0af1af3d",
+                "size": 81370024480,
+                "from": "qwen3.5:122b"
+              },
+              {
+                "mediaType": "application/vnd.ollama.image.license",
+                "digest": "sha256:7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+                "size": 11355,
+                "from": "qwen3.5:122b"
+              },
+              {
+                "mediaType": "application/vnd.ollama.image.params",
+                "digest": "sha256:346956224b422fb7f4ae11f67d77840a38577c5e9c8da1c1cfaaa33c96e24df7",
+                "size": 150
+              }
+            ],
+            "runner": "ggml",
+            "format": "gguf"
+          },
+          "parameters": {
+            "frequency_penalty": 0,
+            "num_ctx": 8192,
+            "num_predict": 1024,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 42,
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "alias": "campaign-l405hf-s42-c8192",
+      "record": {
+        "source": "private-llama405-iq1s",
+        "key": "l405hf",
+        "seed": 42,
+        "context": 8192,
+        "replay": false
+      },
+      "selected": {
+        "path": "manifests-v2/ollama.com/library/campaign-l405hf-s42-c8192/latest",
+        "sha256": "db64e216f9d13db0b5c8b3832f527ef01a1f3aade61f775dda3b3ea0c463129f",
+        "manifest": {
+          "schemaVersion": 2,
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "config": {
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "digest": "sha256:e75536de605706870e962715ec68e986620bd22ecebb71dc9fcfc02070258939",
+            "size": 116
+          },
+          "layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:e6e3e6b4ae12544dfbe0c2421bcd7024cf1588552752811a11cd88faa5ab4de0",
+              "size": 85233397440,
+              "from": "private-llama405-iq1s:latest"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.template",
+              "digest": "sha256:61dc7b1a77154f4015bbf548fb63b33550162cfd5d6cbf59b7e7843ece99a49e",
+              "size": 153,
+              "from": "private-llama405-iq1s:latest"
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.params",
+              "digest": "sha256:1ef84c2f7648525c3653808a008f193eba126ce14df0db8b2da43052259f8359",
+              "size": 244
+            }
+          ],
+          "runner": "llamacpp",
+          "format": "gguf"
+        },
+        "parameters": {
+          "frequency_penalty": 0,
+          "num_ctx": 8192,
+          "num_predict": 1024,
+          "presence_penalty": 0,
+          "repeat_penalty": 1,
+          "seed": 42,
+          "stop": [
+            "<|start_header_id|>",
+            "<|end_header_id|>",
+            "<|eot_id|>"
+          ],
+          "temperature": 0.2,
+          "top_k": 40,
+          "top_p": 0.95
+        }
+      },
+      "all_candidates": [
+        {
+          "path": "manifests-v2/ollama.com/library/campaign-l405hf-s42-c8192/latest",
+          "sha256": "db64e216f9d13db0b5c8b3832f527ef01a1f3aade61f775dda3b3ea0c463129f",
+          "manifest": {
+            "schemaVersion": 2,
+            "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+            "config": {
+              "mediaType": "application/vnd.docker.container.image.v1+json",
+              "digest": "sha256:e75536de605706870e962715ec68e986620bd22ecebb71dc9fcfc02070258939",
+              "size": 116
+            },
+            "layers": [
+              {
+                "mediaType": "application/vnd.ollama.image.model",
+                "digest": "sha256:e6e3e6b4ae12544dfbe0c2421bcd7024cf1588552752811a11cd88faa5ab4de0",
+                "size": 85233397440,
+                "from": "private-llama405-iq1s:latest"
+              },
+              {
+                "mediaType": "application/vnd.ollama.image.template",
+                "digest": "sha256:61dc7b1a77154f4015bbf548fb63b33550162cfd5d6cbf59b7e7843ece99a49e",
+                "size": 153,
+                "from": "private-llama405-iq1s:latest"
+              },
+              {
+                "mediaType": "application/vnd.ollama.image.params",
+                "digest": "sha256:1ef84c2f7648525c3653808a008f193eba126ce14df0db8b2da43052259f8359",
+                "size": 244
+              }
+            ],
+            "runner": "llamacpp",
+            "format": "gguf"
+          },
+          "parameters": {
+            "frequency_penalty": 0,
+            "num_ctx": 8192,
+            "num_predict": 1024,
+            "presence_penalty": 0,
+            "repeat_penalty": 1,
+            "seed": 42,
+            "stop": [
+              "<|start_header_id|>",
+              "<|end_header_id|>",
+              "<|eot_id|>"
+            ],
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.95
+          }
+        }
+      ]
+    }
+  ],
+  "all_alias_parameters_verified": true,
+  "source_downloads": {
+    "at": 1796070243.8139975,
+    "models": [
+      {
+        "key": "q235",
+        "repo": "bartowski/Qwen_Qwen3-235B-A22B-Instruct-2507-GGUF",
+        "commit": "88c7cb3896a641944f1210980b3c3e7d4e4aaef6",
+        "files": [
+          {
+            "filename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00001-of-00003.gguf",
+            "bytes": 40000706144,
+            "sha256": "c61b02479a277e2dd1f61c92ea307da7e609e355cd3a651bd422d7ff522db106",
+            "offset_in_local_file": 0,
+            "verified": true,
+            "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/q235/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00001-of-00003.gguf"
+          },
+          {
+            "filename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00002-of-00003.gguf",
+            "bytes": 39982219328,
+            "sha256": "b5376f04aee4d2a88669f31dd65220dab36e6be8afcbfc1003289cf7e565b86c",
+            "offset_in_local_file": 0,
+            "verified": true,
+            "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/q235/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00002-of-00003.gguf"
+          },
+          {
+            "filename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00003-of-00003.gguf",
+            "bytes": 2740146848,
+            "sha256": "5f15ef47b0349460075628eb1d3a5c5918aa773ee772ecf57193a1be5fd24d12",
+            "offset_in_local_file": 0,
+            "verified": true,
+            "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/q235/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00003-of-00003.gguf"
+          }
+        ]
+      },
+      {
+        "key": "llama405",
+        "repo": "mradermacher/Meta-Llama-3.1-405B-Instruct-i1-GGUF",
+        "commit": "c5f30013aa07017d0927012fbfb8d0a8c78823ae",
+        "files": [
+          {
+            "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/llama405/Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf",
+            "bytes": 85233397440,
+            "sha256": "e6e3e6b4ae12544dfbe0c2421bcd7024cf1588552752811a11cd88faa5ab4de0",
+            "verified": true,
+            "concatenated_part_checks": [
+              {
+                "filename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part1of2",
+                "bytes": 42949672960,
+                "sha256": "7e760167accd177a871dda003b06122701aa11ff452ed5d31b1a1b44acf5f7e3",
+                "offset_in_local_file": 0,
+                "verified": true
+              },
+              {
+                "filename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part2of2",
+                "bytes": 42283724480,
+                "sha256": "2fbf1cbc16bce5952b32f1f70a75134f9c5d8374bfb81b90581fbedc08fe6d7a",
+                "offset_in_local_file": 42949672960,
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "complete": true
+  },
+  "note": "Only manifests and small parameter blobs read. Full weights were not read for this report. Capacity aliases remain separate from16K coding aliases;1024-token workflow output cap is imposed by its SDK profile,256-token direct cap by request options."
+}

@@ -1,0 +1,255 @@
+{
+  "at": 1796113827.792611,
+  "trials": [
+    {
+      "id": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
+      "model": "l405hf",
+      "language": "cpp",
+      "resource_limited": false,
+      "interrupted": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "claim_task": 3,
+        "read": 5,
+        "write": 3,
+        "run_tests": 2,
+        "finish_stage": 1,
+        "halt": 3,
+        "get_task": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796111332.6969624,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runs/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/seats/developer/project/PUBLIC_DRIVER.py'",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796111820.7202322,
+          "role": "developer",
+          "op": "finish_stage",
+          "ok": false,
+          "error": "Fresh passing fixed public checks required for this exact artifact and assignment",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796111957.253695,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796112859.6738975,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796113762.0664964,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 2,
+      "saved_native_final_files": [
+        "runs/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/native-final.json"
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": false
+    },
+    {
+      "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2",
+      "model": "l405hf",
+      "language": "python",
+      "resource_limited": false,
+      "interrupted": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 7,
+        "run": 1,
+        "run_tests": 3,
+        "halt": 3,
+        "write": 3
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796109008.2440972,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796109910.6962798,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796110813.223917,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 3,
+      "saved_native_final_files": [
+        "runs/matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2/native-final.json"
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": false
+    },
+    {
+      "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "interrupted": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 15,
+        "ls": 4,
+        "write": 4,
+        "run": 3,
+        "run_tests": 2,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796107956.428965,
+          "role": "developer",
+          "op": "run",
+          "ok": false,
+          "error": "Artifact too large",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796107957.9851527,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2/seats/developer/project/driver.cpp'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 2,
+      "saved_native_final_files": [
+        "runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2/native-final.json"
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": false
+    },
+    {
+      "id": "matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2",
+      "model": "q122",
+      "language": "python",
+      "resource_limited": false,
+      "interrupted": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 3,
+        "ls": 2,
+        "write": 2,
+        "run_tests": 1,
+        "turn_settled": 3
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796107701.3702297,
+          "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        },
+        {
+          "at": 1796107749.461308,
+          "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        },
+        {
+          "at": 1796107799.5526958,
+          "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        }
+      ],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2/native-final.json"
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": false
+    },
+    {
+      "id": "qualification-l405hf-8k-t900-reference",
+      "model": "l405hf",
+      "language": "cpp",
+      "resource_limited": false,
+      "interrupted": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 3,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/qualification-l405hf-8k-t900-reference/native-final.json"
+      ],
+      "end_to_end_profile_eligible": false,
+      "harness_limited": false
+    },
+    {
+      "id": "qualification-q122-8k-t900-reference",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "interrupted": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 10,
+        "ls": 2,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796107120.6397998,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 21] Is a directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runs/qualification-q122-8k-t900-reference/seats/developer/project/public-inputs'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/qualification-q122-8k-t900-reference/native-final.json"
+      ],
+      "end_to_end_profile_eligible": false,
+      "harness_limited": false
+    }
+  ],
+  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores.",
+  "transport_review_applied": true
+}

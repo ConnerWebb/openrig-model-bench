@@ -1,0 +1,76 @@
+LLAMA405:900s TRANSPORT-REPAIRED8K/1024 SMOKE
+
+HISTORICAL4K API TOOL CONTROLS — REUSED,NOT RERUN
+Variant | Valid function call | Consumed result without another call | Min availableGiB
+l405hf | True | False | 20.9
+l405std | True | True | 20.8
+
+NATIVE READ-ONLY QUALIFICATION
+{
+  "baseline_qualified": true,
+  "variants": {
+    "l405hf": {
+      "complete": true,
+      "resource_limited": false,
+      "failure": null
+    }
+  },
+  "selected": "l405hf",
+  "note": "Fresh900s nativeknown-reference controls; originalHFtemplate only. Template/math controls reusedhistorical andunscored."
+}
+
+CODING SMOKE — ONE TRIAL PER LANGUAGE PER SELECTED MODEL
+Model | Python accepted/scoreable | C++ accepted/scoreable | Task minutes
+q122 | 0/1 | 1/1 | 9.1
+l405hf | 0/1 | 0/1 | 90.3
+matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2: generated-test failure; code diagnostic=True; savedtests=False; Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.
+matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2: code/contract failure; code diagnostic=False; savedtests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2: code/contract failure; code diagnostic=False; savedtests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+
+LIMITS
+OnePythonCSV and oneC++buffer task at seed42 per selected model. Small capability smoke,not a broad ranking.
+Same frozen task contracts,private acceptance,nominal15minute extension timer/20minute controller-stage fallback/60minute case/3attempt guards,FP16KV,2GiB host prompt cache,oneinference slot; context8K/output1024/20000byte view/chunks300 apply equally to baseline and405.
+Original native-GGUF template and officialOllama Llama3.1 template use identical405B IQ1_S weights. Qualification controls never enter coding scores.
+Natural-language arithmetic completion is distinct from guarded finish_stage termination. Fresh actual native known-correct controls decide workflow readiness.
+Resource interruptions and unrun cells are not coding failures. Post-run read-only diagnostic success never becomes an agent completion.
+Original16K primary and32K historical scores remain separate. No production defaults or original engine/Unity files changed.
+
+Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/ROLLBACK.txt
+
+
+TRANSPORT REVIEW AND SCORING CLARIFICATION
+{
+  "reviewed_event_counts": {
+    "guard/teardown client cancellation": 4,
+    "output-limit-truncated generated tool JSON; backend rejected without execution": 1,
+    "private inference shutdown after finalized task-budget failure": 1
+  },
+  "unresolved": [],
+  "coding_quality_excluded_trials": [],
+  "quality_summary": [
+    {
+      "model": "q122",
+      "language": "python",
+      "accepted": 0,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "q122",
+      "language": "cpp",
+      "accepted": 1,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "l405hf",
+      "language": "python",
+      "accepted": 0,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "l405hf",
+      "language": "cpp",
+      "accepted": 0,
+      "quality_scoreable": 1
+    }
+  ]
+}

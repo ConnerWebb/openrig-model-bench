@@ -1,0 +1,108 @@
+{
+  "at": 1796113836.4624362,
+  "cpu": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S",
+  "memory_total_bytes": 134299127808,
+  "toolchains": {
+    "rig": {
+      "argv": [
+        "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/isolation/rig",
+        "--version"
+      ],
+      "exit": 0,
+      "version": "0.7.5 (b57c4da3)\n"
+    },
+    "pi": {
+      "exit": 0,
+      "version": "1.5.0\n"
+    },
+    "python": {
+      "argv": [
+        "python3",
+        "--version"
+      ],
+      "exit": 0,
+      "version": "Python 3.14.10\n"
+    },
+    "compiler": {
+      "argv": [
+        "clang++",
+        "--version"
+      ],
+      "exit": 0,
+      "version": "clang version 22.1.8 (Fedora 22.1.8-4.fc44)\nTarget: x86_64-redhat-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin\nConfiguration file: /etc/clang/x86_64-redhat-linux-gnu-clang++.cfg\n"
+    },
+    "bwrap": {
+      "argv": [
+        "bwrap",
+        "--version"
+      ],
+      "exit": 0,
+      "version": "bubblewrap 0.12.0\n"
+    }
+  },
+  "program_fingerprints": [
+    {
+      "path": "/home/cow/.local/opt/framework-ai/ollama-0.40.14/bin/ollama",
+      "resolved": "/home/cow/.local/opt/framework-ai/ollama-0.40.14/bin/ollama",
+      "bytes": 43796048,
+      "sha256": "4a525117528467da41be4188ef8efbc3dbbca9da420fb25cd61cf49d104732fd"
+    },
+    {
+      "path": "/home/cow/.local/opt/framework-ai/ollama-0.40.14/lib/ollama/llama-server",
+      "resolved": "/home/cow/.local/opt/framework-ai/ollama-0.40.14/lib/ollama/llama-server",
+      "bytes": 15096,
+      "sha256": "234b05b2138264f8fb263c3205e85f4c290e8afe5067e280a4f6f90cdac5696b"
+    },
+    {
+      "path": "/home/cow/.local/opt/framework-ai/openrig-fleet/node-v22.23.4-linux-x64/bin/node",
+      "resolved": "/home/cow/.local/opt/framework-ai/openrig-fleet/node-v22.23.4-linux-x64/bin/node",
+      "bytes": 124902584,
+      "sha256": "94efd062ed066c1a0b332e18249859c905e920eeada5df55d24c99b919629a90"
+    },
+    {
+      "path": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/.bin/rig",
+      "resolved": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@openrig/cli/dist/bin-wrapper.js",
+      "bytes": 6380,
+      "sha256": "d234371ba866b7e1dee9e781730bd6657f696ffecd161963cfc3bb1ea20ab671"
+    },
+    {
+      "path": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/.bin/pi",
+      "resolved": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/bundle/cli.js",
+      "bytes": 160,
+      "sha256": "e79626f2dd6f94aa45d30f3fa63cd84319a6eefcd150b353cfaf274366926774"
+    },
+    {
+      "path": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/package-lock.json",
+      "resolved": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/package-lock.json",
+      "bytes": 71998,
+      "sha256": "2477b2120ea1dce4c821e4c06554c2391559d1e0973d29a5504f22d906165c58"
+    },
+    {
+      "path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runtime-wrapper/rig",
+      "resolved": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runtime-wrapper/rig",
+      "bytes": 1328,
+      "sha256": "a997929c206a5cb9bf917a58b8b326743c19989f051588b115fbc02ea9bca4af"
+    },
+    {
+      "path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runtime-wrapper/pi",
+      "resolved": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runtime-wrapper/pi",
+      "bytes": 860,
+      "sha256": "bcf665a7a23b75db098d450e3577f24196370c1b1457530befdc91d56baae64c"
+    }
+  ],
+  "versions": {
+    "kernel": {
+      "exit": 0,
+      "output": "Linux fedora 6.19.10-300.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Mar 25 18:23:49 UTC 2026 x86_64 GNU/Linux\n"
+    },
+    "packages": {
+      "exit": 1,
+      "output": "python3-3.14.10-1.fc44.x86_64\npackage sqlite is not installed\nclang-22.1.8-4.fc44.x86_64\nmesa-vulkan-drivers-26.0.3-4.fc44.x86_64\nvulkan-loader-1.4.341.0-1.fc44.x86_64\n"
+    },
+    "gpu": {
+      "exit": 0,
+      "output": "00:00.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Root Complex [1022:1507] (rev 02)\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n00:00.2 IOMMU [0806]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo IOMMU [1022:1508] (rev 02)\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n00:01.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Dummy Host Bridge [1022:1509]\n00:01.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo PCIe USB4 Bridge [1022:150a] (rev 02)\n\tSubsystem: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo PCIe USB4 Bridge [1022:150a]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:01.2 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo PCIe USB4 Bridge [1022:150a] (rev 02)\n\tSubsystem: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo PCIe USB4 Bridge [1022:150a]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:02.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Dummy Host Bridge [1022:1509]\n00:02.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo GPP Bridge [1022:150b] (rev 02)\n\tSubsystem: Advanced Micro Devices, Inc. [AMD] Device [1022:1453]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:02.3 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo GPP Bridge [1022:150b] (rev 02)\n\tSubsystem: Advanced Micro Devices, Inc. [AMD] Device [1022:1453]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:02.5 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo GPP Bridge [1022:150b] (rev 02)\n\tSubsystem: Advanced Micro Devices, Inc. [AMD] Device [1022:1453]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:03.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Dummy Host Bridge [1022:1509]\n00:08.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Dummy Host Bridge [1022:1509]\n00:08.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Internal GPP Bridge to Bus [C:A] [1022:150c]\n\tSubsystem: Device [000a:f111]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:08.2 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Internal GPP Bridge to Bus [C:A] [1022:150c]\n\tSubsystem: Device [000a:f111]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:08.3 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo Internal GPP Bridge to Bus [C:A] [1022:150c]\n\tSubsystem: Device [000a:f111]\n\tKernel driver in use: pcieport\n\tKernel modules: shpchp\n00:14.0 SMBus [0c05]: Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller [1022:790b] (rev 71)\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: piix4_smbus\n\tKernel modules: i2c_piix4, sp5100_tco\n00:14.3 ISA bridge [0601]: Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge [1022:790e] (rev 51)\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n00:18.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 0 [1022:12b8]\n00:18.1 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 1 [1022:12b9]\n00:18.2 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 2 [1022:12ba]\n00:18.3 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 3 [1022:12bb]\n\tKernel driver in use: k10temp\n\tKernel modules: k10temp\n00:18.4 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 4 [1022:12bc]\n00:18.5 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 5 [1022:12bd]\n00:18.6 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 6 [1022:12be]\n00:18.7 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Strix Halo Data Fabric; Function 7 [1022:12bf]\nbf:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8126 5GbE Controller [10ec:8126] (rev 01)\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: r8169\n\tKernel modules: r8169\nc0:00.0 Network controller [0280]: MEDIATEK Corp. MT7925 (RZ717) Wi-Fi 7 160MHz [14c3:0717]\n\tSubsystem: MEDIATEK Corp. MT7925 (RZ717) Wi-Fi 7 160MHz [14c3:0717]\n\tKernel driver in use: mt7925e\n\tKernel modules: mt7925e\nc1:00.0 Non-Volatile memory controller [0108]: Sandisk Corp WD_BLACK SN7100/WD PC SN7100S M.2 2280 NVMe SSD (DRAM-less) [15b7:5045] (rev 01)\n\tSubsystem: Sandisk Corp WD_BLACK SN7100/WD PC SN7100S M.2 2280 NVMe SSD (DRAM-less) [15b7:5045]\n\tKernel driver in use: nvme\n\tKernel modules: nvme\nc2:00.0 Display controller [0380]: Advanced Micro Devices, Inc. [AMD/ATI] Strix Halo [Radeon Graphics / Radeon 8050S Graphics / Radeon 8060S Graphics] [1002:1586] (rev c1)\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: amdgpu\n\tKernel modules: amdgpu\nc2:00.1 Audio device [0403]: Advanced Micro Devices, Inc. [AMD/ATI] Radeon High Definition Audio Controller [1002:1640]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: snd_hda_intel\n\tKernel modules: snd_hda_intel\nc2:00.2 Encryption controller [1080]: Advanced Micro Devices, Inc. [AMD] Strix/Krackan/Strix Halo CCP/ASP [1022:17e0]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: ccp\n\tKernel modules: ccp\nc2:00.4 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Strix Halo USB 3.1 xHCI [1022:1587]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: xhci_hcd\n\tKernel modules: xhci_pci\nc2:00.6 Audio device [0403]: Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller [1022:15e3]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: snd_hda_intel\n\tKernel modules: snd_hda_intel\nc3:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Strix/Strix Halo PCIe Dummy Function [1022:150d]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\nc3:00.1 Signal processing controller [1180]: Advanced Micro Devices, Inc. [AMD] Strix/Krackan/Strix Halo Neural Processing Unit [1022:17f0] (rev 11)\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: amdxdna\n\tKernel modules: amdxdna\nc4:00.0 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Strix Halo USB 3.1 xHCI [1022:1588]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: xhci_hcd\n\tKernel modules: xhci_pci\nc4:00.3 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Strix Halo USB 3.1 xHCI [1022:1589]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: xhci_hcd\n\tKernel modules: xhci_pci\nc4:00.4 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Strix Halo USB 3.1 xHCI [1022:158b]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: xhci_hcd\n\tKernel modules: xhci_pci\nc4:00.5 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Strix Halo USB4 Host Router [1022:158d]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: thunderbolt\n\tKernel modules: thunderbolt\nc4:00.6 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Strix Halo USB4 Host Router [1022:158e]\n\tSubsystem: Framework Computer Inc. Device [f111:000a]\n\tKernel driver in use: thunderbolt\n\tKernel modules: thunderbolt\npcilib: Error reading /sys/bus/pci/devices/0000:00:08.3/label: Operation not permitted\n"
+    }
+  },
+  "note": "Program entrypoints and package versions, not a full OS image. Large model blobs are not re-read or packed; their immutable layer digests are recorded separately."
+}

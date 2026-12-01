@@ -1,5 +1,5 @@
 {
-  "at": 1796110382.086081,
+  "at": 1796113827.89717,
   "passed": true,
   "http_idle_timeout_ms": 900000,
   "actual_guarded_slow_responses": [
@@ -19,6 +19,42 @@
         },
         "completion_tokens": 17,
         "total_tokens": 4854
+      }
+    },
+    {
+      "id": "154de21a8e8444bc953b62ac555c5027",
+      "prefix": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2/developer",
+      "first_any_seconds": 858.6780143131036,
+      "first_content_seconds": 858.6780143131036,
+      "first_delivered_seconds": 858.6780191629659,
+      "seconds": 858.6782266730443,
+      "complete_http_stream": true,
+      "metrics_sha256": "9ebf5c5e8b2a99d4aa75541d070cede6833cf2bed9a518f97f15a9c45d395257",
+      "usage": {
+        "prompt_tokens": 4826,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "completion_tokens": 18,
+        "total_tokens": 4844
+      }
+    },
+    {
+      "id": "49925ecac63d4cefa9bf1e80336be8ec",
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/developer",
+      "first_any_seconds": 787.5095870888326,
+      "first_content_seconds": 787.5095870888326,
+      "first_delivered_seconds": 787.5095914369449,
+      "seconds": 787.509793587029,
+      "complete_http_stream": true,
+      "metrics_sha256": "c7ed6d4307c54d80bde36867fed3cd79a5f4f36d9062ca48deb562c3990bec05",
+      "usage": {
+        "prompt_tokens": 6738,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "completion_tokens": 13,
+        "total_tokens": 6751
       }
     }
   ],
