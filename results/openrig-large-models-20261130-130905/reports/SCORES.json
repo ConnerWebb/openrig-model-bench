@@ -1,5 +1,5 @@
 {
-  "at": 1796083774.8942006,
+  "at": 1796086535.4708762,
   "scores": {
     "q122": {
       "python": {
@@ -16,7 +16,7 @@
     "q235": {
       "python": {
         "accepted": 1,
-        "finalized": 3,
+        "finalized": 4,
         "planned": 4
       },
       "cpp": {
@@ -420,6 +420,50 @@
       "review_approved": null,
       "finished": 1796083774.6357443,
       "seconds": 540.9252331256866,
+      "resource_limited": false,
+      "inference_context": 16384,
+      "response_limit": 4096
+    },
+    {
+      "id": "matched-q235-py-queue-s43-h5.5-large16k-v1",
+      "task": "py-queue",
+      "language": "python",
+      "models": {
+        "developer": "q235"
+      },
+      "seed": 43,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-large16k-v1",
+      "started": 1796083774.913096,
+      "complete": false,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261130130905-cd9e237f9d4c",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796083775.7842891,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796084678.1220648,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "attempt": 3,
+          "started": 1796085632.3856525,
+          "incoming_feedback": "Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "attempts": 3,
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+      "finished": 1796086535.1102037,
+      "seconds": 2760.1971077919006,
       "resource_limited": false,
       "inference_context": 16384,
       "response_limit": 4096
