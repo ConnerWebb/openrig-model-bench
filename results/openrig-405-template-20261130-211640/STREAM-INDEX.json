@@ -95,6 +95,34 @@
       }
     },
     {
+      "at": 1796096301.8492653,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 19339,
+        "applied": true,
+        "before_bytes": 20308,
+        "dropped_messages": 1,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 209.846257325029,
+      "first_content_seconds": 209.846257325029,
+      "first_delivered_seconds": 209.84626304591075,
+      "id": "1c1d4bf41abf41e29de89b2b6c56bc37",
+      "model": "campaign-l405std-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "qualification-l405std-8k-reference/developer",
+      "seconds": 210.24841453391127,
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 3618,
+        "prompt_tokens_details": {
+          "cached_tokens": 399
+        },
+        "total_tokens": 3637
+      }
+    },
+    {
       "at": 1796095161.3099337,
       "complete": true,
       "context_policy": {
@@ -327,6 +355,29 @@
       }
     },
     {
+      "at": 1796096010.0648382,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 206.57918085483834,
+      "first_content_seconds": 206.57918085483834,
+      "first_delivered_seconds": 206.57918806793168,
+      "id": "8f7514e2e4a0468ca8bcee3f29b6ae21",
+      "model": "campaign-l405std-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "qualification-l405std-8k-reference/developer",
+      "seconds": 206.98060406092554,
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 3303,
+        "prompt_tokens_details": {
+          "cached_tokens": 39
+        },
+        "total_tokens": 3316
+      }
+    },
+    {
       "at": 1796095186.5807328,
       "complete": true,
       "context_policy": {
@@ -352,6 +403,29 @@
           "cached_tokens": 0
         },
         "total_tokens": 5021
+      }
+    },
+    {
+      "at": 1796096217.271715,
+      "complete": true,
+      "context_policy": {
+        "applied": false
+      },
+      "first_any_seconds": 83.85811182600446,
+      "first_content_seconds": 83.85811182600446,
+      "first_delivered_seconds": 83.85811802791432,
+      "id": "9231e03db0da4fd6b186642d06d76a81",
+      "model": "campaign-l405std-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "qualification-l405std-8k-reference/developer",
+      "seconds": 84.25934136891738,
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 3079,
+        "prompt_tokens_details": {
+          "cached_tokens": 1815
+        },
+        "total_tokens": 3092
       }
     },
     {
