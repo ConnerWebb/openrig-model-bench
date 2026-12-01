@@ -1,5 +1,5 @@
 {
-  "at": 1796098899.1720362,
+  "at": 1796102501.6927078,
   "context": 8192,
   "max_output": 1024,
   "scores": {
@@ -18,7 +18,7 @@
     "l405hf": {
       "python": {
         "accepted": 0,
-        "finalized": 0,
+        "finalized": 1,
         "planned": 1
       },
       "cpp": {
@@ -114,6 +114,51 @@
       "inference_context": 8192,
       "response_limit": 1024,
       "template_variant": "baseline"
+    },
+    {
+      "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
+      "task": "py-csv",
+      "language": "python",
+      "models": {
+        "developer": "l405hf"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-large8k1024-v1",
+      "started": 1796098899.1908114,
+      "complete": false,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261130211640-701187df9879",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796098900.0695972,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796100100.363203,
+          "incoming_feedback": "Bounded stage/job deadline exceeded: developer"
+        },
+        {
+          "attempt": 3,
+          "started": 1796101300.8039908,
+          "incoming_feedback": "Bounded stage/job deadline exceeded: developer"
+        }
+      ],
+      "attempts": 3,
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "Bounded stage/job deadline exceeded: developer",
+      "finished": 1796102501.10186,
+      "seconds": 3601.9110486507416,
+      "resource_limited": false,
+      "inference_context": 8192,
+      "response_limit": 1024,
+      "template_variant": "l405hf"
     }
   ],
   "historical_scores_pooled": false
