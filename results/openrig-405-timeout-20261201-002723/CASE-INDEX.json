@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "artifact": "artifacts/cases/matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2-e4608d98e97af0eeaf58.tar.gz",
+    "coding_scoreable": true,
+    "complete": false,
+    "directory": "matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2",
+    "id": "matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2",
+    "interrupted": false,
+    "language": "python",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-t900-v2",
+    "score_cohort": "openrig-405-timeout-20261201-002723",
+    "source_result_sha256": "e4608d98e97af0eeaf58b05a095498f20ad262519a90bf6f534031c410ffd2fe",
+    "stored_result_sha256": "e4608d98e97af0eeaf58b05a095498f20ad262519a90bf6f534031c410ffd2fe"
+  },
+  {
+    "artifact": "artifacts/cases/qualification-l405hf-8k-t900-reference-f60123ff46fe36345a21.tar.gz",
+    "coding_scoreable": false,
+    "complete": true,
+    "directory": "qualification-l405hf-8k-t900-reference",
+    "id": "qualification-l405hf-8k-t900-reference",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "l405hf"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-t900-v2",
+    "score_cohort": "openrig-405-timeout-20261201-002723",
+    "source_result_sha256": "f60123ff46fe36345a21575479c46bdee479d6cf654f7d922325ed007d969329",
+    "stored_result_sha256": "f60123ff46fe36345a21575479c46bdee479d6cf654f7d922325ed007d969329"
+  },
+  {
+    "artifact": "artifacts/cases/qualification-q122-8k-t900-reference-f8fcfc452c88445bda09.tar.gz",
+    "coding_scoreable": false,
+    "complete": true,
+    "directory": "qualification-q122-8k-t900-reference",
+    "id": "qualification-q122-8k-t900-reference",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-t900-v2",
+    "score_cohort": "openrig-405-timeout-20261201-002723",
+    "source_result_sha256": "f8fcfc452c88445bda094681a540ee94abe713b1d681ddbb999956ad0e508f73",
+    "stored_result_sha256": "f8fcfc452c88445bda094681a540ee94abe713b1d681ddbb999956ad0e508f73"
+  }
+]
