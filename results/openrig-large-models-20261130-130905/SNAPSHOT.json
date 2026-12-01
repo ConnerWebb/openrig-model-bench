@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-01T01:17:34.802295+00:00",
+  "as_of_utc": "2026-12-01T01:33:07.743384+00:00",
   "campaign": "openrig-large-models-20261130-130905",
-  "completed_case_records": 14,
+  "completed_case_records": 16,
   "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
   "counts": [
     {
-      "count": 3,
+      "count": 4,
       "interrupted": false,
       "language": "cpp",
       "passed": true,
@@ -21,7 +21,7 @@
       "revision": "h5.5-large16k-v1"
     },
     {
-      "count": 3,
+      "count": 4,
       "interrupted": false,
       "language": "python",
       "passed": true,
@@ -54,13 +54,15 @@
     "external compiler caches"
   ],
   "export_errors": [],
-  "finished_transport_streams": 490,
-  "in_progress_not_scored": [],
+  "finished_transport_streams": 534,
+  "in_progress_not_scored": [
+    "matched-q122-py-queue-s43-h5.5-large16k-v1"
+  ],
   "raw_record_counts_are_not_quality_scores": true,
   "resource_limited_records": 1,
   "status": {
-    "at": 1796086535.4939077,
-    "current": "matched-q235-cpp-csv-s43-h5.5-large16k-v1",
+    "at": 1796088731.5955088,
+    "current": "matched-q122-py-queue-s43-h5.5-large16k-v1",
     "phase": "coding-trial",
     "pid": 4100874
   }

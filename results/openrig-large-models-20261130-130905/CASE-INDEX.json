@@ -18,6 +18,24 @@
     "stored_result_sha256": "82986967c8196fd8d618589c1c6c93cf57e4c7c7d4c4707d0025753a1bec01e2"
   },
   {
+    "artifact": "artifacts/cases/matched-q122-cpp-buffer-s43-h5.5-large16k-v1-681e7fcc5c904753dca2.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-q122-cpp-buffer-s43-h5.5-large16k-v1",
+    "id": "matched-q122-cpp-buffer-s43-h5.5-large16k-v1",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large16k-v1",
+    "score_cohort": "openrig-large-models-20261130-130905",
+    "source_result_sha256": "681e7fcc5c904753dca298e3655424be8ee44c48604c3f1e8d929c177cd3b811",
+    "stored_result_sha256": "681e7fcc5c904753dca298e3655424be8ee44c48604c3f1e8d929c177cd3b811"
+  },
+  {
     "artifact": "artifacts/cases/matched-q122-cpp-csv-s42-h5.5-large16k-v1-dbeb0156801d5bbb602a.tar.gz",
     "coding_scoreable": true,
     "complete": false,
@@ -52,6 +70,24 @@
     "score_cohort": "openrig-large-models-20261130-130905",
     "source_result_sha256": "acb87c03b50d8e5d1aa7ebfc5e2b0a838f191ba5531b55dd86e8ac8cfaa6c5d9",
     "stored_result_sha256": "acb87c03b50d8e5d1aa7ebfc5e2b0a838f191ba5531b55dd86e8ac8cfaa6c5d9"
+  },
+  {
+    "artifact": "artifacts/cases/matched-q122-py-csv-s43-h5.5-large16k-v1-522ec74ea35dee9a2b6a.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-q122-py-csv-s43-h5.5-large16k-v1",
+    "id": "matched-q122-py-csv-s43-h5.5-large16k-v1",
+    "interrupted": false,
+    "language": "python",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large16k-v1",
+    "score_cohort": "openrig-large-models-20261130-130905",
+    "source_result_sha256": "522ec74ea35dee9a2b6a627f4b7d672ed2e7535b83699c60150e7124873048af",
+    "stored_result_sha256": "522ec74ea35dee9a2b6a627f4b7d672ed2e7535b83699c60150e7124873048af"
   },
   {
     "artifact": "artifacts/cases/matched-q122-py-queue-s42-h5.5-large16k-v1-5e995eb918bec7c46644.tar.gz",
