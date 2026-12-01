@@ -1044,6 +1044,34 @@
       }
     },
     {
+      "at": 1796104406.580893,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 19007,
+        "applied": true,
+        "before_bytes": 32128,
+        "dropped_messages": 14,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 182.7828494249843,
+      "first_content_seconds": 182.7828494249843,
+      "first_delivered_seconds": 182.78285363293253,
+      "id": "797e1044d1b44951b4d6876645920eaa",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/developer",
+      "seconds": 182.78303389181383,
+      "usage": {
+        "completion_tokens": 121,
+        "prompt_tokens": 5157,
+        "prompt_tokens_details": {
+          "cached_tokens": 5156
+        },
+        "total_tokens": 5278
+      }
+    },
+    {
       "at": 1796100822.6553972,
       "complete": true,
       "context_policy": {
@@ -1280,6 +1308,34 @@
       }
     },
     {
+      "at": 1796104659.8079987,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 19961,
+        "applied": true,
+        "before_bytes": 33700,
+        "dropped_messages": 16,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 259.5282229089644,
+      "first_content_seconds": 259.5282229089644,
+      "first_delivered_seconds": 259.52822747803293,
+      "id": "920e328882b9433dbcbf2d585bd0e09d",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/developer",
+      "seconds": 259.5284655459691,
+      "usage": {
+        "completion_tokens": 92,
+        "prompt_tokens": 5451,
+        "prompt_tokens_details": {
+          "cached_tokens": 1947
+        },
+        "total_tokens": 5543
+      }
+    },
+    {
       "at": 1796096217.271715,
       "complete": true,
       "context_policy": {
@@ -1438,6 +1494,34 @@
       }
     },
     {
+      "at": 1796104589.5014317,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 19594,
+        "applied": true,
+        "before_bytes": 32715,
+        "dropped_messages": 14,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 70.17150590196252,
+      "first_content_seconds": 70.17150590196252,
+      "first_delivered_seconds": 70.17151022003964,
+      "id": "a23c594ff060447aabcc5c8dd4c466db",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/developer",
+      "seconds": 70.17170396400616,
+      "usage": {
+        "completion_tokens": 163,
+        "prompt_tokens": 5301,
+        "prompt_tokens_details": {
+          "cached_tokens": 5277
+        },
+        "total_tokens": 5464
+      }
+    },
+    {
       "at": 1796098735.4147253,
       "complete": true,
       "context_policy": {
@@ -1543,6 +1627,29 @@
         },
         "total_tokens": 5529
       }
+    },
+    {
+      "at": 1796104104.5723453,
+      "complete": false,
+      "context_policy": {
+        "after_bytes": 19007,
+        "applied": true,
+        "before_bytes": 32128,
+        "dropped_messages": 14,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "error": "HTTP Error 500: Internal Server Error",
+      "first_any_seconds": null,
+      "first_content_seconds": null,
+      "first_delivered_seconds": null,
+      "id": "b1c589af10ea4e16aa842ef276bbbb14",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/developer",
+      "seconds": 435.53512029419653,
+      "upstream_status": 500,
+      "usage": null
     },
     {
       "at": 1796096814.1432986,
