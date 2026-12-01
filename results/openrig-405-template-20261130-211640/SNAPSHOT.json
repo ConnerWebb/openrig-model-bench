@@ -1,14 +1,30 @@
 {
-  "as_of_utc": "2026-12-01T04:04:11.673650+00:00",
+  "as_of_utc": "2026-12-01T04:19:44.409733+00:00",
   "campaign": "openrig-405-template-20261130-211640",
-  "completed_case_records": 2,
+  "completed_case_records": 4,
   "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
   "counts": [
+    {
+      "count": 1,
+      "interrupted": false,
+      "language": "python",
+      "passed": true,
+      "phase": "matched-screen",
+      "revision": "h5.5-large8k1024-v1"
+    },
     {
       "count": 2,
       "interrupted": false,
       "language": "cpp",
       "passed": true,
+      "phase": "qualification",
+      "revision": "h5.5-large8k1024-v1"
+    },
+    {
+      "count": 1,
+      "interrupted": false,
+      "language": "cpp",
+      "passed": false,
       "phase": "qualification",
       "revision": "h5.5-large8k1024-v1"
     }
@@ -22,17 +38,16 @@
     "external compiler caches"
   ],
   "export_errors": [],
-  "finished_transport_streams": 26,
+  "finished_transport_streams": 48,
   "in_progress_not_scored": [
-    "qualification-l405std-8k-reference"
+    "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1"
   ],
   "raw_record_counts_are_not_quality_scores": true,
   "resource_limited_records": 0,
   "status": {
-    "at": 1796095656.358528,
-    "context": 8192,
-    "model": "l405std",
-    "phase": "native-qualification",
+    "at": 1796098734.2027326,
+    "current": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1",
+    "phase": "coding-trial",
     "pid": 436866
   }
 }

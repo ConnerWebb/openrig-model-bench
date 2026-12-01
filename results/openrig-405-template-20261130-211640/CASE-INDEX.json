@@ -1,5 +1,23 @@
 [
   {
+    "artifact": "artifacts/cases/matched-q122-py-csv-s42-h5.5-large8k1024-v1-6561b8e081bfaa7c5320.tar.gz",
+    "coding_scoreable": true,
+    "complete": true,
+    "directory": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
+    "id": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
+    "interrupted": false,
+    "language": "python",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-v1",
+    "score_cohort": "openrig-405-template-20261130-211640",
+    "source_result_sha256": "6561b8e081bfaa7c5320e29b404b20ba34a711754927677f0e2edf7407eb8cd8",
+    "stored_result_sha256": "6561b8e081bfaa7c5320e29b404b20ba34a711754927677f0e2edf7407eb8cd8"
+  },
+  {
     "artifact": "artifacts/cases/qualification-l405hf-8k-reference-ea77149a129ff87286a5.tar.gz",
     "coding_scoreable": false,
     "complete": true,
@@ -16,6 +34,24 @@
     "score_cohort": "openrig-405-template-20261130-211640",
     "source_result_sha256": "ea77149a129ff87286a53c22be9b6a6ffe537de341ac4acf8057af49a45e892b",
     "stored_result_sha256": "ea77149a129ff87286a53c22be9b6a6ffe537de341ac4acf8057af49a45e892b"
+  },
+  {
+    "artifact": "artifacts/cases/qualification-l405std-8k-reference-acaaf4ed7ec85221d8f8.tar.gz",
+    "coding_scoreable": false,
+    "complete": false,
+    "directory": "qualification-l405std-8k-reference",
+    "id": "qualification-l405std-8k-reference",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "l405std"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-v1",
+    "score_cohort": "openrig-405-template-20261130-211640",
+    "source_result_sha256": "acaaf4ed7ec85221d8f816e1c25b65158c413985265052f12e1dfa11131c3155",
+    "stored_result_sha256": "acaaf4ed7ec85221d8f816e1c25b65158c413985265052f12e1dfa11131c3155"
   },
   {
     "artifact": "artifacts/cases/qualification-q122-8k-reference-434c2932664aa6df4e9b.tar.gz",

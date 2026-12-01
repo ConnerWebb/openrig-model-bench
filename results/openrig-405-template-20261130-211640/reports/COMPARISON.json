@@ -1,8 +1,46 @@
 {
-  "at": 1796095641.5597186,
+  "at": 1796098742.60458,
   "context": 8192,
   "output_limit": 1024,
-  "trials": [],
+  "trials": [
+    {
+      "id": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
+      "task": "py-csv",
+      "language": "python",
+      "models": {
+        "developer": "q122"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-large8k1024-v1",
+      "started": 1796098560.7129323,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261130211640-bac68adadd14",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796098561.6126602,
+          "incoming_feedback": "None. "
+        }
+      ],
+      "attempts": 1,
+      "completed_hash": "0da3215a8dc6b0758377e9eb1fdefd2cc29896deb610ab7784831b56c62eeb23",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/runs/matched-q122-py-csv-s42-h5.5-large8k1024-v1/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796098733.922709,
+      "seconds": 173.20977663993835,
+      "resource_limited": false,
+      "inference_context": 8192,
+      "response_limit": 1024,
+      "template_variant": "baseline"
+    }
+  ],
   "complete": false,
   "notes": "Separate4-cell maximum smoke. Original16K and32K results not pooled; all native references unscored."
 }

@@ -1,0 +1,45 @@
+{
+  "id": "qualification-l405std-8k-reference",
+  "task": "cpp-buffer",
+  "language": "cpp",
+  "models": {
+    "developer": "l405std"
+  },
+  "seed": 42,
+  "variant": 0,
+  "topology": 1,
+  "phase": "qualification",
+  "harness_revision": "h5.5-large8k1024-v1",
+  "started": 1796095656.3588119,
+  "complete": false,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261130211640-6f81763bbf7e",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796095657.5904765,
+      "incoming_feedback": "None. "
+    },
+    {
+      "attempt": 2,
+      "started": 1796096009.726643,
+      "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+    },
+    {
+      "attempt": 3,
+      "started": 1796097210.0569267,
+      "incoming_feedback": "Bounded stage/job deadline exceeded: developer"
+    }
+  ],
+  "attempts": 3,
+  "failure": "Repair budget exhausted",
+  "last_stage_feedback": "Bounded stage/job deadline exceeded: developer",
+  "finished": 1796098410.3929646,
+  "seconds": 2754.0341527462006,
+  "resource_limited": false,
+  "inference_context": 8192,
+  "response_limit": 1024,
+  "counts_toward_coding_score": false
+}

@@ -1,0 +1,17 @@
+{
+  "baseline_qualified": true,
+  "variants": {
+    "l405hf": {
+      "complete": true,
+      "resource_limited": false,
+      "failure": null
+    },
+    "l405std": {
+      "complete": false,
+      "resource_limited": false,
+      "failure": "Bounded stage/job deadline exceeded: developer"
+    }
+  },
+  "selected": "l405hf",
+  "note": "Natural-language answer after arithmetic tool is separate from native guarded terminal-tool closure. No coding score for unqualified variants."
+}
