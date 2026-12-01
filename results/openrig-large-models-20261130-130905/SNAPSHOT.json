@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-01T02:33:20.326421+00:00",
+  "as_of_utc": "2026-12-01T02:38:23.186503+00:00",
   "campaign": "openrig-large-models-20261130-130905",
-  "completed_case_records": 17,
+  "completed_case_records": 18,
   "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
   "counts": [
     {
-      "count": 4,
+      "count": 5,
       "interrupted": false,
       "language": "cpp",
       "passed": true,
@@ -54,16 +54,13 @@
     "external compiler caches"
   ],
   "export_errors": [],
-  "finished_transport_streams": 633,
-  "in_progress_not_scored": [
-    "matched-q122-cpp-csv-s43-h5.5-large16k-v1"
-  ],
+  "finished_transport_streams": 641,
+  "in_progress_not_scored": [],
   "raw_record_counts_are_not_quality_scores": true,
   "resource_limited_records": 1,
   "status": {
-    "at": 1796091147.6709652,
-    "current": "matched-q122-cpp-csv-s43-h5.5-large16k-v1",
-    "phase": "coding-trial",
+    "at": 1796092656.0304003,
+    "phase": "completed",
     "pid": 4100874
   }
 }
