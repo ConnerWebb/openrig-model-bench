@@ -1,0 +1,23 @@
+{
+  "at": 1796105828.7864501,
+  "cohort": "openrig-large-recovery-20261130-203817",
+  "notes": "These diagnostics never change original model answers, task results, end-to-end scores, contracts or sampling. Accepted artifacts use existing evidence; failed final artifacts get new read-only private checks only to distinguish code from test/workflow failure. Resource interruptions are excluded from code-quality verdicts.",
+  "trials": [
+    {
+      "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+      "model": "q235",
+      "language": "cpp",
+      "end_to_end_accepted": false,
+      "original_result_sha256": "695f0eb3d9fb61d761bb22946442e56d303d5d41e87445f755d9ea2e898ddc8e",
+      "counts_toward_end_to_end_score": false,
+      "operator_answer_edits": 0,
+      "artifact_hash": "9ae595011f7fc268cbf2376d4c5a91d425c9ac281f02b8becd487e911f4020cc",
+      "private_code_passed": false,
+      "diagnosis": "Post-run read-only private code diagnostic; does not create an agent completion",
+      "source_unchanged": true,
+      "evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817/analysis/terminal-code-diagnostics/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1/private-suite.json",
+      "terminal_authored_tests_passed": false,
+      "authored_test_evidence": "Post-run read-only check after late edits; does not alter task result"
+    }
+  ]
+}

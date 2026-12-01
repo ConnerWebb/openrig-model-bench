@@ -1,0 +1,40 @@
+{
+  "at": 1796105828.0664148,
+  "cases": [
+    {
+      "case": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+      "role": "developer",
+      "identity": "team-developer@bench-261130203817-75485b12f8bd",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130203817-75485b12f8bd/sessions/2026-12-01T02-39-47-203Z_01a22f78-fa02-7254-b02a-5f69dfa9c3e4.jsonl",
+          "bytes": 481826,
+          "sha256": "8964ab62779ea620f4e8c82b9e81a68639efeb87b4b2e6d876f9da5d5c0c3ab9",
+          "analysis_files": [
+            "analysis/final-native-histories/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1/developer/2026-12-01T02-39-47-203Z_01a22f78-fa02-7254-b02a-5f69dfa9c3e4.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    },
+    {
+      "case": "qualification-q235-16k-reference",
+      "role": "developer",
+      "identity": "team-developer@bench-261130203817-cd218280a7b4",
+      "files": [
+        {
+          "source": "isolation/instance/state/pi/team-developer@bench-261130203817-cd218280a7b4/sessions/2026-12-01T02-38-55-580Z_01a22f78-305b-750f-82f1-d8399b30be63.jsonl",
+          "bytes": 58866,
+          "sha256": "f082cb59931071711a9902d34709e017858d0f2694e2c606ba65cbc4e2477458",
+          "analysis_files": [
+            "analysis/final-native-histories/qualification-q235-16k-reference/developer/2026-12-01T02-38-55-580Z_01a22f78-305b-750f-82f1-d8399b30be63.jsonl"
+          ],
+          "byte_exact_reconstruction_verified": true
+        }
+      ],
+      "sessions_found": true
+    }
+  ],
+  "note": "Final native session histories recaptured only after all native work stopped. Original earlier transcript snapshots/results remain untouched. LargeJSONL histories use newline-aligned byte-exact chunks. Public analysis bundles scrub credentials; auth/settings/modelconfiguration are not copied here. Full private state remains in the local evidence archive."
+}

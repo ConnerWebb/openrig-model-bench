@@ -1,0 +1,16 @@
+{
+  "at": 1796105828.0048728,
+  "source": "reporting/journal-inference.txt",
+  "source_sha256": "67f1b2ab8b837bf7e6da38670e2abcbe4b0576528de970dfb83210997a871c66",
+  "actual_gpu_evidence": [
+    "2026-11-30T20:38:24-06:00 fedora ollama[394031]: time=2026-11-30T20:38:24.037-06:00 level=INFO source=types.go:32 msg=\"inference compute\" id=0 filter_id=0 library=Vulkan compute=0.0 name=Vulkan0 description=\"Radeon 8060S Graphics (RADV STRIX_HALO)\" libdirs=ollama,vulkan driver=0.0 pci_id=0000:c2:00.0 type=iGPU total=\"96.5 GiB\" available=\"93.7 GiB\"",
+    "2026-11-30T20:38:27-06:00 fedora ollama[394031]: cmn  common_param:   - Vulkan0 : Radeon 8060S Graphics (RADV STRIX_HALO) (98816 MiB, 95937 MiB free)",
+    "2026-11-30T20:38:30-06:00 fedora ollama[394031]: load_tensors: offloaded 95/95 layers to GPU",
+    "2026-11-30T20:38:30-06:00 fedora ollama[394031]: load_tensors:      Vulkan0 model buffer size = 78690.40 MiB",
+    "2026-11-30T20:38:50-06:00 fedora ollama[394031]: llama_kv_cache:    Vulkan0 KV buffer size =  3008.00 MiB",
+    "2026-11-30T20:38:50-06:00 fedora ollama[394031]: sched_reserve:    Vulkan0 compute buffer size =   184.01 MiB"
+  ],
+  "input_truncation_warnings": [],
+  "resource_guard_events": [],
+  "note": "Journal layer-offload/device/KV records are actual runner evidence. Reference qualifications are not coding successes. GTT and system RAM share physical memory and must not be added. Global pressure can include unrelated workloads."
+}

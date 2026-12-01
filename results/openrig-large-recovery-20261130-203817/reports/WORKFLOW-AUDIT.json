@@ -1,0 +1,71 @@
+{
+  "at": 1796105827.980669,
+  "trials": [
+    {
+      "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+      "model": "q235",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "rig_command": 1,
+        "get_task": 3,
+        "claim_task": 4,
+        "read": 17,
+        "ls": 2,
+        "write": 3,
+        "run": 18,
+        "edit": 18,
+        "halt": 3
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796093493.8387775,
+          "reason": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress"
+        },
+        {
+          "at": 1796094080.1168735,
+          "reason": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress"
+        },
+        {
+          "at": 1796094982.4260874,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 0,
+      "saved_native_final_files": [
+        "runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1/native-final.json"
+      ]
+    },
+    {
+      "id": "qualification-q235-16k-reference",
+      "model": "q235",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 2,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 3,
+        "ls": 1,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/qualification-q235-16k-reference/native-final.json"
+      ]
+    }
+  ],
+  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+}

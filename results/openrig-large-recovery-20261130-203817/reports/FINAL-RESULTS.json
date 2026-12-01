@@ -1,0 +1,214 @@
+{
+  "at": 1796105830.096861,
+  "finite_campaign_complete": true,
+  "complete_balanced_quality_comparison": true,
+  "primary_context": 16384,
+  "model_labels": {
+    "q122": "Qwen3.5 122B Q4_K_M",
+    "q235": "Qwen3 235B-A22B Instruct2507 Q2_K"
+  },
+  "source_manifest_verified": true,
+  "summary": [
+    {
+      "model": "q235",
+      "language": "python",
+      "accepted": 0,
+      "scoreable_trials": 0,
+      "finalized": 0,
+      "planned": 0,
+      "unrun": 0,
+      "resource_interrupted": 0,
+      "active_task_minutes": 0.0,
+      "accepted_tasks_per_active_hour": null,
+      "code_diagnostic_passed": 0,
+      "peak_system_used_gib": null,
+      "minimum_available_gib": null
+    },
+    {
+      "model": "q235",
+      "language": "cpp",
+      "accepted": 0,
+      "scoreable_trials": 1,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "resource_interrupted": 0,
+      "active_task_minutes": 36.59680467446645,
+      "accepted_tasks_per_active_hour": 0.0,
+      "code_diagnostic_passed": 0,
+      "peak_system_used_gib": 104.64937973022461,
+      "minimum_available_gib": 20.426429748535156
+    }
+  ],
+  "trials": [
+    {
+      "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+      "model": "q235",
+      "language": "cpp",
+      "task": "cpp-csv",
+      "seed": 43,
+      "accepted": false,
+      "resource_interrupted": false,
+      "category": "code/contract failure",
+      "private_final_code_passed": false,
+      "terminal_authored_tests_passed": false,
+      "seconds": 2195.808280467987,
+      "attempts": 3,
+      "invalid_broker_operations": [],
+      "transport_review": [
+        {
+          "id": "c01423c2f7624ad28ee2e4159d1efd64",
+          "trial": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+          "error": "[Errno 32] Broken pipe",
+          "at": 1796094898.583385,
+          "finished": 1796094980.7449207,
+          "classification": "guard/teardown client cancellation",
+          "evidence": [
+            {
+              "at": 1796094982.4260874,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            },
+            {
+              "at": 1796094982.4262109,
+              "reason": "trial teardown"
+            }
+          ]
+        }
+      ],
+      "delivered_completion_tokens_from_complete_requests": 10816,
+      "completed_request_tokens_per_second_including_prefill": 5.160862482147893,
+      "median_model_stream_first_content_seconds": 31.530546129914,
+      "median_agent_delivery_first_chunk_seconds": 31.530550468014553,
+      "minimum_available_gib": 20.426429748535156,
+      "peak_system_used_gib": 104.64937973022461,
+      "peak_gpu_gtt_gib": 82.75247192382812,
+      "swap_in_mib": 2.05859375,
+      "swap_out_mib": 0.0078125,
+      "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+      "result_sha256": "695f0eb3d9fb61d761bb22946442e56d303d5d41e87445f755d9ea2e898ddc8e",
+      "harness_limited": false,
+      "coding_quality_scoreable": true
+    }
+  ],
+  "unrun_cells": [],
+  "capacity405": {
+    "not_repeated_in_recovery": true,
+    "original_evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/CAPACITY-405.json",
+    "original_sha256": "607385afbcca9643b915f3ad3878c2f9639c9e6eaae86e7efb0e72bd3296f3ac",
+    "note": "This recovery contains only q23516K;405 capacity is separate unscored parent/supplement evidence."
+  },
+  "eligibility": {
+    "eligible": [
+      "q235"
+    ],
+    "planned_primary": [
+      "q235"
+    ]
+  },
+  "primary_gpu_qualification_evidence": {
+    "q235": {
+      "models": [
+        {
+          "name": "campaign-q235-s42-c16384:latest",
+          "model": "campaign-q235-s42-c16384:latest",
+          "size": 85859929947,
+          "digest": "76e1f466b1ca89a95dfb14ff1140f15c98809e4ca58f18ad04b3f238c00f85a6",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3moe",
+            "families": [
+              "qwen3moe"
+            ],
+            "parameter_size": "235.1B",
+            "quantization_level": "Q2_K"
+          },
+          "expires_at": "2026-11-30T21:08:54.946295989-06:00",
+          "size_vram": 85859929947,
+          "context_length": 16384,
+          "runner": "llamacpp"
+        }
+      ]
+    }
+  },
+  "transport_review_issues": [],
+  "production_verification": {
+    "at": 1796105830.0525467,
+    "changed_protected_files": [],
+    "production_services": {
+      "framework-ollama": {
+        "unchanged": true
+      },
+      "framework-comfyui": {
+        "unchanged": true
+      },
+      "framework-openrig-connector": {
+        "unchanged": true
+      }
+    },
+    "projects": {
+      "/home/cow/Documents/Programming/dnd-combat-engine": {
+        "changed_preexisting_files": [],
+        "git_status_unchanged": true
+      },
+      "/home/cow/Documents/Programming/Gremlin-Garden": {
+        "changed_preexisting_files": [],
+        "git_status_unchanged": true
+      }
+    },
+    "owned_controller_and_inference": {
+      "openrig-large-recovery-20261130-203817": "inactive",
+      "openrig-large-recovery-20261130-203817-inference": "inactive"
+    },
+    "private_daemon_status": "{\n  \"daemon\": {\n    \"state\": \"stopped\",\n    \"reachable\": false,\n    \"message\": \"Daemon not running.\",\n    \"lifecycle\": {\n      \"kind\": \"clean-shutdown\",\n      \"lastSeen\": \"2026-12-01T03:16:22.780Z\",\n      \"stoppedAt\": \"2026-12-01T03:16:22.780Z\"\n    }\n  },\n  \"kernel\": null,\n  \"workspaceRoot\": null,\n  \"rigs\": null,\n  \"cmux\": null\n}\n",
+    "private_daemon_status_stderr": "",
+    "passed": true
+  },
+  "notes": [
+    "This is a fresh resource-recovery cell only. No stand-alone quality ranking. Original resource interruption preserved and excluded; no ordinary coding failure replaced.",
+    "This is a fresh16K/4096-output cohort. Old32K Q8 results are not pooled. Both primary models receive the same32000-byte context-view budget, sampling, single-agent workflow, frozen tasks and private acceptance.",
+    "Two Python and two C++ task types at seeds42/43: four trials per language/model if all admitted. Unrun/resource-interrupted cells never become coding failures. Unequal coverage does not support a quality ranking.",
+    "Native known-reference qualifications and405B capacity experiments are unscored.405B has a separate4K/8K profile; optional native8K qualification uses1024 output, direct probes256.",
+    "Nominal15-minute extension timer,20-minute controller-stage fallback,60-minute single-agent case,three attempts,120 tool calls,exact-source receipts,public plus saved tests,private acceptance,required C++ normal/ASan/UBSan modes. No operator edits to answers.",
+    "Failed artifacts receive separate read-only post-run diagnostics. Passing those never converts a failed agent run into completion.",
+    "2GiB optional saved-prompt host cache,FP16 KV,one inference slot/resident,16GiB available-memory reserve. GPU GTT shares system RAM; do not add its use to system use.",
+    "Task time includes inference/checks/repairs; downloads,qualifications,housekeeping and post-run diagnostics are excluded. Request token rates include prefill and omit cancelled usage.",
+    "Model publisher commits and each downloaded shard/part SHA256 are pinned and verified. No production model/default/service/engine/Unity changes."
+  ],
+  "reviewed_transport_events": [
+    {
+      "id": "c01423c2f7624ad28ee2e4159d1efd64",
+      "trial": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796094898.583385,
+      "finished": 1796094980.7449207,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796094982.4260874,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796094982.4262109,
+          "reason": "trial teardown"
+        }
+      ]
+    }
+  ],
+  "coding_quality_excluded_trials": [],
+  "scoreable_field_is_end_to_end_profile_attempts": true,
+  "coding_quality_summary": [
+    {
+      "model": "q235",
+      "language": "python",
+      "accepted": 0,
+      "quality_scoreable": 0
+    },
+    {
+      "model": "q235",
+      "language": "cpp",
+      "accepted": 0,
+      "quality_scoreable": 1
+    }
+  ]
+}

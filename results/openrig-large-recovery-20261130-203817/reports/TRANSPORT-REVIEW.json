@@ -1,0 +1,26 @@
+{
+  "at": 1796106875.7088068,
+  "reviewed_events": [
+    {
+      "id": "c01423c2f7624ad28ee2e4159d1efd64",
+      "trial": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796094898.583385,
+      "finished": 1796094980.7449207,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796094982.4260874,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796094982.4262109,
+          "reason": "trial teardown"
+        }
+      ]
+    }
+  ],
+  "remaining_unresolved": [],
+  "coding_quality_excluded_trials": [],
+  "notes": "Raw Case results,answers,metrics,contracts,weights,sampling and all previous exports stay unchanged. HTTP500 output-cap rejects are distinct from infrastructure faults. Native300s client deadline is an independently reproduced privateSDK setting issue,so affected oldcohort is diagnostic only for coding quality. Resource events are unscored. Valid guarded end-to-end completions are never fabricated."
+}

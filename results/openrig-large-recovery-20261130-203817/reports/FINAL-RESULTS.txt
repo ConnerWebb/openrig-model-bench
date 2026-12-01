@@ -1,0 +1,64 @@
+RESOURCE RECOVERY — EXACT16K PROFILE
+Status: finite campaign complete; one scoreable resource recovery cell completed
+
+Model | Python accepted/scoreable | Python finalized/planned | C++ accepted/scoreable | C++ finalized/planned | Task minutes
+Qwen3 235B-A22B Instruct2507 Q2_K | 0/0 | 0/0 | 0/1 | 1/1 | 36.6
+
+FAILED OR RESOURCE-LIMITED TRIALS
+matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1: code/contract failure; final code diagnostic=False; saved tests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+
+405B CAPACITY ONLY
+{
+  "not_repeated_in_recovery": true,
+  "original_evidence": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/CAPACITY-405.json",
+  "original_sha256": "607385afbcca9643b915f3ad3878c2f9639c9e6eaae86e7efb0e72bd3296f3ac",
+  "note": "This recovery contains only q23516K;405 capacity is separate unscored parent/supplement evidence."
+}
+
+ELIGIBILITY
+{
+  "eligible": [
+    "q235"
+  ],
+  "planned_primary": [
+    "q235"
+  ]
+}
+
+METHOD AND LIMITS
+This is a fresh resource-recovery cell only. No stand-alone quality ranking. Original resource interruption preserved and excluded; no ordinary coding failure replaced.
+This is a fresh16K/4096-output cohort. Old32K Q8 results are not pooled. Both primary models receive the same32000-byte context-view budget, sampling, single-agent workflow, frozen tasks and private acceptance.
+Two Python and two C++ task types at seeds42/43: four trials per language/model if all admitted. Unrun/resource-interrupted cells never become coding failures. Unequal coverage does not support a quality ranking.
+Native known-reference qualifications and405B capacity experiments are unscored.405B has a separate4K/8K profile; optional native8K qualification uses1024 output, direct probes256.
+Nominal15-minute extension timer,20-minute controller-stage fallback,60-minute single-agent case,three attempts,120 tool calls,exact-source receipts,public plus saved tests,private acceptance,required C++ normal/ASan/UBSan modes. No operator edits to answers.
+Failed artifacts receive separate read-only post-run diagnostics. Passing those never converts a failed agent run into completion.
+2GiB optional saved-prompt host cache,FP16 KV,one inference slot/resident,16GiB available-memory reserve. GPU GTT shares system RAM; do not add its use to system use.
+Task time includes inference/checks/repairs; downloads,qualifications,housekeeping and post-run diagnostics are excluded. Request token rates include prefill and omit cancelled usage.
+Model publisher commits and each downloaded shard/part SHA256 are pinned and verified. No production model/default/service/engine/Unity changes.
+
+Production verification: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817/FINAL-VERIFICATION.json
+Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817/ROLLBACK.txt
+
+
+TRANSPORT REVIEW AND SCORING CLARIFICATION
+{
+  "reviewed_event_counts": {
+    "guard/teardown client cancellation": 1
+  },
+  "unresolved": [],
+  "coding_quality_excluded_trials": [],
+  "quality_summary": [
+    {
+      "model": "q235",
+      "language": "python",
+      "accepted": 0,
+      "quality_scoreable": 0
+    },
+    {
+      "model": "q235",
+      "language": "cpp",
+      "accepted": 0,
+      "quality_scoreable": 1
+    }
+  ]
+}
