@@ -944,6 +944,28 @@
       }
     },
     {
+      "at": 1796111820.7306974,
+      "complete": false,
+      "context_policy": {
+        "after_bytes": 19905,
+        "applied": true,
+        "before_bytes": 27554,
+        "dropped_messages": 10,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "error": "[Errno 32] Broken pipe",
+      "first_any_seconds": 502.8961559301242,
+      "first_content_seconds": 502.8961559301242,
+      "first_delivered_seconds": 502.89616024820134,
+      "id": "6a0c1186afcf417b860134eae9a5cc39",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/developer",
+      "seconds": 502.8962490451522,
+      "usage": null
+    },
+    {
       "at": 1796107749.797621,
       "complete": true,
       "context_policy": {
@@ -1382,6 +1404,34 @@
           "cached_tokens": 5204
         },
         "total_tokens": 5278
+      }
+    },
+    {
+      "at": 1796111568.907324,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 17989,
+        "applied": true,
+        "before_bytes": 27208,
+        "dropped_messages": 8,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 1
+      },
+      "first_any_seconds": 251.6969970939681,
+      "first_content_seconds": 251.6969970939681,
+      "first_delivered_seconds": 251.69700216292404,
+      "id": "abd24890f10a4667aa77b83170b4229d",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/developer",
+      "seconds": 251.69722026307136,
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 5808,
+        "prompt_tokens_details": {
+          "cached_tokens": 1942
+        },
+        "total_tokens": 5821
       }
     },
     {
