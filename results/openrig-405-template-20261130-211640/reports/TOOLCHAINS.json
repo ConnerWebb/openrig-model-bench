@@ -1,0 +1,38 @@
+{
+  "rig": {
+    "argv": [
+      "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-q8-comparison-20261129-210916/isolation/rig",
+      "--version"
+    ],
+    "exit": 0,
+    "version": "0.7.5 (b57c4da3)\n"
+  },
+  "pi": {
+    "exit": 0,
+    "version": "1.5.0\n"
+  },
+  "python": {
+    "argv": [
+      "python3",
+      "--version"
+    ],
+    "exit": 0,
+    "version": "Python 3.14.10\n"
+  },
+  "compiler": {
+    "argv": [
+      "clang++",
+      "--version"
+    ],
+    "exit": 0,
+    "version": "clang version 22.1.8 (Fedora 22.1.8-4.fc44)\nTarget: x86_64-redhat-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin\nConfiguration file: /etc/clang/x86_64-redhat-linux-gnu-clang++.cfg\n"
+  },
+  "bwrap": {
+    "argv": [
+      "bwrap",
+      "--version"
+    ],
+    "exit": 0,
+    "version": "bubblewrap 0.12.0\n"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "as_of_utc": "2026-12-01T03:19:01.430139+00:00",
+  "campaign": "openrig-405-template-20261130-211640",
+  "completed_case_records": 0,
+  "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
+  "counts": [],
+  "do_not_pool_other_cohorts": true,
+  "exclusions": [
+    "model weights",
+    "credentials and agent auth/settings",
+    "production configuration/state",
+    "native SQLite checkpoints",
+    "external compiler caches"
+  ],
+  "export_errors": [],
+  "finished_transport_streams": 0,
+  "in_progress_not_scored": [
+    "qualification-q122-8k-reference"
+  ],
+  "raw_record_counts_are_not_quality_scores": true,
+  "resource_limited_records": 0,
+  "status": {
+    "at": 1796095123.900689,
+    "context": 8192,
+    "model": "q122",
+    "phase": "native-qualification",
+    "pid": 436866
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "at": 1796070243.8139975,
+  "models": [
+    {
+      "key": "q235",
+      "repo": "bartowski/Qwen_Qwen3-235B-A22B-Instruct-2507-GGUF",
+      "commit": "88c7cb3896a641944f1210980b3c3e7d4e4aaef6",
+      "files": [
+        {
+          "filename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00001-of-00003.gguf",
+          "bytes": 40000706144,
+          "sha256": "c61b02479a277e2dd1f61c92ea307da7e609e355cd3a651bd422d7ff522db106",
+          "offset_in_local_file": 0,
+          "verified": true,
+          "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/q235/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00001-of-00003.gguf"
+        },
+        {
+          "filename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00002-of-00003.gguf",
+          "bytes": 39982219328,
+          "sha256": "b5376f04aee4d2a88669f31dd65220dab36e6be8afcbfc1003289cf7e565b86c",
+          "offset_in_local_file": 0,
+          "verified": true,
+          "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/q235/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00002-of-00003.gguf"
+        },
+        {
+          "filename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00003-of-00003.gguf",
+          "bytes": 2740146848,
+          "sha256": "5f15ef47b0349460075628eb1d3a5c5918aa773ee772ecf57193a1be5fd24d12",
+          "offset_in_local_file": 0,
+          "verified": true,
+          "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/q235/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00003-of-00003.gguf"
+        }
+      ]
+    },
+    {
+      "key": "llama405",
+      "repo": "mradermacher/Meta-Llama-3.1-405B-Instruct-i1-GGUF",
+      "commit": "c5f30013aa07017d0927012fbfb8d0a8c78823ae",
+      "files": [
+        {
+          "local_path": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/weights/llama405/Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf",
+          "bytes": 85233397440,
+          "sha256": "e6e3e6b4ae12544dfbe0c2421bcd7024cf1588552752811a11cd88faa5ab4de0",
+          "verified": true,
+          "concatenated_part_checks": [
+            {
+              "filename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part1of2",
+              "bytes": 42949672960,
+              "sha256": "7e760167accd177a871dda003b06122701aa11ff452ed5d31b1a1b44acf5f7e3",
+              "offset_in_local_file": 0,
+              "verified": true
+            },
+            {
+              "filename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part2of2",
+              "bytes": 42283724480,
+              "sha256": "2fbf1cbc16bce5952b32f1f70a75134f9c5d8374bfb81b90581fbedc08fe6d7a",
+              "offset_in_local_file": 42949672960,
+              "verified": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "complete": true
+}

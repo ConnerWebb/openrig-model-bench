@@ -1,0 +1,39 @@
+{
+  "parent": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905",
+  "reason": "The4K native-GGUF probe emitted a valid tool call but repeated it after the tool result. Test official Ollama Llama3.1 template and actual guarded terminal-tool closure; do not infer coding inability from natural-answer probe alone.",
+  "models": {
+    "q122": "qwen3.5:122b",
+    "l405hf": "private-llama405-iq1s",
+    "l405std": "private-llama405-iq1s-standard"
+  },
+  "context": 8192,
+  "output_limit": 1024,
+  "context_view_bytes": 20000,
+  "tasks": [
+    "py-csv",
+    "cpp-buffer"
+  ],
+  "seeds": [
+    42
+  ],
+  "scored_scope": "Only if baseline and a405variant qualify at8K with16GiB reserve: onePython and oneC++ cell per selected model,4total. Separate small matched smoke, never pooled with16K primary or32K history.",
+  "guards": "Same15minute/3attempt/120call/exact-hash/private-check guards; oneGPUslot;2GiB saved-prompt cache;FP16KV. Prompt chunk guidance300tokens and1024output cap apply equally to baseline and405.",
+  "production_changes": false,
+  "standard_template_source": {
+    "source": "https://registry.ollama.ai/v2/library/llama3.1/manifests/8b",
+    "manifest_sha256": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "layers": [
+      {
+        "role": "template.txt",
+        "digest": "sha256:948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85",
+        "size": 1481
+      },
+      {
+        "role": "params.txt",
+        "digest": "sha256:56bb8bd477a519ffa694fc449c2413c6f0e1d3b1c88fa7e3c9d88d3ae49d4dcb",
+        "size": 96
+      }
+    ],
+    "note": "Official Ollama Llama3.1 prompt template only. No8B weights downloaded. Read-only collection during healthy trials; no profile mutated."
+  }
+}

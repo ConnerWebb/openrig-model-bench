@@ -1,0 +1,77 @@
+{
+  "weight_metadata_identical": true,
+  "sampling_identical": true,
+  "only_template_changed": true,
+  "probes": {
+    "l405hf": {
+      "key": "l405hf",
+      "context": 4096,
+      "started": 1796095014.4159038,
+      "valid_tool_call": true,
+      "tool_roundtrip_passed": false,
+      "loaded": {
+        "models": [
+          {
+            "name": "campaign-l405hf-s42-c4096:latest",
+            "model": "campaign-l405hf-s42-c4096:latest",
+            "size": 87115505335,
+            "digest": "280c791b51f9cff8152915f8446a237c7d7105c7d328f395665161810da33a84",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "llama",
+              "families": [
+                "llama"
+              ],
+              "parameter_size": "405.9B",
+              "quantization_level": "IQ1_S"
+            },
+            "expires_at": "2026-11-30T21:47:51.147348789-06:00",
+            "size_vram": 87115505335,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "finished": 1796095071.148579,
+      "resource_limited": false,
+      "minimum_available_gib": 20.87533187866211,
+      "estimated_remaining_at8k_gib": 16.90658187866211
+    },
+    "l405std": {
+      "key": "l405std",
+      "context": 4096,
+      "started": 1796095071.3515313,
+      "valid_tool_call": true,
+      "tool_roundtrip_passed": true,
+      "loaded": {
+        "models": [
+          {
+            "name": "campaign-l405std-s42-c4096:latest",
+            "model": "campaign-l405std-s42-c4096:latest",
+            "size": 87115505335,
+            "digest": "0f6e537d13ff3f7bb794b690f6e4e08d9458ba6819da5a9fa69f3fb6488ef409",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "llama",
+              "families": [
+                "llama"
+              ],
+              "parameter_size": "405.9B",
+              "quantization_level": "IQ1_S"
+            },
+            "expires_at": "2026-11-30T21:48:42.690308773-06:00",
+            "size_vram": 87115505335,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "finished": 1796095122.6916785,
+      "resource_limited": false,
+      "minimum_available_gib": 20.78466796875,
+      "estimated_remaining_at8k_gib": 16.81591796875
+    }
+  }
+}
