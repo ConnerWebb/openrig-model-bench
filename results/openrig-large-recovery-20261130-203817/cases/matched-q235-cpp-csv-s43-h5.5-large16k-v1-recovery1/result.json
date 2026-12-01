@@ -1,0 +1,46 @@
+{
+  "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+  "task": "cpp-csv",
+  "language": "cpp",
+  "models": {
+    "developer": "q235"
+  },
+  "seed": 43,
+  "variant": 0,
+  "topology": 1,
+  "phase": "matched-screen",
+  "harness_revision": "h5.5-large16k-v1",
+  "started": 1796092786.6179304,
+  "complete": false,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261130203817-75485b12f8bd",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796092787.540792,
+      "incoming_feedback": "None. "
+    },
+    {
+      "attempt": 2,
+      "started": 1796093493.8388772,
+      "incoming_feedback": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress"
+    },
+    {
+      "attempt": 3,
+      "started": 1796094080.1169891,
+      "incoming_feedback": "STAGE_FAILED: Six unchanged repetitions of the same command and output; no progress"
+    }
+  ],
+  "attempts": 3,
+  "failure": "Repair budget exhausted",
+  "last_stage_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+  "finished": 1796094982.4262109,
+  "seconds": 2195.808280467987,
+  "resource_limited": false,
+  "inference_context": 16384,
+  "response_limit": 4096,
+  "resource_recovery_of": "matched-q235-cpp-csv-s43-h5.5-large16k-v1",
+  "recovery_attempt": 1
+}

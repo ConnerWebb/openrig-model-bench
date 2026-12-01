@@ -1,5 +1,23 @@
 [
   {
+    "artifact": "artifacts/cases/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1-695f0eb3d9fb61d761bb.tar.gz",
+    "coding_scoreable": true,
+    "complete": false,
+    "directory": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+    "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "q235"
+    },
+    "phase": "matched-screen",
+    "resource_limited": false,
+    "revision": "h5.5-large16k-v1",
+    "score_cohort": "openrig-large-recovery-20261130-203817",
+    "source_result_sha256": "695f0eb3d9fb61d761bb22946442e56d303d5d41e87445f755d9ea2e898ddc8e",
+    "stored_result_sha256": "695f0eb3d9fb61d761bb22946442e56d303d5d41e87445f755d9ea2e898ddc8e"
+  },
+  {
     "artifact": "artifacts/cases/qualification-q235-16k-reference-4ec66bbec63b260156f6.tar.gz",
     "coding_scoreable": false,
     "complete": true,
