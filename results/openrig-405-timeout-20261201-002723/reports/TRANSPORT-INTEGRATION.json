@@ -1,0 +1,26 @@
+{
+  "at": 1796110382.086081,
+  "passed": true,
+  "http_idle_timeout_ms": 900000,
+  "actual_guarded_slow_responses": [
+    {
+      "id": "ba26a0984347484881e4508e7a1f4595",
+      "prefix": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2/developer",
+      "first_any_seconds": 542.0021895868704,
+      "first_content_seconds": 542.0021895868704,
+      "first_delivered_seconds": 542.0021938949358,
+      "seconds": 542.0024095498957,
+      "complete_http_stream": true,
+      "metrics_sha256": "c66c2f6b805c844ee99a38f71773d3ef764d1d85d4aa1434597324048f7d6506",
+      "usage": {
+        "prompt_tokens": 4837,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        },
+        "completion_tokens": 17,
+        "total_tokens": 4854
+      }
+    }
+  ],
+  "note": "These are realGPU-model OpenRig requests,not the syntheticdelayedHTTP fixture. CompleteAPI streams after>300s firstdata prove private transportfix reached actualOpenRig. They do NOT imply taskcompletion,correctcode,passingtests orvalidclosure."
+}
