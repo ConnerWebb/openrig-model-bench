@@ -1,0 +1,288 @@
+{
+  "at": 1796106875.6965067,
+  "reviewed_events": [
+    {
+      "id": "0ff5beaf2034401aac8e6bdce83ce36a",
+      "trial": "matched-q122-cpp-csv-s42-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796072512.3247716,
+      "finished": 1796072533.748168,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796072522.6671953,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "fb3e35780e6b4da88a5102f9b20d0b34",
+      "trial": "matched-q122-cpp-csv-s42-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796073416.1322238,
+      "finished": 1796073440.4562197,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796073425.2488644,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "c97b864ef46a4cd5afbe495d5079bb73",
+      "trial": "matched-q235-py-queue-s42-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796075904.3664846,
+      "finished": 1796075942.514326,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796075938.1803265,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "1c4521bc96e843f09552db6e26c5cf3a",
+      "trial": "matched-q235-py-queue-s42-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796076759.6615658,
+      "finished": 1796076839.0089455,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796076840.6490295,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "a23c08e7d41342a3af34c8f0755e7136",
+      "trial": "matched-q235-py-queue-s42-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796077716.5375192,
+      "finished": 1796077813.5690937,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796077815.0061681,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796077815.0062807,
+          "reason": "trial teardown"
+        }
+      ]
+    },
+    {
+      "id": "00f53dffb77d41acb21463ca910d70db",
+      "trial": "matched-q235-cpp-csv-s42-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796078664.3873088,
+      "finished": 1796078797.376961,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796078718.600935,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "d586a72d58a04d3aa37814336a98a371",
+      "trial": "matched-q235-cpp-csv-s42-h5.5-large16k-v1",
+      "error": "HTTP Error 500: Internal Server Error",
+      "at": 1796079397.6084569,
+      "finished": 1796079654.1976087,
+      "classification": "output-limit-truncated generated tool JSON; backend rejected without execution",
+      "evidence": [
+        {
+          "path": "transport/d586a72d58a04d3aa37814336a98a371/upstream-error.txt",
+          "sha256": "d0e70c3dfb321c5bda4d995bf3ed18140c523a529aa9d1d920e309873f09d90f"
+        }
+      ],
+      "output_limit_tokens": 4096,
+      "journal_evidence": "analysis/transport-review/d586a72d58a04d3aa37814336a98a371-journal.txt",
+      "notes": "Same fixed output cap and chunk guidance for both models. No partialJSON repaired or sourceanswerpatched. Not a lost valid request."
+    },
+    {
+      "id": "51508b7f20e741faac638c6b2beed5d5",
+      "trial": "matched-q235-cpp-csv-s42-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796080497.5008786,
+      "finished": 1796080531.48452,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796080523.463473,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796080523.463736,
+          "reason": "trial teardown"
+        }
+      ]
+    },
+    {
+      "id": "4ac12732d5c742bcac454f112ef0c242",
+      "trial": "matched-q235-py-csv-s43-h5.5-large16k-v1",
+      "error": "HTTP Error 500: Internal Server Error",
+      "at": 1796081278.995674,
+      "finished": 1796081558.6852944,
+      "classification": "output-limit-truncated generated tool JSON; backend rejected without execution",
+      "evidence": [
+        {
+          "path": "transport/4ac12732d5c742bcac454f112ef0c242/upstream-error.txt",
+          "sha256": "d0e70c3dfb321c5bda4d995bf3ed18140c523a529aa9d1d920e309873f09d90f"
+        }
+      ],
+      "output_limit_tokens": 4096,
+      "journal_evidence": "analysis/transport-review/4ac12732d5c742bcac454f112ef0c242-journal.txt",
+      "notes": "Same fixed output cap and chunk guidance for both models. No partialJSON repaired or sourceanswerpatched. Not a lost valid request."
+    },
+    {
+      "id": "108b4e73dabb49e8913f429ef9e4e803",
+      "trial": "matched-q235-py-csv-s43-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796083188.3040388,
+      "finished": 1796083231.7436893,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796083233.4359145,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796083233.4360118,
+          "reason": "trial teardown"
+        }
+      ]
+    },
+    {
+      "id": "b3ca4174b9b84cc4998ac350345b8e7a",
+      "trial": "matched-q235-py-queue-s43-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796084641.647348,
+      "finished": 1796084676.4238868,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796084678.121956,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "e56700a5325042058a313ab38bad3431",
+      "trial": "matched-q235-py-queue-s43-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796085599.6464095,
+      "finished": 1796085640.9670599,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796085632.3851936,
+          "reason": "Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "5970e967191d487e8ac6568f84491260",
+      "trial": "matched-q235-py-queue-s43-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796086424.5738263,
+      "finished": 1796086537.31085,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796086535.1100538,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796086535.1102037,
+          "reason": "trial teardown"
+        }
+      ]
+    },
+    {
+      "id": "4a4656e9691c40c3b5bcba1a1511f103",
+      "trial": "matched-q235-cpp-csv-s43-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796087411.680681,
+      "finished": 1796087449.4779444,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796087439.2134552,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "33a528752fb348d3be6c34490b802308",
+      "trial": "matched-q235-cpp-csv-s43-h5.5-large16k-v1",
+      "error": "Remote end closed connection without response",
+      "at": 1796087688.1363575,
+      "finished": 1796087789.3757026,
+      "classification": "private inference cancellation by resource guard; trial unscored",
+      "evidence": [
+        {
+          "at": 1796087789.365478,
+          "kind": "resource_guard",
+          "reason": "MemAvailable below16GiB for20s",
+          "sample": {
+            "at": 1796087789.36537,
+            "available": 13301559296,
+            "system_used": 120997568512,
+            "swap_used": 8589881344,
+            "pswpin": 857449,
+            "pswpout": 3211503,
+            "mem_info_preempt_used": 155533312,
+            "mem_info_vram_used": 485117952,
+            "mem_info_vis_vram_used": 485117952,
+            "mem_info_vis_vram_total": 536870912,
+            "mem_info_gtt_used": 97169780736,
+            "mem_info_vram_total": 536870912,
+            "mem_info_gtt_total": 103079215104,
+            "active_jobs": [
+              "matched-q235-cpp-csv-s43-h5.5-large16k-v1"
+            ],
+            "memory_pressure": "some avg10=0.62 avg60=0.50 avg300=0.13 total=213770710\nfull avg10=0.62 avg60=0.50 avg300=0.13 total=213217315\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "491b46e7a77d48cdb66c4a59ba4e82ae",
+      "trial": "matched-q122-py-queue-s43-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796090811.977395,
+      "finished": 1796090830.2893486,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796090823.2531893,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    },
+    {
+      "id": "c9761cc514d74945945ef02779e852c8",
+      "trial": "matched-q122-cpp-csv-s43-h5.5-large16k-v1",
+      "error": "[Errno 32] Broken pipe",
+      "at": 1796092022.3231626,
+      "finished": 1796092049.1740081,
+      "classification": "guard/teardown client cancellation",
+      "evidence": [
+        {
+          "at": 1796092050.8930256,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ]
+    }
+  ],
+  "remaining_unresolved": [],
+  "coding_quality_excluded_trials": [],
+  "notes": "Raw Case results,answers,metrics,contracts,weights,sampling and all previous exports stay unchanged. HTTP500 output-cap rejects are distinct from infrastructure faults. Native300s client deadline is an independently reproduced privateSDK setting issue,so affected oldcohort is diagnostic only for coding quality. Resource events are unscored. Valid guarded end-to-end completions are never fabricated."
+}

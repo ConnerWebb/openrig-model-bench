@@ -1,0 +1,11 @@
+{
+  "at": 1796097315.3677912,
+  "source": "Immutable orchestrator.py Case.wait/Case.__init__ and extension.ts halt timer",
+  "nominal_agent_turn_timer_seconds": 900,
+  "controller_stage_fallback_seconds": 1200,
+  "single_agent_whole_case_deadline_seconds": 3600,
+  "controller_attempts": 3,
+  "explanation": "All profiles retain identical frozen budget logic. A controller-stage deadline is a workflow timeout,not proof of incorrect completed code. The nominal15minute extension timer is not a promise of exactly15minute wall time; the controller has a20minute stagefallback and60minute single-agent case deadline. result.seconds is captured BEFORE final transcript copying/native teardown and excludes finalreporting; it includescase setup,inference/checks,repairs and wait/closure overhead before that point. No budget changed during tests.",
+  "observed": "405 standard-template qualification second attempt reached controller-stage fallback without verified closure; first attempt ended naturally without closure. Native HF-template qualification passed in one attempt.",
+  "note": "Descriptive reporting clarification only; frozen sources/budgets/acceptance/answers/results were not changed."
+}

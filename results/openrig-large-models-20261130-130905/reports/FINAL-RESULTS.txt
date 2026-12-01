@@ -1,0 +1,128 @@
+LARGE MODEL OPENRIG TEST RESULTS
+Status: finite campaign complete; ineligible/interrupted/unrun cells remain explicitly separate
+
+Model | Python accepted/scoreable | Python finalized/planned | C++ accepted/scoreable | C++ finalized/planned | Task minutes
+Qwen3.5 122B Q4_K_M | 4/4 | 4/4 | 3/4 | 4/4 | 131.8
+Qwen3 235B-A22B Instruct2507 Q2_K | 1/4 | 4/4 | 2/3 | 4/4 | 231.4
+
+FAILED OR RESOURCE-LIMITED TRIALS
+matched-q122-cpp-csv-s42-h5.5-large16k-v1: generated-test failure; final code diagnostic=True; saved tests=False; Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.
+matched-q235-py-queue-s42-h5.5-large16k-v1: code/contract failure; final code diagnostic=False; saved tests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+matched-q235-cpp-csv-s42-h5.5-large16k-v1: code/contract failure; final code diagnostic=False; saved tests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+matched-q235-py-csv-s43-h5.5-large16k-v1: generated-test failure; final code diagnostic=True; saved tests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+matched-q235-py-queue-s43-h5.5-large16k-v1: code/contract failure; final code diagnostic=False; saved tests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+matched-q235-cpp-csv-s43-h5.5-large16k-v1: resource/interrupted; not a code failure; final code diagnostic=None; saved tests=None; Campaign resource guard stopped admission
+
+405B CAPACITY ONLY
+{
+  "model": "private-llama405-iq1s",
+  "quant": "IQ1_S",
+  "primary_coding_eligible": false,
+  "purpose": "Extreme capacity/GPU/tool qualification only; not16K quality comparison",
+  "preflight": {
+    "available_gib": 104.26015853881836,
+    "estimated_weights_kv_workspace_cache_gib": 87.34853714704514,
+    "workspace_and_saved_cache_allowance_gib": 6,
+    "reserve_gib": 16
+  },
+  "probes": [
+    {
+      "context": 4096,
+      "started": 1796070255.1170068,
+      "valid_tool_call": true,
+      "tool_roundtrip_passed": false,
+      "loaded": {
+        "models": [
+          {
+            "name": "campaign-llama405-s42-c4096:latest",
+            "model": "campaign-llama405-s42-c4096:latest",
+            "size": 87115505335,
+            "digest": "59be6ac3f39697fc26429ba7dc5e7dd5d8bb3046eaccb09c6f22fb44e5706d87",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "llama",
+              "families": [
+                "llama"
+              ],
+              "parameter_size": "405.9B",
+              "quantization_level": "IQ1_S"
+            },
+            "expires_at": "2026-11-30T14:55:18.731465173-06:00",
+            "size_vram": 87115505335,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "finished": 1796070318.7328699,
+      "resource_limited": false,
+      "minimum_available_gib": 22.03768539428711
+    }
+  ],
+  "reason": "4K measured reserve/tool reliability does not admit8K with conservative extra KV/workspace reserve"
+}
+
+ELIGIBILITY
+{
+  "eligible": [
+    "q122",
+    "q235"
+  ],
+  "planned_primary": [
+    "q122",
+    "q235"
+  ],
+  "unqualified_not_scored": []
+}
+
+METHOD AND LIMITS
+This is a fresh16K/4096-output cohort. Old32K Q8 results are not pooled. Both primary models receive the same32000-byte context-view budget, sampling, single-agent workflow, frozen tasks and private acceptance.
+Two Python and two C++ task types at seeds42/43: four trials per language/model if all admitted. Unrun/resource-interrupted cells never become coding failures. Unequal coverage does not support a quality ranking.
+Native known-reference qualifications and405B capacity experiments are unscored.405B has a separate4K/8K profile; optional native8K qualification uses1024 output, direct probes256.
+Nominal15-minute extension timer,20-minute controller-stage fallback,60-minute single-agent case,three attempts,120 tool calls,exact-source receipts,public plus saved tests,private acceptance,required C++ normal/ASan/UBSan modes. No operator edits to answers.
+Failed artifacts receive separate read-only post-run diagnostics. Passing those never converts a failed agent run into completion.
+2GiB optional saved-prompt host cache,FP16 KV,one inference slot/resident,16GiB available-memory reserve. GPU GTT shares system RAM; do not add its use to system use.
+Task time includes inference/checks/repairs; downloads,qualifications,housekeeping and post-run diagnostics are excluded. Request token rates include prefill and omit cancelled usage.
+Model publisher commits and each downloaded shard/part SHA256 are pinned and verified. No production model/default/service/engine/Unity changes.
+
+Production verification: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/FINAL-VERIFICATION.json
+Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/ROLLBACK.txt
+
+
+TRANSPORT REVIEW AND SCORING CLARIFICATION
+{
+  "reviewed_event_counts": {
+    "guard/teardown client cancellation": 14,
+    "output-limit-truncated generated tool JSON; backend rejected without execution": 2,
+    "private inference cancellation by resource guard; trial unscored": 1
+  },
+  "unresolved": [],
+  "coding_quality_excluded_trials": [],
+  "quality_summary": [
+    {
+      "model": "q122",
+      "language": "python",
+      "accepted": 4,
+      "quality_scoreable": 4
+    },
+    {
+      "model": "q122",
+      "language": "cpp",
+      "accepted": 3,
+      "quality_scoreable": 4
+    },
+    {
+      "model": "q235",
+      "language": "python",
+      "accepted": 1,
+      "quality_scoreable": 4
+    },
+    {
+      "model": "q235",
+      "language": "cpp",
+      "accepted": 2,
+      "quality_scoreable": 3
+    }
+  ]
+}

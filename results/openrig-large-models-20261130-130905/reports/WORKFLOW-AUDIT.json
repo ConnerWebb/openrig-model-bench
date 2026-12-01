@@ -1,0 +1,652 @@
+{
+  "at": 1796105808.7175677,
+  "trials": [
+    {
+      "id": "matched-q122-cpp-buffer-s42-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 8,
+        "ls": 2,
+        "write": 3,
+        "run_tests": 2,
+        "edit": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 2,
+      "saved_native_final_files": [
+        "runs/matched-q122-cpp-buffer-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-cpp-buffer-s43-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 10,
+        "ls": 2,
+        "write": 3,
+        "run": 3,
+        "edit": 2,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796088475.7312312,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 21] Is a directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q122-cpp-buffer-s43-h5.5-large16k-v1/seats/developer/project/public-inputs'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/matched-q122-cpp-buffer-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-cpp-csv-s42-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 28,
+        "ls": 3,
+        "write": 8,
+        "run": 16,
+        "edit": 6,
+        "run_tests": 3,
+        "halt": 2,
+        "turn_settled": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796073387.510752,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q122-cpp-csv-s42-h5.5-large16k-v1/seats/developer/project/solution.cpp'",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796073390.119124,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q122-cpp-csv-s42-h5.5-large16k-v1/seats/developer/project/solution.cpp'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796072522.6671953,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796073425.2488644,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796073905.5175867,
+          "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        }
+      ],
+      "public_test_receipts": 3,
+      "saved_native_final_files": [
+        "runs/matched-q122-cpp-csv-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-cpp-csv-s43-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 3,
+        "claim_task": 1,
+        "get_task": 1,
+        "read": 34,
+        "ls": 2,
+        "write": 3,
+        "run": 3,
+        "edit": 8,
+        "run_tests": 7,
+        "halt": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796092050.8930256,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 7,
+      "saved_native_final_files": [
+        "runs/matched-q122-cpp-csv-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-py-csv-s42-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 3,
+        "ls": 2,
+        "write": 3,
+        "run_tests": 2,
+        "run": 1,
+        "edit": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 2,
+      "saved_native_final_files": [
+        "runs/matched-q122-py-csv-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-py-csv-s43-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "claim_task": 1,
+        "get_task": 1,
+        "read": 3,
+        "ls": 2,
+        "write": 3,
+        "run_tests": 4,
+        "edit": 2,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 4,
+      "saved_native_final_files": [
+        "runs/matched-q122-py-csv-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-py-queue-s42-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 3,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 16,
+        "ls": 2,
+        "write": 3,
+        "run_tests": 3,
+        "turn_settled": 1,
+        "edit": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796071404.9111946,
+          "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        }
+      ],
+      "public_test_receipts": 3,
+      "saved_native_final_files": [
+        "runs/matched-q122-py-queue-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q122-py-queue-s43-h5.5-large16k-v1",
+      "model": "q122",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "get_task": 2,
+        "claim_task": 2,
+        "read": 17,
+        "ls": 3,
+        "write": 7,
+        "run_tests": 8,
+        "edit": 2,
+        "turn_settled": 1,
+        "halt": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796089920.8500907,
+          "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        },
+        {
+          "at": 1796090823.2531893,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 8,
+      "saved_native_final_files": [
+        "runs/matched-q122-py-queue-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-cpp-buffer-s42-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 6,
+        "ls": 2,
+        "write": 5,
+        "run_tests": 3,
+        "run": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796074379.6606855,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-cpp-buffer-s42-h5.5-large16k-v1/seats/developer/project/public-inputs/input0.txt'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 3,
+      "saved_native_final_files": [
+        "runs/matched-q235-cpp-buffer-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-cpp-buffer-s43-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 9,
+        "ls": 2,
+        "write": 5,
+        "run_tests": 3,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796083284.7557995,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-cpp-buffer-s43-h5.5-large16k-v1/seats/developer/project/public-inputs/input0.txt'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 3,
+      "saved_native_final_files": [
+        "runs/matched-q235-cpp-buffer-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-cpp-csv-s42-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 2,
+        "read": 11,
+        "ls": 1,
+        "write": 10,
+        "run_tests": 5,
+        "halt": 3
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796078718.600935,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796079621.0002427,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796080523.463473,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 5,
+      "saved_native_final_files": [
+        "runs/matched-q235-cpp-csv-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "cpp",
+      "resource_limited": true,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 3,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 5,
+        "ls": 1,
+        "write": 8,
+        "run_tests": 5,
+        "halt": 1,
+        "turn_settled": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796087439.2134552,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 5,
+      "saved_native_final_files": [
+        "runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-py-csv-s42-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 2,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 12,
+        "ls": 2,
+        "write": 3,
+        "run_tests": 2,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 2,
+      "saved_native_final_files": [
+        "runs/matched-q235-py-csv-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-py-csv-s43-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "rig_command": 1,
+        "get_task": 3,
+        "claim_task": 3,
+        "read": 51,
+        "ls": 1,
+        "write": 6,
+        "run_tests": 6,
+        "halt": 3,
+        "run": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796081428.7037957,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796082331.095958,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796083233.4359145,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 6,
+      "saved_native_final_files": [
+        "runs/matched-q235-py-csv-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-py-queue-s42-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 17,
+        "ls": 1,
+        "write": 3,
+        "run_tests": 13,
+        "edit": 12,
+        "halt": 3
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796075938.1803265,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796076840.6490295,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796077815.0061681,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 13,
+      "saved_native_final_files": [
+        "runs/matched-q235-py-queue-s42-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "matched-q235-py-queue-s43-h5.5-large16k-v1",
+      "model": "q235",
+      "language": "python",
+      "resource_limited": false,
+      "phase": "matched-screen",
+      "counts_toward_coding_score": true,
+      "tool_counts": {
+        "status": 4,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 18,
+        "ls": 1,
+        "write": 7,
+        "run_tests": 9,
+        "edit": 10,
+        "halt": 3
+      },
+      "rejected_operations": [
+        {
+          "at": 1796084890.4510844,
+          "role": "developer",
+          "op": "edit",
+          "ok": false,
+          "error": "Exact edit anchor must occur once",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796085102.6719172,
+          "role": "developer",
+          "op": "edit",
+          "ok": false,
+          "error": "Exact edit anchor must occur once",
+          "origin": "broker call; consult raw request for attribution"
+        },
+        {
+          "at": 1796085251.5720894,
+          "role": "developer",
+          "op": "edit",
+          "ok": false,
+          "error": "Exact edit anchor must occur once",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [
+        {
+          "at": 1796084678.121956,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796085632.3851936,
+          "reason": "Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "at": 1796086535.1100538,
+          "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "public_test_receipts": 9,
+      "saved_native_final_files": [
+        "runs/matched-q235-py-queue-s43-h5.5-large16k-v1/native-final.json"
+      ]
+    },
+    {
+      "id": "qualification-q122-16k-cpp-buffer",
+      "model": "q122",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 2,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 11,
+        "ls": 2,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [
+        {
+          "at": 1796070372.5143301,
+          "role": "developer",
+          "op": "read",
+          "ok": false,
+          "error": "[Errno 21] Is a directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/qualification-q122-16k-cpp-buffer/seats/developer/project/public-inputs'",
+          "origin": "broker call; consult raw request for attribution"
+        }
+      ],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/qualification-q122-16k-cpp-buffer/native-final.json"
+      ]
+    },
+    {
+      "id": "qualification-q235-16k-cpp-buffer",
+      "model": "q235",
+      "language": "cpp",
+      "resource_limited": false,
+      "phase": "qualification",
+      "counts_toward_coding_score": false,
+      "tool_counts": {
+        "status": 2,
+        "rig_command": 1,
+        "get_task": 1,
+        "claim_task": 1,
+        "read": 3,
+        "ls": 1,
+        "run_tests": 1,
+        "finish_stage": 1
+      },
+      "rejected_operations": [],
+      "rejected_controller_operations": [],
+      "guarded_stage_failures": [],
+      "public_test_receipts": 1,
+      "saved_native_final_files": [
+        "runs/qualification-q235-16k-cpp-buffer/native-final.json"
+      ]
+    }
+  ],
+  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+}

@@ -1,0 +1,12 @@
+{
+  "at": 1796107051.8441253,
+  "status": "in progress",
+  "new_cohort": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723",
+  "reason": "Independently reproduced private Pi default300s HTTP/SDK deadline,causing Llama responses after304/347s tobe dropped. Supported per-agent httpIdleTimeoutMs900000 validated with actualCLI delayed310s response.",
+  "frozen_task_contracts_and_checks_unchanged": true,
+  "model_output_context_sampling_and_safety_guards_unchanged": true,
+  "both_models_get_same_transport_setting": true,
+  "old_300s_cohort_retained": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640",
+  "no_old_300s_quality_scores_pooled": true,
+  "production_changes": false
+}

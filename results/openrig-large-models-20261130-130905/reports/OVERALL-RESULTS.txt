@@ -1,0 +1,210 @@
+LARGE-MODEL DECISION REPORT
+
+16K/4096 MATCHED PYTHON AND C++ SCREEN
+Model | Python accepted | C++ accepted | Scored task minutes
+Qwen3.5 122B Q4_K_M | 4/4 | 3/4 | 131.8
+Qwen3 235B-A22B Instruct2507 Q2_K | 1/4 | 2/4 | 247.1
+
+RESOURCE RECOVERY
+{
+  "original_preserved": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1/result.json",
+  "original_sha256": "f61671fcf4ccaf8b03fd05069b406e081fe8ca2e18d38891f82f13b8eceb8409",
+  "recovery_root": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817",
+  "same_profile_grading_parity_verified": true,
+  "scoreable_replacement": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+  "recovery_resource_interruptions": 0,
+  "ordinary_code_failures_never_replaced": true
+}
+
+FAILURES
+[
+  {
+    "id": "matched-q122-cpp-csv-s42-h5.5-large16k-v1",
+    "model": "q122",
+    "language": "cpp",
+    "task": "cpp-csv",
+    "category": "generated-test failure",
+    "private_final_code_passed": true,
+    "terminal_authored_tests_passed": false,
+    "failure": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
+    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q122-cpp-csv-s42-h5.5-large16k-v1/result.json"
+  },
+  {
+    "id": "matched-q235-py-queue-s42-h5.5-large16k-v1",
+    "model": "q235",
+    "language": "python",
+    "task": "py-queue",
+    "category": "code/contract failure",
+    "private_final_code_passed": false,
+    "terminal_authored_tests_passed": false,
+    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-py-queue-s42-h5.5-large16k-v1/result.json"
+  },
+  {
+    "id": "matched-q235-cpp-csv-s42-h5.5-large16k-v1",
+    "model": "q235",
+    "language": "cpp",
+    "task": "cpp-csv",
+    "category": "code/contract failure",
+    "private_final_code_passed": false,
+    "terminal_authored_tests_passed": false,
+    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-cpp-csv-s42-h5.5-large16k-v1/result.json"
+  },
+  {
+    "id": "matched-q235-py-csv-s43-h5.5-large16k-v1",
+    "model": "q235",
+    "language": "python",
+    "task": "py-csv",
+    "category": "generated-test failure",
+    "private_final_code_passed": true,
+    "terminal_authored_tests_passed": false,
+    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-py-csv-s43-h5.5-large16k-v1/result.json"
+  },
+  {
+    "id": "matched-q235-py-queue-s43-h5.5-large16k-v1",
+    "model": "q235",
+    "language": "python",
+    "task": "py-queue",
+    "category": "code/contract failure",
+    "private_final_code_passed": false,
+    "terminal_authored_tests_passed": false,
+    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-py-queue-s43-h5.5-large16k-v1/result.json"
+  },
+  {
+    "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
+    "model": "q235",
+    "language": "cpp",
+    "task": "cpp-csv",
+    "category": "code/contract failure",
+    "private_final_code_passed": false,
+    "terminal_authored_tests_passed": false,
+    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817/runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1/result.json"
+  }
+]
+
+LLAMA405 — SEPARATE8K/1024 SMOKE
+{
+  "root": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640",
+  "context": 8192,
+  "output_limit": 1024,
+  "summary": [
+    {
+      "model": "q122",
+      "language": "python",
+      "accepted": 1,
+      "scoreable": 1,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 2.886829610665639
+    },
+    {
+      "model": "q122",
+      "language": "cpp",
+      "accepted": 1,
+      "scoreable": 1,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 2.7453720132509867
+    },
+    {
+      "model": "l405hf",
+      "language": "python",
+      "accepted": 0,
+      "scoreable": 1,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 60.03185081084569
+    },
+    {
+      "model": "l405hf",
+      "language": "cpp",
+      "accepted": 0,
+      "scoreable": 0,
+      "finalized": 1,
+      "planned": 1,
+      "unrun": 0,
+      "task_minutes": 50.46635019381841
+    }
+  ],
+  "coding_quality_summary": [
+    {
+      "model": "q122",
+      "language": "python",
+      "accepted": 1,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "q122",
+      "language": "cpp",
+      "accepted": 1,
+      "quality_scoreable": 1
+    },
+    {
+      "model": "l405hf",
+      "language": "python",
+      "accepted": 0,
+      "quality_scoreable": 0
+    },
+    {
+      "model": "l405hf",
+      "language": "cpp",
+      "accepted": 0,
+      "quality_scoreable": 0
+    }
+  ],
+  "coding_quality_excluded_trials": [
+    "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+    "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1"
+  ],
+  "diagnostic_only": true,
+  "eligibility": {
+    "baseline_qualified": true,
+    "variants": {
+      "l405hf": {
+        "complete": true,
+        "resource_limited": false,
+        "failure": null
+      },
+      "l405std": {
+        "complete": false,
+        "resource_limited": false,
+        "failure": "Bounded stage/job deadline exceeded: developer"
+      }
+    },
+    "selected": "l405hf",
+    "note": "Natural-language answer after arithmetic tool is separate from native guarded terminal-tool closure. No coding score for unqualified variants."
+  },
+  "interpretation": "Small end-to-end completion smoke under the actual frozen guarded workflow,not a broad coding-ability ranking. Controller timeouts and late prior-assignment cleanup limit code-quality interpretation; preserve separate artifact diagnostics and no cross-context pooling."
+}
+
+FRESH900s TRANSPORT-REPAIRED8K1024 COMPARISON
+{
+  "status": "in progress",
+  "root": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723",
+  "no_old_300s_scores_pooled": true
+}
+
+RECOMMENDATION
+Keep the existing Qwen3.5 122B single-agent production profile. The larger-model evidence does not justify promoting a replacement. No default changes were made.
+
+LIMITS
+Small two-task-type/seeds42/43 screen per language,not an all-domain ranking.
+Only the resource-interrupted q235 C++CSV43 cell may use a fresh same-contract recovery. Its original remains unscored and preserved. Ordinary code/test/workflow failures remain failures.
+16K matched comparison is separate from production32K and prior32K Q8 tests. 405B8K1024 smoke and template qualifications are separate again.
+Reference/known-answer native qualifications never count as coding successes. Failed-artifact read-only diagnosis never converts an agent run into completion.
+System and GPU GTT memory share RAM,so their measured peaks must not be added.
+Matched active-time rates exclude the unscored interrupted original. Raw actual time and interruptions remain in individual reports.
+
+DETAILED REPORTS
+/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/FINAL-RESULTS.txt
+/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817/FINAL-RESULTS.txt
+/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/FINAL-RESULTS.txt
+
+Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/ROLLBACK.txt
