@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "artifact": "artifacts/cases/qualification-l405hf-8k-reference-ea77149a129ff87286a5.tar.gz",
+    "coding_scoreable": false,
+    "complete": true,
+    "directory": "qualification-l405hf-8k-reference",
+    "id": "qualification-l405hf-8k-reference",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "l405hf"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-v1",
+    "score_cohort": "openrig-405-template-20261130-211640",
+    "source_result_sha256": "ea77149a129ff87286a53c22be9b6a6ffe537de341ac4acf8057af49a45e892b",
+    "stored_result_sha256": "ea77149a129ff87286a53c22be9b6a6ffe537de341ac4acf8057af49a45e892b"
+  },
+  {
+    "artifact": "artifacts/cases/qualification-q122-8k-reference-434c2932664aa6df4e9b.tar.gz",
+    "coding_scoreable": false,
+    "complete": true,
+    "directory": "qualification-q122-8k-reference",
+    "id": "qualification-q122-8k-reference",
+    "interrupted": false,
+    "language": "cpp",
+    "models": {
+      "developer": "q122"
+    },
+    "phase": "qualification",
+    "resource_limited": false,
+    "revision": "h5.5-large8k1024-v1",
+    "score_cohort": "openrig-405-template-20261130-211640",
+    "source_result_sha256": "434c2932664aa6df4e9b5787e869300d9887f17fc2805263ac95196ae082d536",
+    "stored_result_sha256": "434c2932664aa6df4e9b5787e869300d9887f17fc2805263ac95196ae082d536"
+  }
+]

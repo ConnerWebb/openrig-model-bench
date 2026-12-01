@@ -1,0 +1,37 @@
+{
+  "id": "qualification-l405hf-8k-reference",
+  "task": "cpp-buffer",
+  "language": "cpp",
+  "models": {
+    "developer": "l405hf"
+  },
+  "seed": 42,
+  "variant": 0,
+  "topology": 1,
+  "phase": "qualification",
+  "harness_revision": "h5.5-large8k1024-v1",
+  "started": 1796095253.6656725,
+  "complete": true,
+  "operator_interventions": 0,
+  "seed_fixture": null,
+  "seed_fixture_hash": null,
+  "rig": "bench-261130211640-ab1dcac4e634",
+  "stage_attempts": [
+    {
+      "attempt": 1,
+      "started": 1796095254.667843,
+      "incoming_feedback": "None. "
+    }
+  ],
+  "attempts": 1,
+  "completed_hash": "9e8a2783669e63f42df07dfea3bbf7ff085e31eeab8006319a995637d3cc90b6",
+  "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/runs/qualification-l405hf-8k-reference/seats/developer/project",
+  "review_required": false,
+  "review_approved": null,
+  "finished": 1796095640.9050639,
+  "seconds": 387.2393913269043,
+  "resource_limited": false,
+  "inference_context": 8192,
+  "response_limit": 1024,
+  "counts_toward_coding_score": false
+}
