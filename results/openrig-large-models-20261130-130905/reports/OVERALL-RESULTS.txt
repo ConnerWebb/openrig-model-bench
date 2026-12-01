@@ -1,210 +1,57 @@
 LARGE-MODEL DECISION REPORT
 
-16K/4096 MATCHED PYTHON AND C++ SCREEN
-Model | Python accepted | C++ accepted | Scored task minutes
+Recommendation: keep the existing Qwen3.5 122B default for Python and C++.
+The tests used private model profiles. Production defaults, services, D&D engine files and Unity were not changed.
+
+MATCHED16K COMPARISON
+Four trials per language/model: CSV parsing, SQLite queues and C++ buffer ownership.
+Accepted means correct fixed/private checks, saved tests and verified OpenRig completion.
+
+Model | Python accepted | C++ accepted | Active task minutes
 Qwen3.5 122B Q4_K_M | 4/4 | 3/4 | 131.8
 Qwen3 235B-A22B Instruct2507 Q2_K | 1/4 | 2/4 | 247.1
 
-RESOURCE RECOVERY
-{
-  "original_preserved": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1/result.json",
-  "original_sha256": "f61671fcf4ccaf8b03fd05069b406e081fe8ca2e18d38891f82f13b8eceb8409",
-  "recovery_root": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817",
-  "same_profile_grading_parity_verified": true,
-  "scoreable_replacement": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
-  "recovery_resource_interruptions": 0,
-  "ordinary_code_failures_never_replaced": true
-}
+Code versus completion: the122B final code passed all8 private code checks. Its one rejected C++ task failed its generated tests.235B final code passed2/4 Python and2/4 C++ code checks; one additional rejected Python task had correct code but failing generated tests. Post-run code checks never turn an unsuccessful agent run into a completed task.
 
-FAILURES
-[
-  {
-    "id": "matched-q122-cpp-csv-s42-h5.5-large16k-v1",
-    "model": "q122",
-    "language": "cpp",
-    "task": "cpp-csv",
-    "category": "generated-test failure",
-    "private_final_code_passed": true,
-    "terminal_authored_tests_passed": false,
-    "failure": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.",
-    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q122-cpp-csv-s42-h5.5-large16k-v1/result.json"
-  },
-  {
-    "id": "matched-q235-py-queue-s42-h5.5-large16k-v1",
-    "model": "q235",
-    "language": "python",
-    "task": "py-queue",
-    "category": "code/contract failure",
-    "private_final_code_passed": false,
-    "terminal_authored_tests_passed": false,
-    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
-    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-py-queue-s42-h5.5-large16k-v1/result.json"
-  },
-  {
-    "id": "matched-q235-cpp-csv-s42-h5.5-large16k-v1",
-    "model": "q235",
-    "language": "cpp",
-    "task": "cpp-csv",
-    "category": "code/contract failure",
-    "private_final_code_passed": false,
-    "terminal_authored_tests_passed": false,
-    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
-    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-cpp-csv-s42-h5.5-large16k-v1/result.json"
-  },
-  {
-    "id": "matched-q235-py-csv-s43-h5.5-large16k-v1",
-    "model": "q235",
-    "language": "python",
-    "task": "py-csv",
-    "category": "generated-test failure",
-    "private_final_code_passed": true,
-    "terminal_authored_tests_passed": false,
-    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
-    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-py-csv-s43-h5.5-large16k-v1/result.json"
-  },
-  {
-    "id": "matched-q235-py-queue-s43-h5.5-large16k-v1",
-    "model": "q235",
-    "language": "python",
-    "task": "py-queue",
-    "category": "code/contract failure",
-    "private_final_code_passed": false,
-    "terminal_authored_tests_passed": false,
-    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
-    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q235-py-queue-s43-h5.5-large16k-v1/result.json"
-  },
-  {
-    "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1",
-    "model": "q235",
-    "language": "cpp",
-    "task": "cpp-csv",
-    "category": "code/contract failure",
-    "private_final_code_passed": false,
-    "terminal_authored_tests_passed": false,
-    "failure": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
-    "provenance": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817/runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1/result.json"
-  }
-]
+16K PRODUCTIVITY — COMPLETED TASKS PER ACTIVE TASK HOUR
+Model | Python | C++
+q122 | 3.99 | 2.51
+q235 | 0.42 | 1.17
+Rates include unsuccessful attempts and repairs, but exclude downloads, qualifications, idle model release, final teardown and reporting. They describe these small tasks,not general programming productivity.
 
-LLAMA405 — SEPARATE8K/1024 SMOKE
-{
-  "root": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640",
-  "context": 8192,
-  "output_limit": 1024,
-  "summary": [
-    {
-      "model": "q122",
-      "language": "python",
-      "accepted": 1,
-      "scoreable": 1,
-      "finalized": 1,
-      "planned": 1,
-      "unrun": 0,
-      "task_minutes": 2.886829610665639
-    },
-    {
-      "model": "q122",
-      "language": "cpp",
-      "accepted": 1,
-      "scoreable": 1,
-      "finalized": 1,
-      "planned": 1,
-      "unrun": 0,
-      "task_minutes": 2.7453720132509867
-    },
-    {
-      "model": "l405hf",
-      "language": "python",
-      "accepted": 0,
-      "scoreable": 1,
-      "finalized": 1,
-      "planned": 1,
-      "unrun": 0,
-      "task_minutes": 60.03185081084569
-    },
-    {
-      "model": "l405hf",
-      "language": "cpp",
-      "accepted": 0,
-      "scoreable": 0,
-      "finalized": 1,
-      "planned": 1,
-      "unrun": 0,
-      "task_minutes": 50.46635019381841
-    }
-  ],
-  "coding_quality_summary": [
-    {
-      "model": "q122",
-      "language": "python",
-      "accepted": 1,
-      "quality_scoreable": 1
-    },
-    {
-      "model": "q122",
-      "language": "cpp",
-      "accepted": 1,
-      "quality_scoreable": 1
-    },
-    {
-      "model": "l405hf",
-      "language": "python",
-      "accepted": 0,
-      "quality_scoreable": 0
-    },
-    {
-      "model": "l405hf",
-      "language": "cpp",
-      "accepted": 0,
-      "quality_scoreable": 0
-    }
-  ],
-  "coding_quality_excluded_trials": [
-    "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
-    "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1"
-  ],
-  "diagnostic_only": true,
-  "eligibility": {
-    "baseline_qualified": true,
-    "variants": {
-      "l405hf": {
-        "complete": true,
-        "resource_limited": false,
-        "failure": null
-      },
-      "l405std": {
-        "complete": false,
-        "resource_limited": false,
-        "failure": "Bounded stage/job deadline exceeded: developer"
-      }
-    },
-    "selected": "l405hf",
-    "note": "Natural-language answer after arithmetic tool is separate from native guarded terminal-tool closure. No coding score for unqualified variants."
-  },
-  "interpretation": "Small end-to-end completion smoke under the actual frozen guarded workflow,not a broad coding-ability ranking. Controller timeouts and late prior-assignment cleanup limit code-quality interpretation; preserve separate artifact diagnostics and no cross-context pooling."
-}
+405B: SEPARATE8K COMPARISON AFTER THE TRANSPORT REPAIR
+One Python CSV task and one C++ buffer task per model.1024 output-token limit,one coding agent and one GPU slot. These are separate from16K/32K results.
 
-FRESH900s TRANSPORT-REPAIRED8K1024 COMPARISON
-{
-  "status": "in progress",
-  "root": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723",
-  "no_old_300s_scores_pooled": true
-}
+Model | Python accepted/valid attempts | C++ accepted/valid attempts | Unscored resource stops | Active task minutes
+Qwen3.5 122B Q4_K_M | 0/1 | 1/1 | 0 | 9.1
+Llama3.1 405B Instruct IQ1_S | 0/1 | 0/1 | 0 | 90.3
 
-RECOMMENDATION
-Keep the existing Qwen3.5 122B single-agent production profile. The larger-model evidence does not justify promoting a replacement. No default changes were made.
+Failed or interrupted900s-profile tasks:
+- q122 python: generated-test failure; private code diagnostic=True; saved tests=False; Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup.
+- l405hf python: code/contract failure; private code diagnostic=False; saved tests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
+- l405hf cpp: code/contract failure; private code diagnostic=False; saved tests=False; STAGE_FAILED: Fifteen-minute agent-turn deadline reached
 
-LIMITS
-Small two-task-type/seeds42/43 screen per language,not an all-domain ranking.
-Only the resource-interrupted q235 C++CSV43 cell may use a fresh same-contract recovery. Its original remains unscored and preserved. Ordinary code/test/workflow failures remain failures.
-16K matched comparison is separate from production32K and prior32K Q8 tests. 405B8K1024 smoke and template qualifications are separate again.
-Reference/known-answer native qualifications never count as coding successes. Failed-artifact read-only diagnosis never converts an agent run into completion.
-System and GPU GTT memory share RAM,so their measured peaks must not be added.
-Matched active-time rates exclude the unscored interrupted original. Raw actual time and interruptions remain in individual reports.
+A resource stop is not a coding failure. Partial code after a timeout cannot establish the quality of a finished implementation. One task per language is a smoke test,not a broad model ranking.
 
-DETAILED REPORTS
+WHAT THE RUNNER REPAIR CHANGED
+The private Pi client had a300-second HTTP/SDK deadline. An actual CLI control timed out at300.17s; the supported private900s setting accepted the same delayed response at310.17s. The real guarded405B workflow also delivered a response after542s. This is transport success,not a claim that a coding task passed.
+Only private per-agent httpIdleTimeoutMs changed. Model weights, sampling,context,output limit,task contracts,private acceptance and agent/controller/memory guards stayed fixed. Both models received the same repaired transport setting.
+The earlier300s405B cohort is retained as diagnostic evidence and excluded from coding-quality conclusions. Its C++ attempt also hit the16GiB reserve. It is never pooled with the fresh900s comparison.
+
+RESOURCE SAFETY AND LIMITS
+Both larger models actually ran with Radeon8060S GPU offload; all primary235B layers and405B layers were offloaded. GPU GTT and system RAM share physical memory; their peaks must not be added.
+The available-memory reserve remained16GiB. An earlier235B trial was interrupted when an unrelated production9B model loaded. Only that unscored cell received a fresh same-profile recovery; ordinary coding failures were not replaced. The original and recovery are both preserved.
+The405B profile used8K context and aggressive IQ1_S weight compression. It is a capacity/performance experiment,not an equivalent replacement for the existing32K production profile.
+Full code/test/workflow/resource diagnoses and all measured timings are in the detailed reports. No model answer was manually repaired.
+
+PRESERVATION AND ROLLBACK
+Downloaded publisher revisions and model part checksums are pinned. Full private source,configuration backups,state checkpoints,raw streams,final native histories and rollback instructions remain local. Scrubbed test exports are backed up through the existing GitHub repository; model weight blobs and private production configuration are excluded from public exports.
+Rollback instructions: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/ROLLBACK.txt
+Detailed combined JSON: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/OVERALL-RESULTS.json
+GitHub: https://github.com/ConnerWebb/openrig-model-bench
+
+DETAILED COHORT REPORTS
 /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/FINAL-RESULTS.txt
 /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817/FINAL-RESULTS.txt
 /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640/FINAL-RESULTS.txt
-
-Rollback: /home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/ROLLBACK.txt
+/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/FINAL-RESULTS.txt

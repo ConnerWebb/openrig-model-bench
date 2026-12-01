@@ -1,5 +1,5 @@
 {
-  "at": 1796107262.6097524,
+  "at": 1796113869.333752,
   "primary_matched_profile": {
     "context": 16384,
     "max_output": 4096,
@@ -30,6 +30,8 @@
       "missing_scoreable": 0,
       "minutes_for_scoreable_tasks": 60.1616949001948,
       "accepted_tasks_per_active_hour": 3.9892493121769226,
+      "terminal_private_code_checks_passed": 4,
+      "correct_terminal_code_but_tests_failed": 0,
       "categories": {
         "accepted": 4
       }
@@ -43,6 +45,8 @@
       "missing_scoreable": 0,
       "minutes_for_scoreable_tasks": 71.63943226734797,
       "accepted_tasks_per_active_hour": 2.5125827257852364,
+      "terminal_private_code_checks_passed": 4,
+      "correct_terminal_code_but_tests_failed": 1,
       "categories": {
         "accepted": 3,
         "generated-test failure": 1
@@ -57,6 +61,8 @@
       "missing_scoreable": 0,
       "minutes_for_scoreable_tasks": 144.5188780705134,
       "accepted_tasks_per_active_hour": 0.4151706739013356,
+      "terminal_private_code_checks_passed": 2,
+      "correct_terminal_code_but_tests_failed": 1,
       "categories": {
         "accepted": 1,
         "code/contract failure": 2,
@@ -72,6 +78,8 @@
       "missing_scoreable": 0,
       "minutes_for_scoreable_tasks": 102.53228851556779,
       "accepted_tasks_per_active_hour": 1.1703630313662612,
+      "terminal_private_code_checks_passed": 2,
+      "correct_terminal_code_but_tests_failed": 0,
       "categories": {
         "accepted": 2,
         "code/contract failure": 2
@@ -1229,6 +1237,44 @@
         }
       ],
       "note": "Journal layer-offload/device/KV records are actual runner evidence. Reference qualifications are not coding successes. GTT and system RAM share physical memory and must not be added. Global pressure can include unrelated workloads."
+    },
+    "openrig-405-timeout-20261201-002723": {
+      "at": 1796113827.8166997,
+      "source": "reporting/journal-inference.txt",
+      "source_sha256": "2e1dc9ca439a63f94878ba231e34bf33d07a10fe2ab196ec3258a34c8ed536e1",
+      "actual_gpu_evidence": [
+        "2026-12-01T00:37:40-06:00 fedora ollama[660231]: time=2026-12-01T00:37:40.257-06:00 level=INFO source=types.go:32 msg=\"inference compute\" id=0 filter_id=0 library=Vulkan compute=0.0 name=Vulkan0 description=\"Radeon 8060S Graphics (RADV STRIX_HALO)\" libdirs=ollama,vulkan driver=0.0 pci_id=0000:c2:00.0 type=iGPU total=\"96.5 GiB\" available=\"93.7 GiB\"",
+        "2026-12-01T00:37:45-06:00 fedora ollama[660231]: cmn  common_param:   - Vulkan0 : Radeon 8060S Graphics (RADV STRIX_HALO) (98816 MiB, 95909 MiB free)",
+        "2026-12-01T00:37:49-06:00 fedora ollama[660231]: load_tensors: offloaded 50/50 layers to GPU",
+        "2026-12-01T00:37:49-06:00 fedora ollama[660231]: load_tensors:      Vulkan0 model buffer size = 74960.61 MiB",
+        "2026-12-01T00:38:05-06:00 fedora ollama[660231]: llama_kv_cache:    Vulkan0 KV buffer size =   192.00 MiB",
+        "2026-12-01T00:38:05-06:00 fedora ollama[660231]: sched_reserve:    Vulkan0 compute buffer size =   128.02 MiB",
+        "2026-12-01T00:38:06-06:00 fedora ollama[660231]: reserve_compute_meta:    Vulkan0 compute buffer size =   248.10 MiB",
+        "2026-12-01T00:39:22-06:00 fedora ollama[660231]: cmn  common_param:   - Vulkan0 : Radeon 8060S Graphics (RADV STRIX_HALO) (98816 MiB, 95912 MiB free)",
+        "2026-12-01T00:39:26-06:00 fedora ollama[660231]: load_tensors: offloaded 127/127 layers to GPU",
+        "2026-12-01T00:39:26-06:00 fedora ollama[660231]: load_tensors:      Vulkan0 model buffer size = 80619.81 MiB",
+        "2026-12-01T00:39:45-06:00 fedora ollama[660231]: llama_kv_cache:    Vulkan0 KV buffer size =  4032.00 MiB",
+        "2026-12-01T00:39:45-06:00 fedora ollama[660231]: sched_reserve:    Vulkan0 compute buffer size =   448.01 MiB",
+        "2026-12-01T00:45:59-06:00 fedora ollama[660231]: cmn  common_param:   - Vulkan0 : Radeon 8060S Graphics (RADV STRIX_HALO) (98816 MiB, 95909 MiB free)",
+        "2026-12-01T00:46:03-06:00 fedora ollama[660231]: load_tensors: offloaded 50/50 layers to GPU",
+        "2026-12-01T00:46:03-06:00 fedora ollama[660231]: load_tensors:      Vulkan0 model buffer size = 74960.61 MiB",
+        "2026-12-01T00:46:20-06:00 fedora ollama[660231]: llama_kv_cache:    Vulkan0 KV buffer size =   192.00 MiB",
+        "2026-12-01T00:46:20-06:00 fedora ollama[660231]: sched_reserve:    Vulkan0 compute buffer size =   128.02 MiB",
+        "2026-12-01T00:46:20-06:00 fedora ollama[660231]: reserve_compute_meta:    Vulkan0 compute buffer size =   248.10 MiB",
+        "2026-12-01T00:55:06-06:00 fedora ollama[660231]: cmn  common_param:   - Vulkan0 : Radeon 8060S Graphics (RADV STRIX_HALO) (98816 MiB, 95908 MiB free)",
+        "2026-12-01T00:55:10-06:00 fedora ollama[660231]: load_tensors: offloaded 127/127 layers to GPU",
+        "2026-12-01T00:55:10-06:00 fedora ollama[660231]: load_tensors:      Vulkan0 model buffer size = 80619.81 MiB",
+        "2026-12-01T00:55:29-06:00 fedora ollama[660231]: llama_kv_cache:    Vulkan0 KV buffer size =  4032.00 MiB",
+        "2026-12-01T00:55:29-06:00 fedora ollama[660231]: sched_reserve:    Vulkan0 compute buffer size =   448.01 MiB",
+        "2026-12-01T01:44:15-06:00 fedora ollama[660231]: cmn  common_param:   - Vulkan0 : Radeon 8060S Graphics (RADV STRIX_HALO) (98816 MiB, 95966 MiB free)",
+        "2026-12-01T01:44:19-06:00 fedora ollama[660231]: load_tensors: offloaded 127/127 layers to GPU",
+        "2026-12-01T01:44:19-06:00 fedora ollama[660231]: load_tensors:      Vulkan0 model buffer size = 80619.81 MiB",
+        "2026-12-01T01:44:37-06:00 fedora ollama[660231]: llama_kv_cache:    Vulkan0 KV buffer size =  4032.00 MiB",
+        "2026-12-01T01:44:37-06:00 fedora ollama[660231]: sched_reserve:    Vulkan0 compute buffer size =   448.01 MiB"
+      ],
+      "input_truncation_warnings": [],
+      "resource_guard_events": [],
+      "note": "Journal layer-offload/device/KV records are actual runner evidence. Reference qualifications are not coding successes. GTT and system RAM share physical memory and must not be added. Global pressure can include unrelated workloads."
     }
   },
   "workflow_audits": {
@@ -1259,7 +1305,9 @@
           "public_test_receipts": 2,
           "saved_native_final_files": [
             "runs/matched-q122-cpp-buffer-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-cpp-buffer-s43-h5.5-large16k-v1",
@@ -1295,7 +1343,9 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/matched-q122-cpp-buffer-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-cpp-csv-s42-h5.5-large16k-v1",
@@ -1353,7 +1403,9 @@
           "public_test_receipts": 3,
           "saved_native_final_files": [
             "runs/matched-q122-cpp-csv-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-cpp-csv-s43-h5.5-large16k-v1",
@@ -1386,7 +1438,9 @@
           "public_test_receipts": 7,
           "saved_native_final_files": [
             "runs/matched-q122-cpp-csv-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-py-csv-s42-h5.5-large16k-v1",
@@ -1413,7 +1467,9 @@
           "public_test_receipts": 2,
           "saved_native_final_files": [
             "runs/matched-q122-py-csv-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-py-csv-s43-h5.5-large16k-v1",
@@ -1439,7 +1495,9 @@
           "public_test_receipts": 4,
           "saved_native_final_files": [
             "runs/matched-q122-py-csv-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-py-queue-s42-h5.5-large16k-v1",
@@ -1471,7 +1529,9 @@
           "public_test_receipts": 3,
           "saved_native_final_files": [
             "runs/matched-q122-py-queue-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-py-queue-s43-h5.5-large16k-v1",
@@ -1508,7 +1568,9 @@
           "public_test_receipts": 8,
           "saved_native_final_files": [
             "runs/matched-q122-py-queue-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-cpp-buffer-s42-h5.5-large16k-v1",
@@ -1544,7 +1606,9 @@
           "public_test_receipts": 3,
           "saved_native_final_files": [
             "runs/matched-q235-cpp-buffer-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-cpp-buffer-s43-h5.5-large16k-v1",
@@ -1579,7 +1643,9 @@
           "public_test_receipts": 3,
           "saved_native_final_files": [
             "runs/matched-q235-cpp-buffer-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-cpp-csv-s42-h5.5-large16k-v1",
@@ -1618,7 +1684,9 @@
           "public_test_receipts": 5,
           "saved_native_final_files": [
             "runs/matched-q235-cpp-csv-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-cpp-csv-s43-h5.5-large16k-v1",
@@ -1650,7 +1718,9 @@
           "public_test_receipts": 5,
           "saved_native_final_files": [
             "runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-py-csv-s42-h5.5-large16k-v1",
@@ -1676,7 +1746,9 @@
           "public_test_receipts": 2,
           "saved_native_final_files": [
             "runs/matched-q235-py-csv-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-py-csv-s43-h5.5-large16k-v1",
@@ -1716,7 +1788,9 @@
           "public_test_receipts": 6,
           "saved_native_final_files": [
             "runs/matched-q235-py-csv-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-py-queue-s42-h5.5-large16k-v1",
@@ -1756,7 +1830,9 @@
           "public_test_receipts": 13,
           "saved_native_final_files": [
             "runs/matched-q235-py-queue-s42-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q235-py-queue-s43-h5.5-large16k-v1",
@@ -1821,7 +1897,9 @@
           "public_test_receipts": 9,
           "saved_native_final_files": [
             "runs/matched-q235-py-queue-s43-h5.5-large16k-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "qualification-q122-16k-cpp-buffer",
@@ -1854,7 +1932,9 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/qualification-q122-16k-cpp-buffer/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
         },
         {
           "id": "qualification-q235-16k-cpp-buffer",
@@ -1879,10 +1959,13 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/qualification-q235-16k-cpp-buffer/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
         }
       ],
-      "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+      "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores.",
+      "transport_review_applied": true
     },
     "openrig-large-recovery-20261130-203817": {
       "at": 1796105827.980669,
@@ -1925,7 +2008,9 @@
           "public_test_receipts": 0,
           "saved_native_final_files": [
             "runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "qualification-q235-16k-reference",
@@ -1950,10 +2035,13 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/qualification-q235-16k-reference/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
         }
       ],
-      "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+      "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores.",
+      "transport_review_applied": true
     },
     "openrig-405-template-20261130-211640": {
       "at": 1796105830.1519206,
@@ -2064,7 +2152,9 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": true
         },
         {
           "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
@@ -2072,7 +2162,7 @@
           "language": "python",
           "resource_limited": false,
           "phase": "matched-screen",
-          "counts_toward_coding_score": true,
+          "counts_toward_coding_score": false,
           "tool_counts": {
             "status": 4,
             "get_task": 4,
@@ -2191,7 +2281,9 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/matched-l405hf-py-csv-s42-h5.5-large8k1024-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": true
         },
         {
           "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1",
@@ -2226,7 +2318,9 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
@@ -2251,7 +2345,9 @@
           "public_test_receipts": 2,
           "saved_native_final_files": [
             "runs/matched-q122-py-csv-s42-h5.5-large8k1024-v1/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
         },
         {
           "id": "qualification-l405hf-8k-reference",
@@ -2274,7 +2370,9 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/qualification-l405hf-8k-reference/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
         },
         {
           "id": "qualification-l405std-8k-reference",
@@ -2327,7 +2425,9 @@
           "public_test_receipts": 0,
           "saved_native_final_files": [
             "runs/qualification-l405std-8k-reference/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
         },
         {
           "id": "qualification-q122-8k-reference",
@@ -2360,22 +2460,365 @@
           "public_test_receipts": 1,
           "saved_native_final_files": [
             "runs/qualification-q122-8k-reference/native-final.json"
-          ]
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
         }
       ],
-      "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+      "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores.",
+      "transport_review_applied": true
+    },
+    "openrig-405-timeout-20261201-002723": {
+      "at": 1796113827.792611,
+      "trials": [
+        {
+          "id": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
+          "model": "l405hf",
+          "language": "cpp",
+          "resource_limited": false,
+          "interrupted": false,
+          "phase": "matched-screen",
+          "counts_toward_coding_score": true,
+          "tool_counts": {
+            "status": 4,
+            "claim_task": 3,
+            "read": 5,
+            "write": 3,
+            "run_tests": 2,
+            "finish_stage": 1,
+            "halt": 3,
+            "get_task": 1
+          },
+          "rejected_operations": [
+            {
+              "at": 1796111332.6969624,
+              "role": "developer",
+              "op": "read",
+              "ok": false,
+              "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runs/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/seats/developer/project/PUBLIC_DRIVER.py'",
+              "origin": "broker call; consult raw request for attribution"
+            },
+            {
+              "at": 1796111820.7202322,
+              "role": "developer",
+              "op": "finish_stage",
+              "ok": false,
+              "error": "Fresh passing fixed public checks required for this exact artifact and assignment",
+              "origin": "broker call; consult raw request for attribution"
+            }
+          ],
+          "rejected_controller_operations": [],
+          "guarded_stage_failures": [
+            {
+              "at": 1796111957.253695,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            },
+            {
+              "at": 1796112859.6738975,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            },
+            {
+              "at": 1796113762.0664964,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            }
+          ],
+          "public_test_receipts": 2,
+          "saved_native_final_files": [
+            "runs/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/native-final.json"
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
+        },
+        {
+          "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2",
+          "model": "l405hf",
+          "language": "python",
+          "resource_limited": false,
+          "interrupted": false,
+          "phase": "matched-screen",
+          "counts_toward_coding_score": true,
+          "tool_counts": {
+            "status": 4,
+            "get_task": 1,
+            "claim_task": 1,
+            "read": 7,
+            "run": 1,
+            "run_tests": 3,
+            "halt": 3,
+            "write": 3
+          },
+          "rejected_operations": [],
+          "rejected_controller_operations": [],
+          "guarded_stage_failures": [
+            {
+              "at": 1796109008.2440972,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            },
+            {
+              "at": 1796109910.6962798,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            },
+            {
+              "at": 1796110813.223917,
+              "reason": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+            }
+          ],
+          "public_test_receipts": 3,
+          "saved_native_final_files": [
+            "runs/matched-l405hf-py-csv-s42-h5.5-large8k1024-t900-v2/native-final.json"
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
+        },
+        {
+          "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
+          "model": "q122",
+          "language": "cpp",
+          "resource_limited": false,
+          "interrupted": false,
+          "phase": "matched-screen",
+          "counts_toward_coding_score": true,
+          "tool_counts": {
+            "status": 2,
+            "get_task": 1,
+            "claim_task": 1,
+            "read": 15,
+            "ls": 4,
+            "write": 4,
+            "run": 3,
+            "run_tests": 2,
+            "finish_stage": 1
+          },
+          "rejected_operations": [
+            {
+              "at": 1796107956.428965,
+              "role": "developer",
+              "op": "run",
+              "ok": false,
+              "error": "Artifact too large",
+              "origin": "broker call; consult raw request for attribution"
+            },
+            {
+              "at": 1796107957.9851527,
+              "role": "developer",
+              "op": "read",
+              "ok": false,
+              "error": "[Errno 2] No such file or directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2/seats/developer/project/driver.cpp'",
+              "origin": "broker call; consult raw request for attribution"
+            }
+          ],
+          "rejected_controller_operations": [],
+          "guarded_stage_failures": [],
+          "public_test_receipts": 2,
+          "saved_native_final_files": [
+            "runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-t900-v2/native-final.json"
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
+        },
+        {
+          "id": "matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2",
+          "model": "q122",
+          "language": "python",
+          "resource_limited": false,
+          "interrupted": false,
+          "phase": "matched-screen",
+          "counts_toward_coding_score": true,
+          "tool_counts": {
+            "status": 4,
+            "get_task": 1,
+            "claim_task": 1,
+            "read": 3,
+            "ls": 2,
+            "write": 2,
+            "run_tests": 1,
+            "turn_settled": 3
+          },
+          "rejected_operations": [],
+          "rejected_controller_operations": [],
+          "guarded_stage_failures": [
+            {
+              "at": 1796107701.3702297,
+              "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+            },
+            {
+              "at": 1796107749.461308,
+              "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+            },
+            {
+              "at": 1796107799.5526958,
+              "reason": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+            }
+          ],
+          "public_test_receipts": 1,
+          "saved_native_final_files": [
+            "runs/matched-q122-py-csv-s42-h5.5-large8k1024-t900-v2/native-final.json"
+          ],
+          "end_to_end_profile_eligible": true,
+          "harness_limited": false
+        },
+        {
+          "id": "qualification-l405hf-8k-t900-reference",
+          "model": "l405hf",
+          "language": "cpp",
+          "resource_limited": false,
+          "interrupted": false,
+          "phase": "qualification",
+          "counts_toward_coding_score": false,
+          "tool_counts": {
+            "status": 2,
+            "get_task": 1,
+            "claim_task": 1,
+            "read": 3,
+            "run_tests": 1,
+            "finish_stage": 1
+          },
+          "rejected_operations": [],
+          "rejected_controller_operations": [],
+          "guarded_stage_failures": [],
+          "public_test_receipts": 1,
+          "saved_native_final_files": [
+            "runs/qualification-l405hf-8k-t900-reference/native-final.json"
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
+        },
+        {
+          "id": "qualification-q122-8k-t900-reference",
+          "model": "q122",
+          "language": "cpp",
+          "resource_limited": false,
+          "interrupted": false,
+          "phase": "qualification",
+          "counts_toward_coding_score": false,
+          "tool_counts": {
+            "status": 2,
+            "get_task": 1,
+            "claim_task": 1,
+            "read": 10,
+            "ls": 2,
+            "run_tests": 1,
+            "finish_stage": 1
+          },
+          "rejected_operations": [
+            {
+              "at": 1796107120.6397998,
+              "role": "developer",
+              "op": "read",
+              "ok": false,
+              "error": "[Errno 21] Is a directory: '/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723/runs/qualification-q122-8k-t900-reference/seats/developer/project/public-inputs'",
+              "origin": "broker call; consult raw request for attribution"
+            }
+          ],
+          "rejected_controller_operations": [],
+          "guarded_stage_failures": [],
+          "public_test_receipts": 1,
+          "saved_native_final_files": [
+            "runs/qualification-q122-8k-t900-reference/native-final.json"
+          ],
+          "end_to_end_profile_eligible": false,
+          "harness_limited": false
+        }
+      ],
+      "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores.",
+      "transport_review_applied": true
     }
   },
   "llama405_transport_repaired_comparison": {
-    "status": "in progress",
+    "status": "completed",
     "root": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723",
+    "revision": "h5.5-large8k1024-t900-v2",
+    "http_idle_timeout_ms": 900000,
+    "context": 8192,
+    "output_limit": 1024,
+    "summary": [
+      {
+        "model": "q122",
+        "language": "python",
+        "accepted": 0,
+        "scoreable": 1,
+        "finalized": 1,
+        "planned": 1,
+        "unrun": 0,
+        "task_minutes": 4.023749057451884
+      },
+      {
+        "model": "q122",
+        "language": "cpp",
+        "accepted": 1,
+        "scoreable": 1,
+        "finalized": 1,
+        "planned": 1,
+        "unrun": 0,
+        "task_minutes": 5.081840892632802
+      },
+      {
+        "model": "l405hf",
+        "language": "python",
+        "accepted": 0,
+        "scoreable": 1,
+        "finalized": 1,
+        "planned": 1,
+        "unrun": 0,
+        "task_minutes": 45.136734970410664
+      },
+      {
+        "model": "l405hf",
+        "language": "cpp",
+        "accepted": 0,
+        "scoreable": 1,
+        "finalized": 1,
+        "planned": 1,
+        "unrun": 0,
+        "task_minutes": 45.135683731238046
+      }
+    ],
+    "coding_quality_summary": [
+      {
+        "model": "q122",
+        "language": "python",
+        "accepted": 0,
+        "quality_scoreable": 1
+      },
+      {
+        "model": "q122",
+        "language": "cpp",
+        "accepted": 1,
+        "quality_scoreable": 1
+      },
+      {
+        "model": "l405hf",
+        "language": "python",
+        "accepted": 0,
+        "quality_scoreable": 1
+      },
+      {
+        "model": "l405hf",
+        "language": "cpp",
+        "accepted": 0,
+        "quality_scoreable": 1
+      }
+    ],
+    "eligibility": {
+      "baseline_qualified": true,
+      "variants": {
+        "l405hf": {
+          "complete": true,
+          "resource_limited": false,
+          "failure": null
+        }
+      },
+      "selected": "l405hf",
+      "note": "Fresh900s nativeknown-reference controls; originalHFtemplate only. Template/math controls reusedhistorical andunscored."
+    },
     "no_old_300s_scores_pooled": true
   },
   "production_unchanged": true,
   "cohorts": [
     "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905",
     "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-recovery-20261130-203817",
-    "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640"
+    "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640",
+    "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-timeout-20261201-002723"
   ],
   "recommendation": "Keep the existing Qwen3.5 122B single-agent production profile. The larger-model evidence does not justify promoting a replacement. No default changes were made.",
   "limits": [
