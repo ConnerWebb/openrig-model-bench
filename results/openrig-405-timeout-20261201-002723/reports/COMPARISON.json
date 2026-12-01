@@ -1,5 +1,5 @@
 {
-  "at": 1796110833.3083396,
+  "at": 1796113774.3587215,
   "context": 8192,
   "output_limit": 1024,
   "trials": [
@@ -132,8 +132,54 @@
       "response_limit": 1024,
       "template_variant": "l405hf",
       "http_idle_timeout_ms": 900000
+    },
+    {
+      "id": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
+      "task": "cpp-buffer",
+      "language": "cpp",
+      "models": {
+        "developer": "l405hf"
+      },
+      "seed": 42,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-large8k1024-t900-v2",
+      "started": 1796111053.9257207,
+      "complete": false,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261201002723-bf809334ade7",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796111054.810282,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796111957.2539392,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        },
+        {
+          "attempt": 3,
+          "started": 1796112859.6740055,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "attempts": 3,
+      "failure": "Repair budget exhausted",
+      "last_stage_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached",
+      "finished": 1796113762.0667446,
+      "seconds": 2708.141023874283,
+      "resource_limited": false,
+      "inference_context": 8192,
+      "response_limit": 1024,
+      "template_variant": "l405hf",
+      "http_idle_timeout_ms": 900000
     }
   ],
-  "complete": false,
+  "complete": true,
   "notes": "Separate4-cell maximum smoke. Original16K and32K results not pooled; all native references unscored."
 }

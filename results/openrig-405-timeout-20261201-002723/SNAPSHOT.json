@@ -1,9 +1,17 @@
 {
-  "as_of_utc": "2026-12-01T08:23:12.865701+00:00",
+  "as_of_utc": "2026-12-01T08:30:15.477476+00:00",
   "campaign": "openrig-405-timeout-20261201-002723",
-  "completed_case_records": 5,
+  "completed_case_records": 6,
   "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
   "counts": [
+    {
+      "count": 1,
+      "interrupted": false,
+      "language": "cpp",
+      "passed": false,
+      "phase": "matched-screen",
+      "revision": "h5.5-large8k1024-t900-v2"
+    },
     {
       "count": 2,
       "interrupted": false,
@@ -38,16 +46,13 @@
     "external compiler caches"
   ],
   "export_errors": [],
-  "finished_transport_streams": 89,
-  "in_progress_not_scored": [
-    "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2"
-  ],
+  "finished_transport_streams": 92,
+  "in_progress_not_scored": [],
   "raw_record_counts_are_not_quality_scores": true,
   "resource_limited_records": 0,
   "status": {
-    "at": 1796111053.925385,
-    "current": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2",
-    "phase": "coding-trial",
+    "at": 1796113762.7463036,
+    "phase": "completed",
     "pid": 659827
   }
 }

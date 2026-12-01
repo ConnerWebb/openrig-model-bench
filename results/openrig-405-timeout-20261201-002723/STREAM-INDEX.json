@@ -1806,6 +1806,56 @@
       }
     },
     {
+      "at": 1796113457.9941497,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 19161,
+        "applied": true,
+        "before_bytes": 49177,
+        "dropped_messages": 28,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 202.33309020497836,
+      "first_content_seconds": 202.33309020497836,
+      "first_delivered_seconds": 202.3330943530891,
+      "id": "c8e8346ae5e6474cb271ff2ee2faeb08",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/developer",
+      "seconds": 202.3332850919105,
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 5078,
+        "prompt_tokens_details": {
+          "cached_tokens": 1943
+        },
+        "total_tokens": 5091
+      }
+    },
+    {
+      "at": 1796113660.5539172,
+      "complete": false,
+      "context_policy": {
+        "after_bytes": 19809,
+        "applied": true,
+        "before_bytes": 52564,
+        "dropped_messages": 30,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "error": "Remote end closed connection without response",
+      "first_any_seconds": null,
+      "first_content_seconds": null,
+      "first_delivered_seconds": null,
+      "id": "ca174848f8a748c38e524d11ef475958",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/developer",
+      "seconds": 102.47437980491668,
+      "usage": null
+    },
+    {
       "at": 1796107596.7997901,
       "complete": true,
       "context_policy": {
@@ -2058,6 +2108,34 @@
           "cached_tokens": 0
         },
         "total_tokens": 6120
+      }
+    },
+    {
+      "at": 1796113237.8024428,
+      "complete": true,
+      "context_policy": {
+        "after_bytes": 19728,
+        "applied": true,
+        "before_bytes": 40845,
+        "dropped_messages": 19,
+        "maximum_bytes": 20000,
+        "shortened_history_fields": 0
+      },
+      "first_any_seconds": 219.6843237541616,
+      "first_content_seconds": 219.6843237541616,
+      "first_delivered_seconds": 219.68432821216993,
+      "id": "e8766c58db1f473483f744891b14c93f",
+      "model": "campaign-l405hf-s42-c8192",
+      "normalized_tool_call": false,
+      "prefix": "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-t900-v2/developer",
+      "seconds": 219.68451980198734,
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 5284,
+        "prompt_tokens_details": {
+          "cached_tokens": 1943
+        },
+        "total_tokens": 5297
       }
     },
     {
