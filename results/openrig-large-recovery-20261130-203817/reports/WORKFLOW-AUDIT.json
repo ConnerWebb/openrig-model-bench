@@ -39,7 +39,9 @@
       "public_test_receipts": 0,
       "saved_native_final_files": [
         "runs/matched-q235-cpp-csv-s43-h5.5-large16k-v1-recovery1/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": false
     },
     {
       "id": "qualification-q235-16k-reference",
@@ -64,8 +66,11 @@
       "public_test_receipts": 1,
       "saved_native_final_files": [
         "runs/qualification-q235-16k-reference/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": false,
+      "harness_limited": false
     }
   ],
-  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores.",
+  "transport_review_applied": true
 }
