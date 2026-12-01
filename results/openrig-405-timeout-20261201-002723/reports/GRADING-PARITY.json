@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "parent": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640",
+  "normalized_equal_files": {
+    "catalog.py": "6ac6c2431e92c249cb44134a0b53eb4779dc9638a0d24d657792a4510dda8ae7",
+    "cases.py": "7aa70d2cd32258c233cd07644ed1faa91a20f1e8b594950d8c076cb680e3d106",
+    "worker.py": "bbaf84e4d12fe687ec2be0a21519524e2a953011a79b3a72b6904ba5d39129d6",
+    "orchestrator.py": "8f50f832785d19aa80bcec9c273a19e883682f14fdf48711bf033e51684b8985",
+    "extension.ts": "1d32897e6e9c1bc73f03eb7aa6029cca042e9e04c35af6f09c7721228aad471b",
+    "proxy.py": "fa55051f5e376ca3289d28a157a6969849f72836d8d2d4a834cc3e329d79a1cf",
+    "transport_policy.py": "c443890b4d9d942d446c114107c7a760c71f082f4dd425a1df4b74e9b6ce4573",
+    "thermal_policy.py": "0b5c58a3b22f2004e2d9eeeaee5f30351f5ce090f0e9486459a37720db6d6c84"
+  },
+  "common_equal_except_revision_and_paths": true,
+  "only_behavior_change": "Supported private Pi httpIdleTimeoutMs900000 instead of default300000. All model/task/acceptance/output/context/sampling/guards unchanged. Both baseline and405 get same fix; fresh cohort,no score pooling."
+}

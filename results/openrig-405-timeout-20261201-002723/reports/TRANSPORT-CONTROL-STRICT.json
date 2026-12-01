@@ -1,0 +1,46 @@
+{
+  "at": 1796106923.6435785,
+  "passed": true,
+  "controls": {
+    "quick": {
+      "assistant_messages": [
+        {
+          "stopReason": "stop",
+          "errorMessage": null,
+          "text": "ready"
+        }
+      ],
+      "ready_completion_verified": true,
+      "timeout_verified": false,
+      "elapsed_seconds": 0.2724425792694092,
+      "stdout_sha256": "970db2508e72102a49e568b0a237a1ca7208fc0b3cb308d48c10b0a5f6947bb3"
+    },
+    "default": {
+      "assistant_messages": [
+        {
+          "stopReason": "error",
+          "errorMessage": "Request timed out.",
+          "text": ""
+        }
+      ],
+      "ready_completion_verified": false,
+      "timeout_verified": true,
+      "elapsed_seconds": 300.1674761772156,
+      "stdout_sha256": "ae60140e7f6063f2db5135947ad7f05619920149a7250d1edb1adc57308758c8"
+    },
+    "fixed": {
+      "assistant_messages": [
+        {
+          "stopReason": "stop",
+          "errorMessage": null,
+          "text": "ready"
+        }
+      ],
+      "ready_completion_verified": true,
+      "timeout_verified": false,
+      "elapsed_seconds": 310.16558718681335,
+      "stdout_sha256": "51eac27207d7a854883cb54c8abc14e2e172be53be5b47f0a82bb8a9e0d51f79"
+    }
+  },
+  "meaning": "Verified actual assistant completions,not occurrence of ready in echoed userprompt. Default300s requestfailed; fixed900s requestacceptedafter310s."
+}

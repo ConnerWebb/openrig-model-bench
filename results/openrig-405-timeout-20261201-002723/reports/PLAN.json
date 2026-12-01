@@ -1,0 +1,25 @@
+{
+  "parent": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-405-template-20261130-211640",
+  "primary": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905",
+  "models": [
+    "q122",
+    "l405hf"
+  ],
+  "tasks": [
+    "py-csv",
+    "cpp-buffer"
+  ],
+  "seeds": [
+    42
+  ],
+  "context": 8192,
+  "output_limit": 1024,
+  "context_view_bytes": 20000,
+  "revision": "h5.5-large8k1024-t900-v2",
+  "http_idle_timeout_ms": 900000,
+  "reason": "Old nativePi sessions contain Requesttimedout exactly300s after requeststart; validLlama toolresponse arrived304.86/347.43s afterstart. Pi settings schema/http-dispatcher/SDK confirm default300000 used forHTTP andprovider timeout. Supported per-agent private900000 setting fixes transport only; no grading/budget weakening.",
+  "guards": "Same nominal15minute extension timer,20minute controllerstage fallback,60minuteCase,3attempts,120calls,3invalid ops,6unchanged-command stall,16GiB/20s reserve,100GiB inferencecgroup/noSwap; oneGPUslot/resident,FP16KV,2GiB savedpromptcache.",
+  "scope": "Four fresh matched8K1024 cells; old300s cohort preserved separately. If safety guard trips,interrupted cells unscored; do not force unsafe retries.",
+  "production_changes": false,
+  "templates": "OriginalHF405template qualified actualnativeworkflow; standardtemplateunqualified inoldcohort. No template change here."
+}

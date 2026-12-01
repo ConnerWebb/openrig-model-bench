@@ -1,0 +1,76 @@
+{
+  "models": [
+    {
+      "key": "q235",
+      "repo": "bartowski/Qwen_Qwen3-235B-A22B-Instruct-2507-GGUF",
+      "commit": "88c7cb3896a641944f1210980b3c3e7d4e4aaef6",
+      "files": [
+        {
+          "rfilename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00001-of-00003.gguf",
+          "blobId": "f5b9a507150d64f20f1d7de9629362ff5b73ba44",
+          "size": 40000706144,
+          "lfs": {
+            "sha256": "c61b02479a277e2dd1f61c92ea307da7e609e355cd3a651bd422d7ff522db106",
+            "size": 40000706144,
+            "pointerSize": 136
+          }
+        },
+        {
+          "rfilename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00002-of-00003.gguf",
+          "blobId": "f97c95e908545e13804a64a6c682e9742d5f9b6d",
+          "size": 39982219328,
+          "lfs": {
+            "sha256": "b5376f04aee4d2a88669f31dd65220dab36e6be8afcbfc1003289cf7e565b86c",
+            "size": 39982219328,
+            "pointerSize": 136
+          }
+        },
+        {
+          "rfilename": "Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K/Qwen_Qwen3-235B-A22B-Instruct-2507-Q2_K-00003-of-00003.gguf",
+          "blobId": "3b9a30ef0bec92d8a93c735656190e913edc341f",
+          "size": 2740146848,
+          "lfs": {
+            "sha256": "5f15ef47b0349460075628eb1d3a5c5918aa773ee772ecf57193a1be5fd24d12",
+            "size": 2740146848,
+            "pointerSize": 135
+          }
+        }
+      ],
+      "format": "gguf-shards",
+      "bytes": 82723072320
+    },
+    {
+      "key": "llama405",
+      "repo": "mradermacher/Meta-Llama-3.1-405B-Instruct-i1-GGUF",
+      "commit": "c5f30013aa07017d0927012fbfb8d0a8c78823ae",
+      "files": [
+        {
+          "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part1of2",
+          "blobId": "0a49d06aece4b699a9006961d8db4a3428d27f99",
+          "size": 42949672960,
+          "lfs": {
+            "sha256": "7e760167accd177a871dda003b06122701aa11ff452ed5d31b1a1b44acf5f7e3",
+            "size": 42949672960,
+            "pointerSize": 136
+          }
+        },
+        {
+          "rfilename": "Meta-Llama-3.1-405B-Instruct.i1-IQ1_S.gguf.part2of2",
+          "blobId": "060dba282eb27415e05da7473f03e5842da2b878",
+          "size": 42283724480,
+          "lfs": {
+            "sha256": "2fbf1cbc16bce5952b32f1f70a75134f9c5d8374bfb81b90581fbedc08fe6d7a",
+            "size": 42283724480,
+            "pointerSize": 136
+          }
+        }
+      ],
+      "format": "binary-concatenation-parts",
+      "bytes": 85233397440
+    }
+  ],
+  "weights_bytes": 167956469760,
+  "disk_reserve_gib": 40,
+  "public_model_urls_only": true,
+  "production_changes": false
+}

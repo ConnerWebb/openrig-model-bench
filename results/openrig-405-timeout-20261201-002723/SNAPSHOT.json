@@ -1,0 +1,30 @@
+{
+  "as_of_utc": "2026-12-01T06:37:52.005762+00:00",
+  "campaign": "openrig-405-timeout-20261201-002723",
+  "completed_case_records": 0,
+  "consistency": "Completed result records older than30 seconds and finished transport streams. Append-only telemetry ends at full newline boundaries. Live work is not stopped, locked, or rewritten.",
+  "counts": [],
+  "do_not_pool_other_cohorts": true,
+  "exclusions": [
+    "model weights",
+    "credentials and agent auth/settings",
+    "production configuration/state",
+    "native SQLite checkpoints",
+    "external compiler caches"
+  ],
+  "export_errors": [],
+  "finished_transport_streams": 0,
+  "in_progress_not_scored": [
+    "qualification-q122-8k-t900-reference"
+  ],
+  "raw_record_counts_are_not_quality_scores": true,
+  "resource_limited_records": 0,
+  "status": {
+    "at": 1796107063.6511133,
+    "context": 8192,
+    "http_idle_timeout_ms": 900000,
+    "model": "q122",
+    "phase": "native-qualification",
+    "pid": 659827
+  }
+}

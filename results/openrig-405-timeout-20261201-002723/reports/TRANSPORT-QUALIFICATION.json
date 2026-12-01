@@ -1,0 +1,136 @@
+{
+  "at": 1796106853.372384,
+  "passed": true,
+  "quick": {
+    "label": "quick",
+    "fixed": true,
+    "elapsed_seconds": 0.2724425792694092,
+    "exit": 0,
+    "ready_seen": true,
+    "request_timeout_seen": false,
+    "settings": {
+      "retry": {
+        "enabled": false,
+        "maxRetries": 0,
+        "provider": {
+          "maxRetries": 0
+        }
+      },
+      "httpIdleTimeoutMs": 900000
+    },
+    "argv": [
+      "/home/cow/.local/opt/framework-ai/openrig-fleet/node-v22.23.4-linux-x64/bin/node",
+      "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/bundle/cli.js",
+      "--offline",
+      "--no-tools",
+      "--no-extensions",
+      "--no-mcp",
+      "--no-skills",
+      "--no-prompt-templates",
+      "--no-context-files",
+      "--mode",
+      "json",
+      "--print",
+      "--model",
+      "ollama/transport-fixture",
+      "--thinking",
+      "off",
+      "Say only ready."
+    ]
+  },
+  "default_300s": {
+    "label": "default",
+    "fixed": false,
+    "elapsed_seconds": 300.1674761772156,
+    "exit": 0,
+    "ready_seen": true,
+    "request_timeout_seen": true,
+    "settings": {
+      "retry": {
+        "enabled": false,
+        "maxRetries": 0,
+        "provider": {
+          "maxRetries": 0
+        }
+      }
+    },
+    "argv": [
+      "/home/cow/.local/opt/framework-ai/openrig-fleet/node-v22.23.4-linux-x64/bin/node",
+      "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/bundle/cli.js",
+      "--offline",
+      "--no-tools",
+      "--no-extensions",
+      "--no-mcp",
+      "--no-skills",
+      "--no-prompt-templates",
+      "--no-context-files",
+      "--mode",
+      "json",
+      "--print",
+      "--model",
+      "ollama/transport-fixture",
+      "--thinking",
+      "off",
+      "Say only ready."
+    ]
+  },
+  "fixed_900s": {
+    "label": "fixed",
+    "fixed": true,
+    "elapsed_seconds": 310.16558718681335,
+    "exit": 0,
+    "ready_seen": true,
+    "request_timeout_seen": false,
+    "settings": {
+      "retry": {
+        "enabled": false,
+        "maxRetries": 0,
+        "provider": {
+          "maxRetries": 0
+        }
+      },
+      "httpIdleTimeoutMs": 900000
+    },
+    "argv": [
+      "/home/cow/.local/opt/framework-ai/openrig-fleet/node-v22.23.4-linux-x64/bin/node",
+      "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/bundle/cli.js",
+      "--offline",
+      "--no-tools",
+      "--no-extensions",
+      "--no-mcp",
+      "--no-skills",
+      "--no-prompt-templates",
+      "--no-context-files",
+      "--mode",
+      "json",
+      "--print",
+      "--model",
+      "ollama/transport-fixture",
+      "--thinking",
+      "off",
+      "Say only ready."
+    ]
+  },
+  "server_record_count": 3,
+  "runtime_sources": [
+    {
+      "source": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/core/http-dispatcher.js",
+      "sha256": "f9aa2c81b0a5958ffba6368506f24c9b202904c234ada19494cdc9c4a1d0e97b"
+    },
+    {
+      "source": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/core/settings-manager.js",
+      "sha256": "66edb495ff9767e7f2ce0d2f4e2d102532e4b396ad7bc7c3c648c7c12c0fe71d"
+    },
+    {
+      "source": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/core/sdk.js",
+      "sha256": "c43e4e1d49ac3ec4b9f48465bf2081bc5980b55f23d44040d02e9046dea45725"
+    },
+    {
+      "source": "/home/cow/.local/opt/framework-ai/openrig-fleet/npm/node_modules/@earendil-works/pi-coding-agent/dist/core/settings-schema.js",
+      "sha256": "d6cd7270a3421b5ab435eae10f9d08ef0c6995ee63f64e300b52ad94de9dab22"
+    }
+  ],
+  "meaning": "Actual pinnedCLI request without early responseheaders timesoutat300s bydefault; sameCLI withprivate supportedhttpIdleTimeoutMs900000 accepts delayed310s SSEresponse. Probe-onlyretrydisabled equally forboth toavoid extraretries. Realcodingretrybehavior unchanged. No GPU,taskanswer orproductionsettings used.",
+  "ready_seen_is_legacy_echo_indicator": true,
+  "authoritative_completion_verification": "TRANSPORT-CONTROL-STRICT.json"
+}

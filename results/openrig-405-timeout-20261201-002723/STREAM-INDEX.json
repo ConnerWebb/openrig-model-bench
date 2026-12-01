@@ -1,0 +1,5 @@
+{
+  "note": "Each UUID identifies original request.json, raw response.jsonl and metrics.json within one immutable bundle. Revised transports also preserve upstream-request.json, delivered-response.jsonl and upstream-error.txt when applicable.",
+  "raw_bundles": "artifacts/transport/",
+  "streams": []
+}
