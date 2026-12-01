@@ -1,12 +1,12 @@
 {
-  "at": 1796088745.0702703,
+  "at": 1796091165.9618347,
   "context": 16384,
   "complete": false,
   "scores": {
     "q122": {
       "python": {
-        "accepted": 3,
-        "finalized": 3,
+        "accepted": 4,
+        "finalized": 4,
         "resource_interrupted": 0,
         "planned": 4
       },
@@ -581,6 +581,52 @@
       "review_approved": null,
       "finished": 1796088731.3193374,
       "seconds": 280.9900755882263,
+      "resource_limited": false,
+      "inference_context": 16384,
+      "response_limit": 4096
+    },
+    {
+      "id": "matched-q122-py-queue-s43-h5.5-large16k-v1",
+      "task": "py-queue",
+      "language": "python",
+      "models": {
+        "developer": "q122"
+      },
+      "seed": 43,
+      "variant": 0,
+      "topology": 1,
+      "phase": "matched-screen",
+      "harness_revision": "h5.5-large16k-v1",
+      "started": 1796088731.5957108,
+      "complete": true,
+      "operator_interventions": 0,
+      "seed_fixture": null,
+      "seed_fixture_hash": null,
+      "rig": "bench-261130130905-cee2073c3e76",
+      "stage_attempts": [
+        {
+          "attempt": 1,
+          "started": 1796088732.4568713,
+          "incoming_feedback": "None. "
+        },
+        {
+          "attempt": 2,
+          "started": 1796089920.850383,
+          "incoming_feedback": "Agent turn ended without verified closure. If checks passed, rerun them then finish_stage. Use native tool calls and small write/append chunks, not text markup."
+        },
+        {
+          "attempt": 3,
+          "started": 1796090823.2534375,
+          "incoming_feedback": "STAGE_FAILED: Fifteen-minute agent-turn deadline reached"
+        }
+      ],
+      "attempts": 3,
+      "completed_hash": "87aa00dad9a21a8ea135468a79ff57fbf18b5b5da35bdfec73e75d488c7bfe53",
+      "final_project": "/home/cow/Documents/Codex/2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/openrig-large-models-20261130-130905/runs/matched-q122-py-queue-s43-h5.5-large16k-v1/seats/developer/project",
+      "review_required": false,
+      "review_approved": null,
+      "finished": 1796091147.3865912,
+      "seconds": 2415.7908804416656,
       "resource_limited": false,
       "inference_context": 16384,
       "response_limit": 4096
