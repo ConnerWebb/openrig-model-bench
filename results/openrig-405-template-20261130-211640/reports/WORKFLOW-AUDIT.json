@@ -107,7 +107,9 @@
       "public_test_receipts": 1,
       "saved_native_final_files": [
         "runs/matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": false,
+      "harness_limited": true
     },
     {
       "id": "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1",
@@ -115,7 +117,7 @@
       "language": "python",
       "resource_limited": false,
       "phase": "matched-screen",
-      "counts_toward_coding_score": true,
+      "counts_toward_coding_score": false,
       "tool_counts": {
         "status": 4,
         "get_task": 4,
@@ -234,7 +236,9 @@
       "public_test_receipts": 1,
       "saved_native_final_files": [
         "runs/matched-l405hf-py-csv-s42-h5.5-large8k1024-v1/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": true
     },
     {
       "id": "matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1",
@@ -269,7 +273,9 @@
       "public_test_receipts": 1,
       "saved_native_final_files": [
         "runs/matched-q122-cpp-buffer-s42-h5.5-large8k1024-v1/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": false
     },
     {
       "id": "matched-q122-py-csv-s42-h5.5-large8k1024-v1",
@@ -294,7 +300,9 @@
       "public_test_receipts": 2,
       "saved_native_final_files": [
         "runs/matched-q122-py-csv-s42-h5.5-large8k1024-v1/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": true,
+      "harness_limited": false
     },
     {
       "id": "qualification-l405hf-8k-reference",
@@ -317,7 +325,9 @@
       "public_test_receipts": 1,
       "saved_native_final_files": [
         "runs/qualification-l405hf-8k-reference/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": false,
+      "harness_limited": false
     },
     {
       "id": "qualification-l405std-8k-reference",
@@ -370,7 +380,9 @@
       "public_test_receipts": 0,
       "saved_native_final_files": [
         "runs/qualification-l405std-8k-reference/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": false,
+      "harness_limited": false
     },
     {
       "id": "qualification-q122-8k-reference",
@@ -403,8 +415,11 @@
       "public_test_receipts": 1,
       "saved_native_final_files": [
         "runs/qualification-q122-8k-reference/native-final.json"
-      ]
+      ],
+      "end_to_end_profile_eligible": false,
+      "harness_limited": false
     }
   ],
-  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores."
+  "note": "Independent operational dimensions. Code, saved tests and workflow may fail together; result categories use terminal artifact evidence and do not hide these raw guard reasons. No changes to answers or scores.",
+  "transport_review_applied": true
 }

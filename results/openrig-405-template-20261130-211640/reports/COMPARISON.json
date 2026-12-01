@@ -169,5 +169,10 @@
     }
   ],
   "complete": true,
-  "notes": "Separate4-cell maximum smoke. Original16K and32K results not pooled; all native references unscored."
+  "notes": "Separate4-cell maximum smoke. Original16K and32K results not pooled; all native references unscored.",
+  "coding_quality_excluded_trials": [
+    "matched-l405hf-cpp-buffer-s42-h5.5-large8k1024-v1",
+    "matched-l405hf-py-csv-s42-h5.5-large8k1024-v1"
+  ],
+  "raw_profile_counts_are_not_quality_ranking": true
 }
