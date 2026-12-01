@@ -1,0 +1,81 @@
+{
+  "at": 1796066371.4216166,
+  "available_gib": 104.48296737670898,
+  "estimates_only": true,
+  "runtime_monitored_separately": true,
+  "minimum_reserve_gib": 16,
+  "profiles": [
+    {
+      "model": "q235",
+      "context": 4096,
+      "weights_gib": 77.04186469316483,
+      "fp16_kv_gib": 0.734375,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 20.70672768354416,
+      "admitted_by_estimate": true
+    },
+    {
+      "model": "q235",
+      "context": 8192,
+      "weights_gib": 77.04186469316483,
+      "fp16_kv_gib": 1.46875,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 19.97235268354416,
+      "admitted_by_estimate": true
+    },
+    {
+      "model": "q235",
+      "context": 16384,
+      "weights_gib": 77.04186469316483,
+      "fp16_kv_gib": 2.9375,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 18.50360268354416,
+      "admitted_by_estimate": true
+    },
+    {
+      "model": "q235",
+      "context": 32768,
+      "weights_gib": 77.04186469316483,
+      "fp16_kv_gib": 5.875,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 15.566102683544159,
+      "admitted_by_estimate": false
+    },
+    {
+      "model": "llama405",
+      "context": 4096,
+      "weights_gib": 79.37978714704514,
+      "fp16_kv_gib": 1.96875,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 17.13443022966385,
+      "admitted_by_estimate": true
+    },
+    {
+      "model": "llama405",
+      "context": 8192,
+      "weights_gib": 79.37978714704514,
+      "fp16_kv_gib": 3.9375,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 15.165680229663849,
+      "admitted_by_estimate": false
+    },
+    {
+      "model": "llama405",
+      "context": 16384,
+      "weights_gib": 79.37978714704514,
+      "fp16_kv_gib": 7.875,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 11.228180229663849,
+      "admitted_by_estimate": false
+    },
+    {
+      "model": "llama405",
+      "context": 32768,
+      "weights_gib": 79.37978714704514,
+      "fp16_kv_gib": 15.75,
+      "workspace_and_prompt_cache_allowance_gib": 6,
+      "estimated_remaining_gib": 3.353180229663849,
+      "admitted_by_estimate": false
+    }
+  ]
+}
